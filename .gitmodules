@@ -1,0 +1,9 @@
+[submodule "jp"]
+	path = jp
+	url = https://github.com/kazamap-hq/kazamap-plugin-jp-region.git
+[submodule "ja_jp"]
+	path = ja_jp
+	url = https://github.com/kazamap-hq/kazamap-plugin-ja_jp.git
+[submodule "jp_crs"]
+	path = jp_crs
+	url = https://github.com/kazamap-hq/kazamap-plugin-jp_crs.git

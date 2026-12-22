@@ -1,0 +1,1161 @@
+{
+  "normalize": {
+    "samples": {
+      "half_width": [
+        [
+          "ＡＢＣ　１２３",
+          "ABC 123"
+        ],
+        [
+          "ｶﾀｶﾅ",
+          "ｶﾀｶﾅ"
+        ],
+        [
+          "全角！＂＃＄％＆＇（）～",
+          "全角!\"#$%&'()~"
+        ],
+        [
+          "一丁目１－２",
+          "一丁目1-2"
+        ]
+      ],
+      "hyphen": [
+        [
+          "1ー2ー3ー4",
+          "1-2-3-4"
+        ],
+        [
+          "一丁目1−2",
+          "一丁目1-2"
+        ],
+        [
+          "センター",
+          "センター"
+        ],
+        [
+          "東京―大阪",
+          "東京-大阪"
+        ],
+        [
+          "A‐B‑C–D—E",
+          "A-B-C-D-E"
+        ],
+        [
+          "１ー２",
+          "１-２"
+        ],
+        [
+          "ｰ",
+          "ｰ"
+        ],
+        [
+          "亠",
+          "亠"
+        ]
+      ],
+      "number": [
+        [
+          "６６，６８０",
+          "66680"
+        ],
+        [
+          "△３３，５５７",
+          "-33557"
+        ],
+        [
+          "▲1,234.5",
+          "-1234.5"
+        ],
+        [
+          "−12",
+          "-12"
+        ],
+        [
+          " 1 234 ",
+          "1234"
+        ],
+        [
+          "－５",
+          "-5"
+        ],
+        [
+          "",
+          null
+        ],
+        [
+          "abc",
+          "abc"
+        ],
+        [
+          "+3.5e2",
+          "+3.5e2"
+        ]
+      ],
+      "date_ja": [
+        [
+          "令和5年1月1日",
+          "2023-01-01"
+        ],
+        [
+          "R5.1.1",
+          "2023-01-01"
+        ],
+        [
+          "H31/4/30",
+          "2019-04-30"
+        ],
+        [
+          "令和元年5月1日",
+          "2019-05-01"
+        ],
+        [
+          "Ｒ５．１．１",
+          "2023-01-01"
+        ],
+        [
+          "2023年4月1日",
+          "2023-04-01"
+        ],
+        [
+          "2023/4/1",
+          "2023-04-01"
+        ],
+        [
+          "昭和64年1月7日",
+          "1989-01-07"
+        ],
+        [
+          "s64.1.7",
+          "1989-01-07"
+        ],
+        [
+          "明治45年7月30日",
+          "1912-07-30"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2026年03月02日 13時30分",
+          "2026-03-02 13:30:00"
+        ],
+        [
+          "令和8年3月2日13時5分9秒",
+          "2026-03-02 13:05:09"
+        ],
+        [
+          "2026/3/2 13:30",
+          "2026-03-02 13:30:00"
+        ],
+        [
+          "2026-03-02T09:05:07",
+          "2026-03-02 09:05:07"
+        ],
+        [
+          "２０２６年３月２日　１３時",
+          "2026-03-02 13:00:00"
+        ],
+        [
+          "2026年3月2日 13時30分 x",
+          "2026年3月2日 13時30分 x"
+        ]
+      ]
+    },
+    "js_sql_mismatches": [],
+    "half_width_table_diff": 0,
+    "combined": " AB-123 ",
+    "cast_time": [
+      "2026-03-02 13:30:00",
+      "2026-03-02"
+    ],
+    "cast": [
+      "2023-04-01",
+      "-33557",
+      "1234.5"
+    ]
+  },
+  "value_guess": {
+    "comma": {
+      "type": "integer",
+      "normalize": [
+        "number"
+      ]
+    },
+    "negative": {
+      "type": "integer",
+      "normalize": [
+        "number"
+      ]
+    },
+    "decimal": {
+      "type": "double precision",
+      "normalize": [
+        "number"
+      ]
+    },
+    "big": {
+      "type": "bigint",
+      "normalize": [
+        "number"
+      ]
+    },
+    "code": null,
+    "plain_int": {
+      "type": "integer",
+      "normalize": []
+    },
+    "plain_decimal": {
+      "type": "double precision",
+      "normalize": []
+    },
+    "plain_with_space": {
+      "type": "integer",
+      "normalize": [
+        "number"
+      ]
+    },
+    "plain_text": null,
+    "wareki": {
+      "type": "date",
+      "normalize": [
+        "ja_jp.date_ja"
+      ]
+    },
+    "wareki_time": {
+      "type": "timestamp",
+      "normalize": [
+        "ja_jp.date_ja"
+      ]
+    },
+    "empty": null
+  },
+  "value_guess_non_varchar": null,
+  "value_guess_code": {
+    "団体コード:VARCHAR": {
+      "type": "text",
+      "normalize": []
+    },
+    "city_code:BIGINT": {
+      "type": "text",
+      "normalize": []
+    },
+    "cityCode:VARCHAR": {
+      "type": "text",
+      "normalize": []
+    },
+    "郵便番号:VARCHAR": {
+      "type": "text",
+      "normalize": []
+    },
+    "KEY_CODE:BIGINT": {
+      "type": "text",
+      "normalize": []
+    },
+    "N03_007:VARCHAR": {
+      "type": "text",
+      "normalize": []
+    },
+    "P29_003:BIGINT": {
+      "type": "text",
+      "normalize": []
+    },
+    "no:INTEGER": {
+      "type": "text",
+      "normalize": []
+    },
+    "code:VARCHAR": null,
+    "population:BIGINT": null,
+    "人口:VARCHAR": {
+      "type": "integer",
+      "normalize": [
+        "number"
+      ]
+    }
+  },
+  "value_guess_typed_source": {
+    "OBJECTID:INTEGER": null,
+    "city_code:BIGINT": null,
+    "city_code:VARCHAR": {
+      "type": "text",
+      "normalize": []
+    }
+  },
+  "mesh": {
+    "bounds": [
+      [
+        "5339",
+        4,
+        [
+          139,
+          35.333333333,
+          140,
+          36
+        ]
+      ],
+      [
+        "533946",
+        6,
+        [
+          139.75,
+          35.666666667,
+          139.875,
+          35.75
+        ]
+      ],
+      [
+        "53394611",
+        8,
+        [
+          139.7625,
+          35.675,
+          139.775,
+          35.683333333
+        ]
+      ],
+      [
+        "533946111",
+        9,
+        [
+          139.7625,
+          35.675,
+          139.76875,
+          35.679166667
+        ]
+      ],
+      [
+        "5339461124",
+        10,
+        [
+          139.771875,
+          35.677083333,
+          139.775,
+          35.679166667
+        ]
+      ],
+      [
+        "53394611243",
+        11,
+        [
+          139.771875,
+          35.678125,
+          139.7734375,
+          35.679166667
+        ]
+      ],
+      [
+        "５３３９-４６-１１",
+        8,
+        [
+          139.7625,
+          35.675,
+          139.775,
+          35.683333333
+        ]
+      ],
+      [
+        53394611,
+        8,
+        [
+          139.7625,
+          35.675,
+          139.775,
+          35.683333333
+        ]
+      ],
+      [
+        "53394681",
+        8,
+        [
+          139.7625,
+          35.733333333,
+          139.775,
+          35.741666667
+        ]
+      ],
+      [
+        "53394611245",
+        null,
+        null
+      ],
+      [
+        "5339461",
+        null,
+        null
+      ],
+      [
+        "abc",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null
+      ]
+    ],
+    "js_sql_mismatches": [],
+    "looks_like": {
+      "by_value_8": true,
+      "by_name_4": true,
+      "no_name_4": false,
+      "key_code_6": true,
+      "mixed_digits": false,
+      "date_like": false
+    },
+    "guess": {
+      "type": "grid",
+      "source": "KEY_CODE",
+      "grid": "jp.mesh"
+    },
+    "guess_lonlat_first": {
+      "type": "xy",
+      "x": "lon",
+      "y": "lat",
+      "by": "name",
+      "lonlat": true
+    }
+  },
+  "sheet_layout": {
+    "combine": [
+      "市区 町村",
+      "コード",
+      "人口_総数",
+      "人口_男",
+      "人口_女",
+      "調査日"
+    ],
+    "combine_three": [
+      "地域",
+      "人口_2020_男",
+      "人口_2020_女",
+      "人口_2025_男",
+      "人口_2025_女"
+    ],
+    "combine_duplicates": [
+      "a",
+      "a_2",
+      "column_3"
+    ],
+    "total": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "note": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "guess": {
+      "headerRow": 3,
+      "headerRows": 2,
+      "lastColumn": "F",
+      "dataEndRow": 11,
+      "excludeRows": [
+        "total",
+        "note"
+      ]
+    },
+    "guess_plain": null,
+    "guess_two_tables": {
+      "headerRow": 2,
+      "headerRows": 1,
+      "lastColumn": "C",
+      "dataEndRow": 3,
+      "excludeRows": []
+    },
+    "guess_open": {
+      "headerRow": 3,
+      "headerRows": 1,
+      "lastColumn": "B",
+      "dataEndRow": null,
+      "excludeRows": []
+    }
+  },
+  "ksj": {
+    "presets": [
+      "jp.ksj.n03",
+      "jp.ksj.n02",
+      "jp.ksj.p11",
+      "jp.ksj.p29",
+      "jp.ksj.p04",
+      "jp.ksj.p05",
+      "jp.ksj.w09",
+      "jp.ksj.a33",
+      "jp.ksj.a16",
+      "jp.ksj.a09",
+      "jp.ksj.c28",
+      "jp.ksj.a31a_planned",
+      "jp.ksj.a31a_max",
+      "jp.ksj.a31a_duration",
+      "jp.ksj.a31a_house_collapse",
+      "jp.ksj.l03b",
+      "jp.ksj.n13"
+    ],
+    "detect_n03": [
+      [
+        "jp.ksj.n03",
+        6
+      ]
+    ],
+    "detect_p11": [
+      [
+        "jp.ksj.p11",
+        5
+      ]
+    ],
+    "detect_none": [],
+    "lowercase": {
+      "name": "municipality_name",
+      "label": "市区町村名",
+      "header": "市区町村名"
+    },
+    "pattern": {
+      "name": "route_12",
+      "label": "バス系統 12",
+      "header": "バス系統 12"
+    },
+    "lookups_p29": [
+      {
+        "source": "P29_003",
+        "name": "school_type_name",
+        "label": "jp.ksj.p29:P29_003",
+        "size": 13,
+        "sample": [
+          "16001",
+          "小学校"
+        ]
+      },
+      {
+        "source": "P29_006",
+        "name": "administrator_name",
+        "label": "jp.ksj.p29:P29_006",
+        "size": 5,
+        "sample": [
+          "0",
+          "その他"
+        ]
+      },
+      {
+        "source": "P29_007",
+        "name": "closure_type_name",
+        "label": "jp.ksj.p29:P29_007",
+        "size": 3,
+        "sample": [
+          "0",
+          "調査なし"
+        ]
+      }
+    ],
+    "lookups_p11": [
+      [
+        "P11_004_01",
+        "route_type_01_name"
+      ],
+      [
+        "P11_004_02",
+        "route_type_02_name"
+      ]
+    ]
+  },
+  "read": {
+    "reserved_renamed": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint"
+        },
+        {
+          "name": "src_kz_source",
+          "type": "text"
+        },
+        {
+          "name": "src_kz_memo",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 1,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "1",
+          "fileA",
+          "u1"
+        ]
+      ]
+    },
+    "reserved_source_column": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint"
+        },
+        {
+          "name": "src_kz_source",
+          "type": "text"
+        },
+        {
+          "name": "src_KZ_Memo",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "kz_source",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 2,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "1",
+          "fileA",
+          "u1",
+          null,
+          "reserved_a.csv"
+        ],
+        [
+          "2",
+          null,
+          null,
+          "y",
+          "reserved_b.csv"
+        ]
+      ]
+    },
+    "reserved_source_column_single": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint"
+        },
+        {
+          "name": "src_kz_source",
+          "type": "text"
+        },
+        {
+          "name": "src_KZ_Memo",
+          "type": "text"
+        },
+        {
+          "name": "kz_source",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 1,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "1",
+          "fileA",
+          "u1",
+          "reserved_a.csv"
+        ]
+      ]
+    },
+    "reserved_source_column_columns": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint"
+        },
+        {
+          "name": "original_source",
+          "type": "text"
+        },
+        {
+          "name": "kz_source",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 2,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "1",
+          "fileA",
+          "reserved_a.csv"
+        ],
+        [
+          "2",
+          null,
+          "reserved_b.csv"
+        ]
+      ]
+    },
+    "xlsx_layout": {
+      "columns": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "code",
+          "type": "text"
+        },
+        {
+          "name": "total",
+          "type": "integer"
+        },
+        {
+          "name": "male",
+          "type": "integer"
+        },
+        {
+          "name": "female",
+          "type": "integer"
+        },
+        {
+          "name": "surveyed",
+          "type": "date"
+        }
+      ],
+      "geometry": null,
+      "rows": 5,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "千代田区",
+          "131016",
+          "66680",
+          "33123",
+          "33557",
+          "2023-01-01"
+        ],
+        [
+          "中央区",
+          "131024",
+          "174074",
+          "83000",
+          "91074",
+          "2023-01-01"
+        ],
+        [
+          "港区",
+          "131032",
+          "260486",
+          "128000",
+          "132486",
+          "2019-04-30"
+        ],
+        [
+          "新宿区",
+          "131041",
+          "-1000",
+          "-500",
+          "-500",
+          "2023-01-01"
+        ],
+        [
+          "渋谷区",
+          "131130",
+          "240000",
+          "115000",
+          "125000",
+          "2019-05-01"
+        ]
+      ]
+    },
+    "xlsx_layout_keep": {
+      "columns": [
+        {
+          "name": "市区 町村",
+          "type": "text"
+        },
+        {
+          "name": "コード",
+          "type": "text"
+        },
+        {
+          "name": "人口_総数",
+          "type": "text"
+        },
+        {
+          "name": "人口_男",
+          "type": "text"
+        },
+        {
+          "name": "人口_女",
+          "type": "text"
+        },
+        {
+          "name": "調査日",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 8,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "合　計",
+          null,
+          "1,234,567",
+          "600,000",
+          "634,567",
+          null
+        ],
+        [
+          "千代田区",
+          "131016",
+          "６６，６８０",
+          "３３，１２３",
+          "３３，５５７",
+          "令和5年1月1日"
+        ],
+        [
+          "中央区",
+          "131024",
+          "174,074",
+          "83,000",
+          "91,074",
+          "R5.1.1"
+        ],
+        [
+          "港区",
+          "131032",
+          "260486",
+          "128000",
+          "132486",
+          "H31.4.30"
+        ],
+        [
+          "新宿区",
+          "131041",
+          "△1,000",
+          "▲500",
+          "−500",
+          "2023年1月1日"
+        ],
+        [
+          "※ 住民基本台帳による",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "渋谷区",
+          "131130",
+          "240,000",
+          "115,000",
+          "125,000",
+          "令和元年5月1日"
+        ],
+        [
+          "（注）外国人を含む",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "xlsx_empty_first_row": {
+      "columns": [
+        {
+          "name": "名前",
+          "type": "text"
+        },
+        {
+          "name": "メモ",
+          "type": "text"
+        },
+        {
+          "name": "幅",
+          "type": "text"
+        },
+        {
+          "name": "高さ",
+          "type": "double precision"
+        }
+      ],
+      "geometry": null,
+      "rows": 3,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "a",
+          null,
+          null,
+          "1.5"
+        ],
+        [
+          "b",
+          "ソケイ",
+          "2.0",
+          "2.0"
+        ],
+        [
+          "c",
+          null,
+          "3.5",
+          "3.0"
+        ]
+      ]
+    },
+    "xlsx_empty_first_row_typed": {
+      "columns": [
+        {
+          "name": "memo",
+          "type": "text"
+        },
+        {
+          "name": "width",
+          "type": "double precision"
+        },
+        {
+          "name": "height",
+          "type": "double precision"
+        }
+      ],
+      "geometry": null,
+      "rows": 3,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          null,
+          null,
+          "1.5"
+        ],
+        [
+          "ソケイ",
+          "2.0",
+          "2.0"
+        ],
+        [
+          null,
+          "3.5",
+          "3.0"
+        ]
+      ]
+    },
+    "xlsx_bad_value": {
+      "error": "invalid_value",
+      "message": "Conversion Error: Could not convert string '1,234,567' to INT32 when casting from source column 人口_総数"
+    },
+    "csv_layout": {
+      "columns": [
+        {
+          "name": "district",
+          "type": "text"
+        },
+        {
+          "name": "male",
+          "type": "integer"
+        },
+        {
+          "name": "female",
+          "type": "integer"
+        },
+        {
+          "name": "area",
+          "type": "double precision"
+        }
+      ],
+      "geometry": null,
+      "rows": 2,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "A町",
+          "400",
+          "-5",
+          "1.5"
+        ],
+        [
+          "B町",
+          "600",
+          "1105",
+          "8.5"
+        ]
+      ]
+    },
+    "mesh": {
+      "columns": [
+        {
+          "name": "key_code",
+          "type": "text"
+        },
+        {
+          "name": "address",
+          "type": "text"
+        },
+        {
+          "name": "population",
+          "type": "integer"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 4326
+      },
+      "rows": 3,
+      "null_geometry_rows": 1,
+      "values": [
+        [
+          "53394611",
+          "一丁目1-2",
+          "1200",
+          "0103000000010000000500000066666666667861406666666666D6414066666666667861407777777777D74140CDCCCCCCCC7861407777777777D74140CDCCCCCCCC7861406666666666D6414066666666667861406666666666D64140"
+        ],
+        [
+          "５３３９４６１２",
+          "センター2-3",
+          "300",
+          "01030000000100000005000000CDCCCCCCCC7861406666666666D64140CDCCCCCCCC7861407777777777D7414033333333337961407777777777D7414033333333337961406666666666D64140CDCCCCCCCC7861406666666666D64140"
+        ],
+        [
+          "x",
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "lookups_csv": {
+      "columns": [
+        {
+          "name": "school_type",
+          "type": "text"
+        },
+        {
+          "name": "school_name",
+          "type": "text"
+        },
+        {
+          "name": "administrator_code",
+          "type": "bigint"
+        },
+        {
+          "name": "school_type_name",
+          "type": "text"
+        },
+        {
+          "name": "administrator_name",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 3,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "16001",
+          "千代田小学校",
+          "3",
+          "小学校",
+          "市区町村"
+        ],
+        [
+          "16004",
+          " 都立高校 ",
+          "2",
+          "高等学校",
+          "都道府県"
+        ],
+        [
+          "99999",
+          "不明な学校",
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "lookups_xlsx_double": {
+      "columns": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "total",
+          "type": "double precision"
+        },
+        {
+          "name": "total_label",
+          "type": "text"
+        }
+      ],
+      "geometry": null,
+      "rows": 1,
+      "null_geometry_rows": 0,
+      "values": [
+        [
+          "港区",
+          "260486.0",
+          "港区の総数"
+        ]
+      ]
+    },
+    "lookups_missing_source": {
+      "error": "column_not_found",
+      "message": "zzz"
+    },
+    "lookups_duplicate_name": {
+      "issues": [
+        {
+          "path": "lookups.0.name",
+          "reason": "duplicate_column"
+        },
+        {
+          "path": "lookups.1.name",
+          "reason": "reserved_column"
+        }
+      ]
+    },
+    "lookups_empty_values": {
+      "issues": [
+        {
+          "path": "lookups.0.values",
+          "reason": "custom"
+        }
+      ]
+    },
+    "invalid_normalize": {
+      "issues": [
+        {
+          "path": "columns.0.normalize",
+          "reason": "not_applicable"
+        }
+      ]
+    },
+    "invalid_both": {
+      "issues": [
+        {
+          "path": "columns.0.normalize",
+          "reason": "not_applicable"
+        }
+      ]
+    },
+    "invalid_exclude": {
+      "issues": [
+        {
+          "path": "exclude_rows",
+          "reason": "not_applicable"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "classify": {
+    "shp5": [
+      {
+        "input": "2024/shelter.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "2024/shelter.cpg",
+          "2024/shelter.dbf",
+          "2024/shelter.prj",
+          "2024/shelter.shp",
+          "2024/shelter.shx"
+        ]
+      },
+      {
+        "input": "2025/shelter.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "2025/shelter.cpg",
+          "2025/shelter.dbf",
+          "2025/shelter.prj",
+          "2025/shelter.shp",
+          "2025/shelter.shx"
+        ]
+      },
+      {
+        "input": "jgd2000/road.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "jgd2000/road.cpg",
+          "jgd2000/road.dbf",
+          "jgd2000/road.prj",
+          "jgd2000/road.shp",
+          "jgd2000/road.shx"
+        ]
+      },
+      {
+        "input": "school.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "school.cpg",
+          "school.dbf",
+          "school.prj",
+          "school.shp",
+          "school.shx"
+        ]
+      },
+      {
+        "input": "noprj/park.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "noprj/park.dbf",
+          "noprj/park.shp",
+          "noprj/park.shx"
+        ]
+      }
+    ],
+    "n03": [
+      {
+        "input": "N03-20260101.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "N03-20260101.cpg",
+          "N03-20260101.dbf",
+          "N03-20260101.shp",
+          "N03-20260101.shx",
+          "N03-20260101.prj"
+        ]
+      },
+      {
+        "input": "N03-20260101_prefecture.xml",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "N03-20260101_prefecture.xml"
+        ]
+      },
+      {
+        "input": "KS-META-N03-20260101_prefecture.xml",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "KS-META-N03-20260101_prefecture.xml"
+        ]
+      },
+      {
+        "input": "KS-META-N03-20260101.xml",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "KS-META-N03-20260101.xml"
+        ]
+      },
+      {
+        "input": "N03-20260101_prefecture.geojson",
+        "kind": "data",
+        "format": "geojson",
+        "entries": [
+          "N03-20260101_prefecture.geojson"
+        ]
+      },
+      {
+        "input": "N03-20260101_prefecture.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "N03-20260101_prefecture.cpg",
+          "N03-20260101_prefecture.dbf",
+          "N03-20260101_prefecture.shp",
+          "N03-20260101_prefecture.shx",
+          "N03-20260101_prefecture.prj"
+        ]
+      },
+      {
+        "input": "N03-20260101.xml",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "N03-20260101.xml"
+        ]
+      },
+      {
+        "input": "N03-20260101.geojson",
+        "kind": "data",
+        "format": "geojson",
+        "entries": [
+          "N03-20260101.geojson"
+        ]
+      }
+    ],
+    "mixed": [
+      {
+        "input": "a.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "a.shp",
+          "a.dbf",
+          "a.shx",
+          "A.PRJ"
+        ]
+      },
+      {
+        "input": "a.shp.xml",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "a.shp.xml"
+        ]
+      },
+      {
+        "input": "readme.txt",
+        "kind": "data",
+        "format": "csv",
+        "entries": [
+          "readme.txt"
+        ]
+      },
+      {
+        "input": "data/points.csv",
+        "kind": "data",
+        "format": "csv",
+        "entries": [
+          "data/points.csv"
+        ]
+      },
+      {
+        "input": "data/table.tsv",
+        "kind": "data",
+        "format": "tsv",
+        "entries": [
+          "data/table.tsv"
+        ]
+      },
+      {
+        "input": "layers.gpkg",
+        "kind": "unsupported",
+        "format": null,
+        "entries": [
+          "layers.gpkg"
+        ]
+      },
+      {
+        "input": "book.xlsx",
+        "kind": "unsupported",
+        "format": null,
+        "entries": [
+          "book.xlsx"
+        ]
+      },
+      {
+        "input": "ortho.tif",
+        "kind": "raster",
+        "format": "geotiff",
+        "entries": [
+          "ortho.tif",
+          "ortho.tfw"
+        ]
+      },
+      {
+        "input": "photo.png",
+        "kind": "raster",
+        "format": "image_world_file",
+        "entries": [
+          "photo.png",
+          "photo.pgw"
+        ]
+      },
+      {
+        "input": "icon.png",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "icon.png"
+        ]
+      },
+      {
+        "input": "doc.kml",
+        "kind": "data",
+        "format": "kmz",
+        "entries": [
+          "doc.kml"
+        ]
+      },
+      {
+        "input": "pack/inner.kmz",
+        "kind": "data",
+        "format": "kmz",
+        "entries": [
+          "pack/inner.kmz"
+        ]
+      }
+    ],
+    "csv_with_json": [
+      {
+        "input": "shelters.csv",
+        "kind": "data",
+        "format": "csv",
+        "entries": [
+          "shelters.csv"
+        ]
+      },
+      {
+        "input": "datapackage.json",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "datapackage.json"
+        ]
+      },
+      {
+        "input": "meta.json",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "meta.json"
+        ]
+      }
+    ],
+    "geojson_zip": [
+      {
+        "input": "13101.json",
+        "kind": "data",
+        "format": "geojson",
+        "entries": [
+          "13101.json"
+        ]
+      },
+      {
+        "input": "13102.json",
+        "kind": "data",
+        "format": "geojson",
+        "entries": [
+          "13102.json"
+        ]
+      },
+      {
+        "input": "metadata.json",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "metadata.json"
+        ]
+      }
+    ],
+    "shp_with_json": [
+      {
+        "input": "roads.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "entries": [
+          "roads.shp",
+          "roads.dbf",
+          "roads.shx"
+        ]
+      },
+      {
+        "input": "datapackage.json",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "datapackage.json"
+        ]
+      },
+      {
+        "input": "notes.json",
+        "kind": "not_gis",
+        "format": null,
+        "entries": [
+          "notes.json"
+        ]
+      }
+    ],
+    "gdb": [
+      {
+        "input": "roads.gdb",
+        "kind": "data",
+        "format": "filegdb",
+        "entries": [
+          "roads.gdb/a00000001.gdbtable",
+          "roads.gdb/a00000001.gdbtablx",
+          "roads.gdb/gdb"
+        ]
+      },
+      {
+        "input": "other.txt",
+        "kind": "data",
+        "format": "csv",
+        "entries": [
+          "other.txt"
+        ]
+      }
+    ]
+  },
+  "input_entries": {
+    "shapefile_case": [
+      "a.shp",
+      "a.dbf",
+      "a.shx",
+      "A.PRJ"
+    ],
+    "gdb": [
+      "roads.gdb/a00000001.gdbtable",
+      "roads.gdb/a00000001.gdbtablx",
+      "roads.gdb/gdb"
+    ],
+    "world_file": [
+      "photo.png",
+      "photo.pgw"
+    ],
+    "geotiff": [
+      "ortho.tif",
+      "ortho.tfw"
+    ],
+    "csv": [
+      "data/points.csv"
+    ],
+    "missing": []
+  },
+  "shapefile": {
+    "header": {
+      "shapeType": 1,
+      "shape": "point",
+      "bbox": [
+        -12818.236065,
+        -37931.340054,
+        -3318.589728,
+        -31644.852366
+      ]
+    },
+    "points": [
+      [
+        -5992.91957,
+        -35363.237745
+      ],
+      [
+        -12818.236065,
+        -34440.631865
+      ],
+      [
+        -11924.180493,
+        -37931.340054
+      ],
+      [
+        -3318.589728,
+        -31644.852366
+      ],
+      [
+        -7958.643508,
+        -37875.084949
+      ],
+      [
+        -11158.397839,
+        -34921.14308
+      ]
+    ],
+    "points_truncated": 1,
+    "dbf": {
+      "records": 6,
+      "ldid": 0,
+      "fields": [
+        {
+          "type": "C",
+          "length": 80,
+          "decimals": 0,
+          "offset": 1
+        },
+        {
+          "type": "C",
+          "length": 80,
+          "decimals": 0,
+          "offset": 81
+        }
+      ]
+    },
+    "names": [
+      "名称",
+      "住所"
+    ],
+    "values": [
+      [
+        "東京駅",
+        "東京都千代田区丸の内一丁目"
+      ],
+      [
+        "東京都庁",
+        "東京都新宿区西新宿二丁目８－１"
+      ],
+      [
+        "渋谷駅",
+        "東京都渋谷区道玄坂一丁目"
+      ]
+    ],
+    "encodings": [
+      "utf-8",
+      "shift_jis",
+      "euc-jp"
+    ],
+    "scores": [
+      {
+        "encoding": "shift_jis",
+        "score": 1,
+        "nonAscii": 105,
+        "replaced": 0,
+        "suspicious": 0,
+        "halfwidthKana": 0
+      },
+      {
+        "encoding": "utf-8",
+        "score": 0.118519,
+        "nonAscii": 135,
+        "replaced": 119,
+        "suspicious": 0,
+        "halfwidthKana": 0
+      },
+      {
+        "encoding": "euc-jp",
+        "score": 0.004971,
+        "nonAscii": 171,
+        "replaced": 47,
+        "suspicious": 123.15,
+        "halfwidthKana": 1
+      }
+    ],
+    "judged": "shift_jis",
+    "confident": true,
+    "ldid": null,
+    "ldid_utf8_cut": {
+      "whole": "utf-8",
+      "cut": "utf-8"
+    },
+    "not_shp": null
+  },
+  "encodings": {
+    "utf8": {
+      "encoding": "utf-8",
+      "confident": true,
+      "scores": [
+        "utf-8:0.97931",
+        "shift_jis:0.650893",
+        "windows-1252:0.465517",
+        "euc-jp:0.31746"
+      ]
+    },
+    "utf8_cut": {
+      "encoding": "utf-8",
+      "confident": true,
+      "scores": [
+        "utf-8:0.978571",
+        "shift_jis:0.647273",
+        "windows-1252:0.465116",
+        "euc-jp:0.31746"
+      ]
+    },
+    "sjis": {
+      "encoding": "shift_jis",
+      "confident": true,
+      "scores": [
+        "shift_jis:0.97931",
+        "windows-1252:0.456522",
+        "utf-8:0.151515",
+        "euc-jp:0.047619"
+      ]
+    },
+    "eucjp": {
+      "encoding": "euc-jp",
+      "confident": true,
+      "scores": [
+        "euc-jp:0.97931",
+        "shift_jis:0.744048",
+        "windows-1252:0.5",
+        "utf-8:0.108696"
+      ]
+    },
+    "ascii": {
+      "encoding": "utf-8",
+      "confident": true,
+      "scores": [
+        "utf-8:1",
+        "shift_jis:1",
+        "euc-jp:1",
+        "windows-1252:1"
+      ]
+    },
+    "latin": {
+      "encoding": "windows-1252",
+      "confident": true,
+      "scores": [
+        "windows-1252:1",
+        "shift_jis:0.4625",
+        "utf-8:0",
+        "euc-jp:0"
+      ]
+    },
+    "sjis_halfwidth_kana": {
+      "encoding": "euc-jp",
+      "confident": false,
+      "scores": [
+        "euc-jp:1",
+        "shift_jis:0.85",
+        "windows-1252:0.5",
+        "utf-8:0.181818"
+      ]
+    },
+    "sjis_short_1252_close": {
+      "encoding": "shift_jis",
+      "confident": true,
+      "scores": [
+        "shift_jis:1",
+        "windows-1252:0.8",
+        "utf-8:0",
+        "euc-jp:0"
+      ]
+    },
+    "eucjp_short_kana_like": {
+      "encoding": "euc-jp",
+      "confident": false,
+      "scores": [
+        "euc-jp:1",
+        "shift_jis:0.871429",
+        "windows-1252:0.5",
+        "utf-8:0.333333"
+      ]
+    },
+    "sjis_only": {
+      "encoding": "shift_jis",
+      "confident": true,
+      "scores": [
+        "shift_jis:0.97931"
+      ]
+    },
+    "unknown_label": {
+      "encoding": "shift_jis",
+      "confident": true,
+      "scores": [
+        "shift_jis:0.97931"
+      ]
+    }
+  },
+  "text": {
+    "lines": 4,
+    "lines_no_trailing_newline": 3,
+    "rows": [
+      [
+        "id",
+        "name",
+        "lon",
+        "lat"
+      ],
+      [
+        "1",
+        "東京, 駅",
+        "139.767",
+        "35.681"
+      ],
+      [
+        "2",
+        "引用符の\"中\"",
+        "139.70",
+        "35.69"
+      ],
+      [
+        "3",
+        "改行\"\"なし",
+        "139.1",
+        "35.1"
+      ]
+    ],
+    "rows_max": [
+      [
+        "id",
+        "name",
+        "lon",
+        "lat"
+      ],
+      [
+        "1",
+        "東京, 駅",
+        "139.767",
+        "35.681"
+      ]
+    ],
+    "sniff": {
+      "csv": ",",
+      "tsv": "\t",
+      "semicolon": ";",
+      "titled": ",",
+      "readme": null,
+      "empty": null
+    }
+  },
+  "geojson": {
+    "counts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "head": {
+      "srid": 6668,
+      "columns": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "n",
+          "type": "string"
+        },
+        {
+          "name": "ok",
+          "type": "boolean"
+        },
+        {
+          "name": "nested",
+          "type": "object"
+        }
+      ],
+      "rows": [
+        [
+          "A {features: [",
+          "1",
+          "true",
+          null
+        ],
+        [
+          "B \"q\"",
+          "2",
+          null,
+          "{\"a\":1}"
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "shape": "point",
+      "points": [
+        {
+          "x": 139.7,
+          "y": 35.6
+        },
+        {
+          "x": 139.8,
+          "y": 35.7
+        },
+        {
+          "x": 139.9,
+          "y": 35.8
+        }
+      ]
+    },
+    "head_truncated": {
+      "srid": 6668,
+      "columns": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "n",
+          "type": "number"
+        },
+        {
+          "name": "ok",
+          "type": "boolean"
+        }
+      ],
+      "rows": [
+        [
+          "A {features: [",
+          "1",
+          "true"
+        ]
+      ],
+      "shape": "point",
+      "points": [
+        {
+          "x": 139.7,
+          "y": 35.6
+        }
+      ]
+    },
+    "head_no_features": null,
+    "srid_no_crs": null,
+    "srid_code": 6677,
+    "crs_names": [
+      6668,
+      4326,
+      4326,
+      4612,
+      null
+    ]
+  },
+  "kml": {
+    "counts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "head": {
+      "columns": [
+        "Name",
+        "Description",
+        "code",
+        "note"
+      ],
+      "shape": "polygon",
+      "points": [
+        {
+          "x": 139.1,
+          "y": 35.1
+        },
+        {
+          "x": 139.3,
+          "y": 35.3
+        }
+      ]
+    },
+    "bbox": [
+      139.1,
+      35.1,
+      139.3,
+      35.3
+    ],
+    "mixed_shape": null
+  },
+  "header_only": {
+    "sjis_noprj": {
+      "full": [
+        "OGC_FID:BIGINT",
+        "名称:VARCHAR",
+        "住所:VARCHAR",
+        "geom:GEOMETRY"
+      ],
+      "header_only": [
+        "OGC_FID:BIGINT",
+        "名称:VARCHAR",
+        "住所:VARCHAR",
+        "geom:GEOMETRY"
+      ],
+      "same": true
+    },
+    "with_prj": {
+      "full": [
+        "OGC_FID:BIGINT",
+        "id:INTEGER",
+        "name:VARCHAR",
+        "geom:GEOMETRY('EPSG:6677')"
+      ],
+      "header_only": [
+        "OGC_FID:BIGINT",
+        "id:INTEGER",
+        "name:VARCHAR",
+        "geom:GEOMETRY('EPSG:6677')"
+      ],
+      "same": true
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "settings": {
+    "omitted": {
+      "glyphs": "/fonts/{fontstack}/{range}.pbf",
+      "fonts": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "default_font": null,
+      "served": [
+        "Noto Sans Regular",
+        "Noto Sans Bold",
+        "Noto Sans CJK JP Regular",
+        "Noto Sans CJK JP Bold"
+      ],
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "ja_JP": "Noto Sans CJK JP Regular",
+      "en_US": "Noto Sans Regular"
+    },
+    "no_regions": {
+      "glyphs": "/fonts/{fontstack}/{range}.pbf",
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_font": null,
+      "served": [
+        "Noto Sans Regular",
+        "Noto Sans Bold"
+      ],
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "ja_JP": "Noto Sans Regular",
+      "en_US": "Noto Sans Regular"
+    },
+    "subset": {
+      "glyphs": "https://glyphs.example/{fontstack}/{range}.pbf",
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_font": null,
+      "served": [
+        "Noto Sans Regular",
+        "Noto Sans Bold"
+      ],
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "ja_JP": "Noto Sans Regular",
+      "en_US": "Noto Sans Regular"
+    },
+    "custom": {
+      "glyphs": "/fonts/{fontstack}/{range}.pbf",
+      "fonts": [
+        "mine",
+        "noto_sans_cjk_jp"
+      ],
+      "default_font": "noto_sans_cjk_jp",
+      "served": [
+        "My Font Regular",
+        "Noto Sans CJK JP Regular",
+        "Noto Sans CJK JP Bold"
+      ],
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "ja_JP": "Noto Sans CJK JP Regular",
+      "en_US": "My Font Regular"
+    }
+  }
+}

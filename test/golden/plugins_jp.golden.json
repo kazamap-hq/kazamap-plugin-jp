@@ -1,0 +1,1141 @@
+{
+  "aliases": {
+    "normalizer": [
+      "ja_jp.date_ja",
+      "ja_jp.date_ja",
+      "half_width"
+    ],
+    "code": [
+      "jp.municipality",
+      "jp.postal",
+      "zz.unknown"
+    ],
+    "grid": [
+      "jp.mesh"
+    ]
+  },
+  "readers_scenarios": {
+    "formats": [
+      "jp.fgd",
+      "jp.fgd_dem",
+      "jp.fgd",
+      "csv"
+    ],
+    "hosts": [
+      "nlftp.mlit.go.jp",
+      "www.post.japanpost.jp",
+      "data.address-br.digital.go.jp",
+      "www.e-stat.go.jp",
+      "www.data.jma.go.jp",
+      "naciscdn.org",
+      "github.com",
+      "media.githubusercontent.com",
+      "data.humdata.org",
+      "s3.us-east-1.amazonaws.com",
+      "data.worldpop.org",
+      "minedbuildings.z5.web.core.windows.net",
+      "storage.googleapis.com"
+    ],
+    "host_per_scenario": [
+      true,
+      false
+    ],
+    "scopes": {
+      "ok": [],
+      "unknown_value": [
+        {
+          "path": [
+            "pref",
+            0
+          ],
+          "reason": "invalid_scope_value",
+          "message": "not a value you can choose"
+        }
+      ],
+      "url_like_value": [
+        {
+          "path": [
+            "pref",
+            0
+          ],
+          "reason": "invalid_scope_value",
+          "message": "not a value you can choose"
+        }
+      ],
+      "unknown_scope": [
+        {
+          "path": [
+            "city"
+          ],
+          "reason": "not_applicable",
+          "message": "this scenario has no such scope"
+        }
+      ],
+      "duplicate": [
+        {
+          "path": [
+            "pref"
+          ],
+          "reason": "duplicate",
+          "message": "duplicated"
+        }
+      ],
+      "required": [
+        {
+          "path": [
+            "city"
+          ],
+          "reason": "scope_required",
+          "message": "choose at least one"
+        }
+      ],
+      "check_digit": [
+        {
+          "path": [
+            "city",
+            0
+          ],
+          "reason": "invalid_scope_value",
+          "message": "not a value you can choose"
+        }
+      ],
+      "too_many": [
+        "duplicate",
+        "scope_too_many"
+      ]
+    }
+  },
+  "scenario_detect": {
+    "n03": "jp.ksj.n03",
+    "n03_no_geometry": null,
+    "ken_all": "jp.japanpost.ken_all",
+    "ken_all_bad_value": null,
+    "ken_all_xlsx": null,
+    "ken_all_16_columns": null
+  },
+  "scenarios_api": {
+    "list_all": {
+      "groups": [
+        "jp.ksj",
+        "jp.japanpost",
+        "jp.abr",
+        "jp.estat",
+        "jp.jma",
+        "jp.gsi",
+        "jp.maff",
+        "jp.gic",
+        "jp.env",
+        "jp.bodik",
+        "global.naturalearth",
+        "global.geoboundaries",
+        "global.hdx",
+        "global.gadm",
+        "global.worldpop",
+        "global.microsoft",
+        "global.google"
+      ],
+      "scenarios": [
+        "jp:jp.ksj.n03",
+        "jp:jp.japanpost.ken_all",
+        "jp:jp.abr.town",
+        "jp:jp.abr.block",
+        "jp:jp.abr.residence",
+        "jp:jp.abr.parcel",
+        "jp:jp.ksj.n02",
+        "jp:jp.ksj.n02_station",
+        "jp:jp.ksj.p11",
+        "jp:jp.ksj.n07",
+        "jp:jp.ksj.p29",
+        "jp:jp.ksj.p04",
+        "jp:jp.ksj.p05",
+        "jp:jp.ksj.s12",
+        "jp:jp.ksj.w09",
+        "jp:jp.ksj.w05",
+        "jp:jp.ksj.a33",
+        "jp:jp.ksj.mesh1000r6",
+        "jp:jp.ksj.l01",
+        "jp:jp.ksj.l02",
+        "jp:jp.ksj.a16",
+        "jp:jp.ksj.a09",
+        "jp:jp.ksj.c28",
+        "jp:jp.ksj.a31a_planned",
+        "jp:jp.ksj.a31b_planned",
+        "jp:jp.ksj.a31a_max",
+        "jp:jp.ksj.a31b_max",
+        "jp:jp.ksj.a31a_duration",
+        "jp:jp.ksj.a31b_duration",
+        "jp:jp.ksj.a31a_house_collapse",
+        "jp:jp.ksj.a31b_house_collapse",
+        "jp:jp.ksj.l03b",
+        "jp:jp.ksj.n13",
+        "jp:jp.estat.census2020_small_area",
+        "jp:jp.estat.census2020_population",
+        "jp:jp.estat.census2020_age",
+        "jp:jp.estat.census2020_household_size",
+        "jp:jp.estat.census2020_family_type",
+        "jp:jp.estat.census2020_tenure",
+        "jp:jp.estat.census2020_building_type",
+        "jp:jp.jma.forecast_regions",
+        "jp:jp.jma.forecast_prefectures",
+        "jp:jp.jma.forecast_primary_subdivisions",
+        "jp:jp.jma.forecast_municipality_groups",
+        "jp:jp.jma.municipalities_weather",
+        "jp:jp.jma.municipalities_landslide",
+        "jp:jp.jma.municipalities_river",
+        "jp:jp.jma.municipalities_risk",
+        "jp:jp.jma.municipalities_quake",
+        "jp:jp.jma.municipalities_volcano",
+        "jp:jp.jma.marine_regions",
+        "jp:jp.jma.eew_regions",
+        "jp:jp.jma.eew_prefectures",
+        "jp:jp.jma.earthquake_prefectures",
+        "jp:jp.jma.earthquake_subdivisions",
+        "jp:jp.jma.tsunami_regions",
+        "jp:jp.gsi.fgd_basic",
+        "jp:jp.gsi.fgd_dem",
+        "jp:jp.gsi.hinanbasho",
+        "jp:jp.gsi.globalmap",
+        "jp:jp.gsi.sakuzu",
+        "jp:jp.maff.fude",
+        "jp:jp.gic.moj_chizu",
+        "jp:jp.gic.forest_plan",
+        "jp:jp.gic.plateau_related",
+        "jp:jp.gic.plateau_bldg",
+        "jp:jp.env.vegetation",
+        "jp:jp.bodik.ckan",
+        "global:global.ne.admin0",
+        "global:global.ne.admin1",
+        "global:global.ne.places",
+        "global:global.gb.adm0",
+        "global:global.gb.adm1",
+        "global:global.gb.adm2",
+        "global:global.gb.adm3",
+        "global:global.gb.adm4",
+        "global:global.cod.adm0",
+        "global:global.cod.adm1",
+        "global:global.cod.adm2",
+        "global:global.cod.adm3",
+        "global:global.cod.adm4",
+        "global:global.gadm.boundaries",
+        "global:global.worldpop.pop100m",
+        "global:global.worldpop.pop1km",
+        "global:global.microsoft.buildings",
+        "global:global.google.buildings"
+      ]
+    },
+    "list_jp_municipality": {
+      "groups": [
+        "jp.ksj"
+      ],
+      "scenarios": [
+        "jp:jp.ksj.n03"
+      ]
+    },
+    "list_other_region": {
+      "groups": [],
+      "scenarios": []
+    },
+    "list_unknown_provides": {
+      "groups": [],
+      "scenarios": []
+    },
+    "list_bad_provides": {
+      "status": 400,
+      "reason": "invalid_request"
+    },
+    "plan_n03_tokyo": {
+      "version": 1,
+      "kind": "table",
+      "source": {
+        "type": "scenario",
+        "scopes": {
+          "pref": [
+            "13"
+          ]
+        }
+      },
+      "scenario": {
+        "id": "jp.ksj.n03",
+        "version": "2026-01-01"
+      },
+      "target": {
+        "schema": "s",
+        "table": "jp_municipalities",
+        "create_schema": false,
+        "if_exists": "error"
+      },
+      "table_mode": "plain",
+      "format": "shapefile",
+      "columns": [
+        {
+          "source": "N03_001",
+          "name": "prefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_002",
+          "name": "subprefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_003",
+          "name": "county_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_004",
+          "name": "municipality_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_005",
+          "name": "ward_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_007",
+          "name": "municipality_code",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "type": "native",
+        "column": "geom",
+        "srid": 6668
+      },
+      "dissolve": {
+        "by": [
+          "N03_001",
+          "N03_002",
+          "N03_003",
+          "N03_004",
+          "N03_005",
+          "N03_007"
+        ]
+      }
+    },
+    "plan_n03_upload_default_table": {
+      "version": 1,
+      "kind": "table",
+      "source": {
+        "type": "upload",
+        "filename": "N03-20260101_GML.zip",
+        "entry": "N03-20260101.shp"
+      },
+      "scenario": {
+        "id": "jp.ksj.n03",
+        "version": "2026-01-01"
+      },
+      "target": {
+        "schema": "s",
+        "table": "jp_municipalities",
+        "create_schema": false,
+        "if_exists": "error"
+      },
+      "table_mode": "plain",
+      "format": "shapefile",
+      "columns": [
+        {
+          "source": "N03_001",
+          "name": "prefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_002",
+          "name": "subprefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_003",
+          "name": "county_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_004",
+          "name": "municipality_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_005",
+          "name": "ward_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_007",
+          "name": "municipality_code",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "type": "native",
+        "column": "geom",
+        "srid": 6668
+      },
+      "dissolve": {
+        "by": [
+          "N03_001",
+          "N03_002",
+          "N03_003",
+          "N03_004",
+          "N03_005",
+          "N03_007"
+        ]
+      }
+    },
+    "plan_bad_scope": {
+      "status": 400,
+      "reason": "invalid_plan",
+      "issues": [
+        "source.scopes.pref.0:invalid_scope_value"
+      ]
+    },
+    "plan_parcel_without_city": {
+      "status": 400,
+      "reason": "invalid_plan",
+      "issues": [
+        "source.scopes.city:scope_required"
+      ]
+    },
+    "plan_abr_upload": {
+      "status": 400,
+      "reason": "invalid_plan",
+      "issues": [
+        "source:not_applicable"
+      ]
+    },
+    "plan_unknown_field": {
+      "status": 400,
+      "reason": "invalid_request"
+    },
+    "plan_unknown": {
+      "status": 404
+    },
+    "plan_no_suffix": {
+      "status": 404
+    }
+  },
+  "plan_ids": {
+    "scenario_new": "ok",
+    "scenario_old": [
+      "scenario.id:plugin_required"
+    ],
+    "server_preview_old_format": "jp.fgd",
+    "server_preview_core_format": [
+      "unsupported_format"
+    ],
+    "geocoder_default": "jp.abr",
+    "geocoder_unknown": [
+      "geometry.geocoder:plugin_required"
+    ]
+  },
+  "geocode_levels": {
+    "canonical": [
+      "jp.pref",
+      "jp.pref",
+      "jp.parcel",
+      "unknown",
+      "zz"
+    ],
+    "ordered_old_summary": [
+      [
+        "jp.pref",
+        9
+      ],
+      [
+        "jp.city",
+        2
+      ],
+      [
+        "jp.rsdtdsp_rsdt",
+        3
+      ],
+      [
+        "unknown",
+        1
+      ]
+    ],
+    "report_levels": [
+      "unknown",
+      "jp.pref",
+      "jp.city"
+    ],
+    "reference_aliases": [
+      "jp.municipality",
+      "jp.postal",
+      "jp.abr_town",
+      "jp.abr_parcel",
+      null
+    ]
+  },
+  "regions": {
+    "packs": [
+      "jp",
+      "ja_jp",
+      "jp_crs"
+    ],
+    "resolved": {
+      "configured": [
+        "jp"
+      ],
+      "default": [
+        "jp"
+      ],
+      "empty": [],
+      "no_default": []
+    },
+    "basemaps": {
+      "all": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "none": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "jp": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "none": [
+        "noto_sans"
+      ],
+      "jp": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ]
+    }
+  },
+  "system_map": {
+    "env_unset": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": null
+    },
+    "env_jp": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "fonts": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "bbox": [
+          122,
+          20,
+          154,
+          46
+        ]
+      }
+    },
+    "env_jp_but_regions_empty": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": null
+    },
+    "regions_jp_env_unset": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "fonts": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "bbox": [
+          122,
+          20,
+          154,
+          46
+        ]
+      }
+    },
+    "jp_basemap_named_but_region_off": {
+      "basemaps": [
+        "osm"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "osm",
+      "default_font": null,
+      "default_view": null
+    },
+    "region_not_in_build": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": null
+    },
+    "view_center": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "fonts": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "center": [
+          133.2,
+          35.4
+        ],
+        "zoom": 11
+      }
+    },
+    "view_bbox": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "bbox": [
+          133,
+          35,
+          134,
+          36
+        ]
+      }
+    },
+    "view_invalid": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016",
+        "gsi_pale",
+        "gsi_vector_std",
+        "gsi_vector_pale",
+        "gsi_vector_dark",
+        "gsi_vector_blank",
+        "gsi_vector_blank_dark",
+        "gsi_photo"
+      ],
+      "fonts": [
+        "noto_sans",
+        "noto_sans_cjk_jp"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "bbox": [
+          122,
+          20,
+          154,
+          46
+        ]
+      }
+    },
+    "view_inverted_bbox": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": null
+    },
+    "view_antimeridian_bbox": {
+      "basemaps": [
+        "openfreemap_positron",
+        "openfreemap_liberty",
+        "openfreemap_bright",
+        "openfreemap_dark",
+        "openfreemap_fiord",
+        "osm",
+        "osm_dark",
+        "s2cloudless_2016"
+      ],
+      "fonts": [
+        "noto_sans"
+      ],
+      "default_basemap": "openfreemap_dark",
+      "default_font": null,
+      "default_view": {
+        "bbox": [
+          134,
+          35,
+          493,
+          36
+        ]
+      }
+    }
+  },
+  "active_regions": {
+    "all": {
+      "current": null,
+      "packs": [
+        "jp"
+      ],
+      "normalizers": [
+        "jp.estat_value",
+        "ja_jp.date_ja"
+      ],
+      "code_keys": [
+        "jp.municipality",
+        "jp.postal",
+        "jp.census2020_small_area"
+      ],
+      "grids": [
+        "jp.mesh"
+      ],
+      "srid_providers": 2,
+      "srid_options": 67,
+      "readers": [
+        "jp.fgd",
+        "jp.fgd_dem"
+      ],
+      "scenarios": 68,
+      "scenario_entries": 68,
+      "column_presets": 17,
+      "references": [
+        "jp.municipality",
+        "jp.postal",
+        "jp.census2020_small_area",
+        "jp.abr_town",
+        "jp.abr_block",
+        "jp.abr_residence",
+        "jp.abr_parcel"
+      ],
+      "geocoders": [
+        "jp.abr"
+      ],
+      "bboxes": [
+        [
+          [
+            122,
+            20,
+            154,
+            46
+          ]
+        ]
+      ],
+      "encodings": [
+        "shift_jis",
+        "euc-jp"
+      ],
+      "fallback_encoding": "shift_jis",
+      "plan_geocode": "ok",
+      "plan_scenario": "ok",
+      "json_schema_has_jp": true,
+      "get_scenarios": [
+        "jp.ksj.n03",
+        "jp.japanpost.ken_all",
+        "jp.abr.town",
+        "jp.abr.block",
+        "jp.abr.residence",
+        "jp.abr.parcel",
+        "jp.ksj.n02",
+        "jp.ksj.n02_station",
+        "jp.ksj.p11",
+        "jp.ksj.n07",
+        "jp.ksj.p29",
+        "jp.ksj.p04",
+        "jp.ksj.p05",
+        "jp.ksj.s12",
+        "jp.ksj.w09",
+        "jp.ksj.w05",
+        "jp.ksj.a33",
+        "jp.ksj.mesh1000r6",
+        "jp.ksj.l01",
+        "jp.ksj.l02",
+        "jp.ksj.a16",
+        "jp.ksj.a09",
+        "jp.ksj.c28",
+        "jp.ksj.a31a_planned",
+        "jp.ksj.a31b_planned",
+        "jp.ksj.a31a_max",
+        "jp.ksj.a31b_max",
+        "jp.ksj.a31a_duration",
+        "jp.ksj.a31b_duration",
+        "jp.ksj.a31a_house_collapse",
+        "jp.ksj.a31b_house_collapse",
+        "jp.ksj.l03b",
+        "jp.ksj.n13",
+        "jp.estat.census2020_small_area",
+        "jp.estat.census2020_population",
+        "jp.estat.census2020_age",
+        "jp.estat.census2020_household_size",
+        "jp.estat.census2020_family_type",
+        "jp.estat.census2020_tenure",
+        "jp.estat.census2020_building_type",
+        "jp.jma.forecast_regions",
+        "jp.jma.forecast_prefectures",
+        "jp.jma.forecast_primary_subdivisions",
+        "jp.jma.forecast_municipality_groups",
+        "jp.jma.municipalities_weather",
+        "jp.jma.municipalities_landslide",
+        "jp.jma.municipalities_river",
+        "jp.jma.municipalities_risk",
+        "jp.jma.municipalities_quake",
+        "jp.jma.municipalities_volcano",
+        "jp.jma.marine_regions",
+        "jp.jma.eew_regions",
+        "jp.jma.eew_prefectures",
+        "jp.jma.earthquake_prefectures",
+        "jp.jma.earthquake_subdivisions",
+        "jp.jma.tsunami_regions",
+        "jp.gsi.fgd_basic",
+        "jp.gsi.fgd_dem",
+        "jp.gsi.hinanbasho",
+        "jp.gsi.globalmap",
+        "jp.gsi.sakuzu",
+        "jp.maff.fude",
+        "jp.gic.moj_chizu",
+        "jp.gic.forest_plan",
+        "jp.gic.plateau_related",
+        "jp.gic.plateau_bldg",
+        "jp.env.vegetation",
+        "jp.bodik.ckan"
+      ]
+    },
+    "none": {
+      "current": [],
+      "packs": [],
+      "normalizers": [],
+      "code_keys": [],
+      "grids": [],
+      "srid_providers": 0,
+      "srid_options": 2,
+      "readers": [],
+      "scenarios": 0,
+      "scenario_entries": 0,
+      "column_presets": 0,
+      "references": [],
+      "geocoders": [],
+      "bboxes": [],
+      "encodings": [],
+      "fallback_encoding": "windows-1252",
+      "plan_geocode": [
+        "geometry.geocoder:plugin_required"
+      ],
+      "plan_scenario": [
+        "scenario.id:plugin_required"
+      ],
+      "json_schema_has_jp": false,
+      "get_scenarios": []
+    },
+    "jp": {
+      "current": [
+        "jp"
+      ],
+      "packs": [
+        "jp"
+      ],
+      "normalizers": [
+        "jp.estat_value",
+        "ja_jp.date_ja"
+      ],
+      "code_keys": [
+        "jp.municipality",
+        "jp.postal",
+        "jp.census2020_small_area"
+      ],
+      "grids": [
+        "jp.mesh"
+      ],
+      "srid_providers": 2,
+      "srid_options": 67,
+      "readers": [
+        "jp.fgd",
+        "jp.fgd_dem"
+      ],
+      "scenarios": 68,
+      "scenario_entries": 68,
+      "column_presets": 17,
+      "references": [
+        "jp.municipality",
+        "jp.postal",
+        "jp.census2020_small_area",
+        "jp.abr_town",
+        "jp.abr_block",
+        "jp.abr_residence",
+        "jp.abr_parcel"
+      ],
+      "geocoders": [
+        "jp.abr"
+      ],
+      "bboxes": [
+        [
+          [
+            122,
+            20,
+            154,
+            46
+          ]
+        ]
+      ],
+      "encodings": [
+        "shift_jis",
+        "euc-jp"
+      ],
+      "fallback_encoding": "shift_jis",
+      "plan_geocode": "ok",
+      "plan_scenario": "ok",
+      "json_schema_has_jp": true,
+      "get_scenarios": [
+        "jp.ksj.n03",
+        "jp.japanpost.ken_all",
+        "jp.abr.town",
+        "jp.abr.block",
+        "jp.abr.residence",
+        "jp.abr.parcel",
+        "jp.ksj.n02",
+        "jp.ksj.n02_station",
+        "jp.ksj.p11",
+        "jp.ksj.n07",
+        "jp.ksj.p29",
+        "jp.ksj.p04",
+        "jp.ksj.p05",
+        "jp.ksj.s12",
+        "jp.ksj.w09",
+        "jp.ksj.w05",
+        "jp.ksj.a33",
+        "jp.ksj.mesh1000r6",
+        "jp.ksj.l01",
+        "jp.ksj.l02",
+        "jp.ksj.a16",
+        "jp.ksj.a09",
+        "jp.ksj.c28",
+        "jp.ksj.a31a_planned",
+        "jp.ksj.a31b_planned",
+        "jp.ksj.a31a_max",
+        "jp.ksj.a31b_max",
+        "jp.ksj.a31a_duration",
+        "jp.ksj.a31b_duration",
+        "jp.ksj.a31a_house_collapse",
+        "jp.ksj.a31b_house_collapse",
+        "jp.ksj.l03b",
+        "jp.ksj.n13",
+        "jp.estat.census2020_small_area",
+        "jp.estat.census2020_population",
+        "jp.estat.census2020_age",
+        "jp.estat.census2020_household_size",
+        "jp.estat.census2020_family_type",
+        "jp.estat.census2020_tenure",
+        "jp.estat.census2020_building_type",
+        "jp.jma.forecast_regions",
+        "jp.jma.forecast_prefectures",
+        "jp.jma.forecast_primary_subdivisions",
+        "jp.jma.forecast_municipality_groups",
+        "jp.jma.municipalities_weather",
+        "jp.jma.municipalities_landslide",
+        "jp.jma.municipalities_river",
+        "jp.jma.municipalities_risk",
+        "jp.jma.municipalities_quake",
+        "jp.jma.municipalities_volcano",
+        "jp.jma.marine_regions",
+        "jp.jma.eew_regions",
+        "jp.jma.eew_prefectures",
+        "jp.jma.earthquake_prefectures",
+        "jp.jma.earthquake_subdivisions",
+        "jp.jma.tsunami_regions",
+        "jp.gsi.fgd_basic",
+        "jp.gsi.fgd_dem",
+        "jp.gsi.hinanbasho",
+        "jp.gsi.globalmap",
+        "jp.gsi.sakuzu",
+        "jp.maff.fude",
+        "jp.gic.moj_chizu",
+        "jp.gic.forest_plan",
+        "jp.gic.plateau_related",
+        "jp.gic.plateau_bldg",
+        "jp.env.vegetation",
+        "jp.bodik.ckan"
+      ]
+    },
+    "app": {
+      "no_app_yaml_env_jp": [
+        "jp"
+      ],
+      "regions_empty": [],
+      "normalizers": [],
+      "regions_jp_zz": [
+        "jp"
+      ],
+      "normalizers_jp": [
+        "jp.estat_value",
+        "ja_jp.date_ja"
+      ],
+      "defaults": {
+        "locale": "en_US",
+        "public_url": null
+      },
+      "defaults_without_app_yaml": {
+        "locale": null,
+        "public_url": null
+      }
+    },
+    "setup": {
+      "with_regions_absent": {
+        "cors": false,
+        "regions": [
+          "jp"
+        ]
+      },
+      "with_regions_empty": {
+        "cors": false,
+        "regions": []
+      },
+      "check_ok": true,
+      "check_bad_regions": "invalid_parameter",
+      "check_bad_region_id": "invalid_parameter",
+      "check_bad_locale": "invalid_parameter",
+      "check_view_ok": true,
+      "check_bad_view": "invalid_parameter"
+    }
+  },
+  "warnings": [
+    "[PLUGINS] region \"zz\" is not in this build (ignored)",
+    "[SYSTEM] unknown basemap id in app.yaml gsi_pale",
+    "[SYSTEM] invalid map.default_view in app.yaml (ignored) {\"center\":[200,35],\"zoom\":11}"
+  ]
+}

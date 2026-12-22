@@ -1,0 +1,3174 @@
+{
+  "01 コードの鍵": {
+    "検査数字（千代田区 13101 → 6・札幌市 01100 → 2）": [
+      6,
+      2
+    ],
+    "自治体コード": [
+      {
+        "value": "13101",
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": "131016",
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": "131017",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "1101",
+        "js": "01101",
+        "pg": "01101",
+        "same": true
+      },
+      {
+        "value": 1101,
+        "js": "01101",
+        "pg": "01101",
+        "same": true
+      },
+      {
+        "value": "011002",
+        "js": "01100",
+        "pg": "01100",
+        "same": true
+      },
+      {
+        "value": "11002",
+        "js": "01100",
+        "pg": "01100",
+        "same": true
+      },
+      {
+        "value": "11001",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "01100",
+        "js": "01100",
+        "pg": "01100",
+        "same": true
+      },
+      {
+        "value": "13100",
+        "js": "13100",
+        "pg": "13100",
+        "same": true
+      },
+      {
+        "value": "13000",
+        "js": "13000",
+        "pg": "13000",
+        "same": true
+      },
+      {
+        "value": "13",
+        "js": "13000",
+        "pg": "13000",
+        "same": true
+      },
+      {
+        "value": "1",
+        "js": "01000",
+        "pg": "01000",
+        "same": true
+      },
+      {
+        "value": "99999",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "48101",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "１３１０１",
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": " 13-101 ",
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": "13101.0",
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": 13101,
+        "js": "13101",
+        "pg": "13101",
+        "same": true
+      },
+      {
+        "value": "",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": null,
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "abc",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "1310160",
+        "js": null,
+        "pg": null,
+        "same": true
+      }
+    ],
+    "郵便番号": [
+      {
+        "value": "0600000",
+        "js": "0600000",
+        "pg": "0600000",
+        "same": true
+      },
+      {
+        "value": "060-0000",
+        "js": "0600000",
+        "pg": "0600000",
+        "same": true
+      },
+      {
+        "value": "〒064-0941",
+        "js": "0640941",
+        "pg": "0640941",
+        "same": true
+      },
+      {
+        "value": "６４０９４１",
+        "js": "0640941",
+        "pg": "0640941",
+        "same": true
+      },
+      {
+        "value": 640941,
+        "js": "0640941",
+        "pg": "0640941",
+        "same": true
+      },
+      {
+        "value": "100-0001",
+        "js": "1000001",
+        "pg": "1000001",
+        "same": true
+      },
+      {
+        "value": "1000001.0",
+        "js": "1000001",
+        "pg": "1000001",
+        "same": true
+      },
+      {
+        "value": "12345",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "abc",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "",
+        "js": null,
+        "pg": null,
+        "same": true
+      }
+    ],
+    "列の推定": {
+      "団体コード（6 桁）": true,
+      "市区町村コード（5 桁）": true,
+      "名前の無い 6 桁で検査数字が合う": true,
+      "名前の無い 5 桁（人口かもしれない）": false,
+      "名前の無い 6 桁で検査数字が合わない": false,
+      "郵便番号（列名）": true,
+      "zip（列名）": true,
+      "123-4567 の形（列名なし）": true,
+      "7 桁の数字だけ（列名なし）": false
+    },
+    "ジオメトリの推定（座標の列が無い）": {
+      "自治体コード": {
+        "type": "code_join",
+        "source": "団体コード",
+        "code": "jp.municipality"
+      },
+      "郵便番号": {
+        "type": "code_join",
+        "source": "郵便番号",
+        "code": "jp.postal"
+      },
+      "列名の緯度経度が先": {
+        "type": "xy",
+        "x": "lon",
+        "y": "lat",
+        "by": "name",
+        "lonlat": true
+      }
+    }
+  },
+  "01b SRID の採点：住所の市区町村": {
+    "住所の照合": {
+      "千代田区丸の内（都道府県なし）": true,
+      "札幌市中央区（区まで）": true,
+      "札幌市手稲区（区が違う）": false,
+      "ヶ と ケ": true,
+      "全角の空白": true
+    },
+    "市区町村なし（同点）": [
+      {
+        "key": "6677",
+        "score": 1,
+        "reasons": [
+          "in_region",
+          "subdivision"
+        ]
+      },
+      {
+        "key": "6677:swap",
+        "score": 1,
+        "reasons": [
+          "in_region",
+          "subdivision"
+        ]
+      }
+    ],
+    "入れ替えなしが住所の市区町村に入る": [
+      {
+        "key": "6677",
+        "score": 1.4,
+        "reasons": [
+          "in_region",
+          "subdivision",
+          "municipality"
+        ]
+      },
+      {
+        "key": "6677:swap",
+        "score": 0.5,
+        "reasons": [
+          "in_region",
+          "subdivision",
+          "municipality_miss"
+        ]
+      }
+    ],
+    "ambiguous は変えない（地図で確かめる）": true
+  },
+  "02 シナリオ": {
+    "一覧": [
+      {
+        "id": "jp.ksj.n03",
+        "kind": "jp.municipality",
+        "version": "2026-01-01",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（行政区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html）を加工して作成",
+        "defaultTable": "jp_municipalities"
+      },
+      {
+        "id": "jp.japanpost.ken_all",
+        "kind": "jp.postal",
+        "version": "2026-09-30",
+        "license": "自由に利用可（日本郵便は郵便番号データの著作権を主張しない）",
+        "attribution": "郵便番号データ（日本郵便株式会社）",
+        "defaultTable": "jp_postal_codes"
+      },
+      {
+        "id": "jp.abr.town",
+        "kind": "jp.abr_town",
+        "version": "2026-10-06",
+        "license": "公共データ利用規約（PDL1.0。CC BY 4.0 互換）",
+        "attribution": "「アドレス・ベース・レジストリ」（デジタル庁）（https://www.digital.go.jp/policies/base_registry_address）を加工して作成",
+        "defaultTable": "jp_abr_towns"
+      },
+      {
+        "id": "jp.abr.block",
+        "kind": "jp.abr_block",
+        "version": "2026-10-06",
+        "license": "公共データ利用規約（PDL1.0。CC BY 4.0 互換）",
+        "attribution": "「アドレス・ベース・レジストリ」（デジタル庁）（https://www.digital.go.jp/policies/base_registry_address）を加工して作成",
+        "defaultTable": "jp_abr_blocks"
+      },
+      {
+        "id": "jp.abr.residence",
+        "kind": "jp.abr_residence",
+        "version": "2026-10-06",
+        "license": "公共データ利用規約（PDL1.0。CC BY 4.0 互換）",
+        "attribution": "「アドレス・ベース・レジストリ」（デジタル庁）（https://www.digital.go.jp/policies/base_registry_address）を加工して作成",
+        "defaultTable": "jp_abr_residences"
+      },
+      {
+        "id": "jp.abr.parcel",
+        "kind": "jp.abr_parcel",
+        "version": "2026-10-06",
+        "license": "公共データ利用規約（PDL1.0。CC BY 4.0 互換）",
+        "attribution": "「アドレス・ベース・レジストリ」（デジタル庁）（https://www.digital.go.jp/policies/base_registry_address）を加工して作成",
+        "defaultTable": "jp_abr_parcels"
+      },
+      {
+        "id": "jp.ksj.n02",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（鉄道データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html）を加工して作成",
+        "defaultTable": "jp_railway_lines"
+      },
+      {
+        "id": "jp.ksj.n02_station",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（鉄道データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html）を加工して作成",
+        "defaultTable": "jp_railway_stations"
+      },
+      {
+        "id": "jp.ksj.p11",
+        "version": "2022",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（バス停留所データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P11-2022.html）を加工して作成",
+        "defaultTable": "jp_bus_stops"
+      },
+      {
+        "id": "jp.ksj.n07",
+        "version": "2022",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（バスルートデータ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N07-2022.html）を加工して作成",
+        "defaultTable": "jp_bus_routes"
+      },
+      {
+        "id": "jp.ksj.p29",
+        "version": "2023",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（学校データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P29-2023.html）を加工して作成",
+        "defaultTable": "jp_schools"
+      },
+      {
+        "id": "jp.ksj.p04",
+        "version": "2020",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（医療機関データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P04-2020.html）を加工して作成",
+        "defaultTable": "jp_medical_institutions"
+      },
+      {
+        "id": "jp.ksj.p05",
+        "version": "2022",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（市町村役場等及び公的集会施設データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P05-2022.html）を加工して作成",
+        "defaultTable": "jp_public_offices"
+      },
+      {
+        "id": "jp.ksj.s12",
+        "version": "2024",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（駅別乗降客数データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html）を加工して作成",
+        "defaultTable": "jp_station_passengers"
+      },
+      {
+        "id": "jp.ksj.w09",
+        "version": "2005",
+        "license": "商用可（国土数値情報利用約款 https://nlftp.mlit.go.jp/ksj/other/agreement_02.html ）",
+        "attribution": "「国土数値情報（湖沼データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-2005.html）を加工して作成",
+        "defaultTable": "jp_lakes"
+      },
+      {
+        "id": "jp.ksj.w05",
+        "version": "2006-2009",
+        "license": "非商用（国土数値情報利用約款 https://nlftp.mlit.go.jp/ksj/other/agreement_02.html 。複製物の再配布もできない）",
+        "attribution": "「国土数値情報（河川データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W05.html）を加工して作成",
+        "defaultTable": "jp_rivers"
+      },
+      {
+        "id": "jp.ksj.a33",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0（一部制限））。都道府県ごとの利用条件を確認すること",
+        "attribution": "「国土数値情報（土砂災害警戒区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html）を加工して作成",
+        "defaultTable": "jp_sediment_hazard_areas"
+      },
+      {
+        "id": "jp.ksj.mesh1000r6",
+        "version": "2024",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（1kmメッシュ別将来推計人口（R6国政局推計）データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh1000r6.html）を加工して作成",
+        "defaultTable": "jp_population_projection_1km"
+      },
+      {
+        "id": "jp.ksj.l01",
+        "version": "2026",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（地価公示データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html）を加工して作成",
+        "defaultTable": "jp_land_prices"
+      },
+      {
+        "id": "jp.ksj.l02",
+        "version": "2026",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（都道府県地価調査データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L02-2026.html）を加工して作成",
+        "defaultTable": "jp_prefectural_land_prices"
+      },
+      {
+        "id": "jp.ksj.a16",
+        "version": "2020",
+        "license": "商用可（国土数値情報利用約款 https://nlftp.mlit.go.jp/ksj/other/agreement_02.html ）",
+        "attribution": "「国土数値情報（人口集中地区データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A16-2020.html）を加工して作成",
+        "defaultTable": "jp_densely_inhabited_districts"
+      },
+      {
+        "id": "jp.ksj.a09",
+        "version": "2018",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（都市地域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A09.html）を加工して作成",
+        "defaultTable": "jp_urban_areas"
+      },
+      {
+        "id": "jp.ksj.c28",
+        "version": "2021",
+        "license": "商用可（国土数値情報利用約款 https://nlftp.mlit.go.jp/ksj/other/agreement_02.html ）",
+        "attribution": "「国土数値情報（空港データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C28-2021.html）を加工して作成",
+        "defaultTable": "jp_airports"
+      },
+      {
+        "id": "jp.ksj.a31a_planned",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_planned_by_river"
+      },
+      {
+        "id": "jp.ksj.a31b_planned",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31b-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_planned_by_mesh"
+      },
+      {
+        "id": "jp.ksj.a31a_max",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_max_by_river"
+      },
+      {
+        "id": "jp.ksj.a31b_max",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31b-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_max_by_mesh"
+      },
+      {
+        "id": "jp.ksj.a31a_duration",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_duration_by_river"
+      },
+      {
+        "id": "jp.ksj.a31b_duration",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31b-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_duration_by_mesh"
+      },
+      {
+        "id": "jp.ksj.a31a_house_collapse",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_house_collapse_by_river"
+      },
+      {
+        "id": "jp.ksj.a31b_house_collapse",
+        "version": "2025",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（洪水浸水想定区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31b-2025.html）を加工して作成",
+        "defaultTable": "jp_flood_house_collapse_by_mesh"
+      },
+      {
+        "id": "jp.ksj.l03b",
+        "version": "2021",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（土地利用細分メッシュデータ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-2021.html）を加工して作成",
+        "defaultTable": "jp_land_use_100m"
+      },
+      {
+        "id": "jp.ksj.n13",
+        "version": "2024",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（道路データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html）を加工して作成",
+        "defaultTable": "jp_roads"
+      },
+      {
+        "id": "jp.estat.census2020_small_area",
+        "kind": "jp.census2020_small_area",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域（町丁・字等）境界データ」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_small_areas"
+      },
+      {
+        "id": "jp.estat.census2020_population",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 男女別人口総数及び世帯総数」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_population"
+      },
+      {
+        "id": "jp.estat.census2020_age",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 年齢（5歳階級、4区分）別、男女別人口」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_age"
+      },
+      {
+        "id": "jp.estat.census2020_household_size",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 世帯人員別一般世帯数」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_household_size"
+      },
+      {
+        "id": "jp.estat.census2020_family_type",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 世帯の家族類型別一般世帯数」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_family_type"
+      },
+      {
+        "id": "jp.estat.census2020_tenure",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 住宅の所有の関係別一般世帯数」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_tenure"
+      },
+      {
+        "id": "jp.estat.census2020_building_type",
+        "version": "2020-10-01",
+        "license": "政府統計の総合窓口（e-Stat）利用規約（政府標準利用規約 2.0 準拠。CC BY 4.0 互換） https://www.e-stat.go.jp/terms-of-use",
+        "attribution": "「令和2年国勢調査 小地域集計 住宅の建て方別世帯数」（総務省統計局）（政府統計の総合窓口(e-Stat) https://www.e-stat.go.jp/）を加工して作成",
+        "defaultTable": "jp_census2020_building_type"
+      },
+      {
+        "id": "jp.jma.forecast_regions",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（全国・地方予報区等）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_forecast_regions"
+      },
+      {
+        "id": "jp.jma.forecast_prefectures",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（府県予報区等）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_forecast_prefectures"
+      },
+      {
+        "id": "jp.jma.forecast_primary_subdivisions",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（一次細分区域等）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_forecast_primary_subdivisions"
+      },
+      {
+        "id": "jp.jma.forecast_municipality_groups",
+        "version": "2023-05-17",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等をまとめた地域等）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_forecast_municipality_groups"
+      },
+      {
+        "id": "jp.jma.municipalities_weather",
+        "version": "2026-02-26",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（気象警報等））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_weather"
+      },
+      {
+        "id": "jp.jma.municipalities_landslide",
+        "version": "2026-01-14",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（土砂災害警戒情報））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_landslide"
+      },
+      {
+        "id": "jp.jma.municipalities_river",
+        "version": "2024-10-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（指定河川洪水予報））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_river"
+      },
+      {
+        "id": "jp.jma.municipalities_risk",
+        "version": "2024-10-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（大雨危険度））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_risk"
+      },
+      {
+        "id": "jp.jma.municipalities_quake",
+        "version": "2024-11-28",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（地震津波関係））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_quake"
+      },
+      {
+        "id": "jp.jma.municipalities_volcano",
+        "version": "2024-12-26",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（市町村等（火山関係））」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_municipalities_volcano"
+      },
+      {
+        "id": "jp.jma.marine_regions",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（地方海上予報区）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_marine_regions"
+      },
+      {
+        "id": "jp.jma.eew_regions",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（緊急地震速報／地方予報区）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_eew_regions"
+      },
+      {
+        "id": "jp.jma.eew_prefectures",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（緊急地震速報／府県予報区）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_eew_prefectures"
+      },
+      {
+        "id": "jp.jma.earthquake_prefectures",
+        "version": "2019-01-25",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（地震情報／都道府県等）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_earthquake_prefectures"
+      },
+      {
+        "id": "jp.jma.earthquake_subdivisions",
+        "version": "2024-05-20",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（地震情報／細分区域）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_earthquake_subdivisions"
+      },
+      {
+        "id": "jp.jma.tsunami_regions",
+        "version": "2024-05-20",
+        "license": "気象庁ホームページの利用規約（公共データ利用規約 第1.0版（PDL1.0）に準拠。CC BY 4.0 互換）。気象業務法による利用の制約がある https://www.jma.go.jp/jma/kishou/info/coment.html",
+        "attribution": "気象庁「予報区等GISデータ（津波予報区）」（https://www.data.jma.go.jp/developer/gis.html）を加工して作成",
+        "defaultTable": "jp_jma_tsunami_regions"
+      },
+      {
+        "id": "global.ne.admin0",
+        "kind": "global.country",
+        "version": "5.1.1",
+        "license": "Public domain (Natural Earth terms of use: no permission needed, credit optional)",
+        "attribution": "Made with Natural Earth.",
+        "defaultTable": "ne_countries"
+      },
+      {
+        "id": "global.ne.admin1",
+        "version": "5.1.1",
+        "license": "Public domain (Natural Earth terms of use: no permission needed, credit optional)",
+        "attribution": "Made with Natural Earth.",
+        "defaultTable": "ne_admin1"
+      },
+      {
+        "id": "global.ne.places",
+        "version": "5.1.2",
+        "license": "Public domain (Natural Earth terms of use: no permission needed, credit optional)",
+        "attribution": "Made with Natural Earth.",
+        "defaultTable": "ne_places"
+      },
+      {
+        "id": "global.gb.adm0",
+        "version": "9469f09",
+        "license": "CC BY 4.0 (geoBoundaries) + the license of each country's source",
+        "attribution": "geoBoundaries (https://www.geoboundaries.org)",
+        "defaultTable": "gb_adm0"
+      },
+      {
+        "id": "global.gb.adm1",
+        "version": "9469f09",
+        "license": "CC BY 4.0 (geoBoundaries) + the license of each country's source",
+        "attribution": "geoBoundaries (https://www.geoboundaries.org)",
+        "defaultTable": "gb_adm1"
+      },
+      {
+        "id": "global.gb.adm2",
+        "version": "9469f09",
+        "license": "CC BY 4.0 (geoBoundaries) + the license of each country's source",
+        "attribution": "geoBoundaries (https://www.geoboundaries.org)",
+        "defaultTable": "gb_adm2"
+      },
+      {
+        "id": "global.gb.adm3",
+        "version": "9469f09",
+        "license": "CC BY 4.0 (geoBoundaries) + the license of each country's source",
+        "attribution": "geoBoundaries (https://www.geoboundaries.org)",
+        "defaultTable": "gb_adm3"
+      },
+      {
+        "id": "global.gb.adm4",
+        "version": "9469f09",
+        "license": "CC BY 4.0 (geoBoundaries) + the license of each country's source",
+        "attribution": "geoBoundaries (https://www.geoboundaries.org)",
+        "defaultTable": "gb_adm4"
+      },
+      {
+        "id": "global.cod.adm0",
+        "version": "2026-08-07",
+        "license": "CC BY-IGO 3.0 (most countries) / the license of each country's file",
+        "attribution": "OCHA Common Operational Datasets - Administrative Boundaries (COD-AB), via HDX (https://data.humdata.org)",
+        "defaultTable": "cod_adm0"
+      },
+      {
+        "id": "global.cod.adm1",
+        "version": "2026-08-07",
+        "license": "CC BY-IGO 3.0 (most countries) / the license of each country's file",
+        "attribution": "OCHA Common Operational Datasets - Administrative Boundaries (COD-AB), via HDX (https://data.humdata.org)",
+        "defaultTable": "cod_adm1"
+      },
+      {
+        "id": "global.cod.adm2",
+        "version": "2026-08-07",
+        "license": "CC BY-IGO 3.0 (most countries) / the license of each country's file",
+        "attribution": "OCHA Common Operational Datasets - Administrative Boundaries (COD-AB), via HDX (https://data.humdata.org)",
+        "defaultTable": "cod_adm2"
+      },
+      {
+        "id": "global.cod.adm3",
+        "version": "2026-08-07",
+        "license": "CC BY-IGO 3.0 (most countries) / the license of each country's file",
+        "attribution": "OCHA Common Operational Datasets - Administrative Boundaries (COD-AB), via HDX (https://data.humdata.org)",
+        "defaultTable": "cod_adm3"
+      },
+      {
+        "id": "global.cod.adm4",
+        "version": "2026-08-07",
+        "license": "CC BY-IGO 3.0 (most countries) / the license of each country's file",
+        "attribution": "OCHA Common Operational Datasets - Administrative Boundaries (COD-AB), via HDX (https://data.humdata.org)",
+        "defaultTable": "cod_adm4"
+      },
+      {
+        "id": "global.microsoft.buildings",
+        "version": "2026-02-03",
+        "license": "CDLA-Permissive-2.0",
+        "attribution": "Microsoft Global ML Building Footprints (CDLA-Permissive-2.0)",
+        "defaultTable": "ms_buildings"
+      },
+      {
+        "id": "global.google.buildings",
+        "version": "v3",
+        "license": "CC BY 4.0 or ODbL 1.0 (at your choice)",
+        "attribution": "Google Open Buildings v3",
+        "defaultTable": "google_buildings"
+      }
+    ],
+    "N03 の Plan": {
+      "version": 1,
+      "kind": "table",
+      "source": {
+        "type": "scenario",
+        "scopes": {
+          "pref": [
+            "13"
+          ]
+        }
+      },
+      "scenario": {
+        "id": "jp.ksj.n03",
+        "version": "2026-01-01"
+      },
+      "target": {
+        "schema": "golden_c",
+        "table": "jp_municipalities",
+        "create_schema": false,
+        "if_exists": "error"
+      },
+      "table_mode": "plain",
+      "format": "shapefile",
+      "columns": [
+        {
+          "source": "N03_001",
+          "name": "prefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_002",
+          "name": "subprefecture_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_003",
+          "name": "county_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_004",
+          "name": "municipality_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_005",
+          "name": "ward_name",
+          "type": "text"
+        },
+        {
+          "source": "N03_007",
+          "name": "municipality_code",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "type": "native",
+        "column": "geom",
+        "srid": 6668
+      },
+      "dissolve": {
+        "by": [
+          "N03_001",
+          "N03_002",
+          "N03_003",
+          "N03_004",
+          "N03_005",
+          "N03_007"
+        ]
+      }
+    },
+    "N03 の Plan の検証": {
+      "ok": true
+    },
+    "KEN_ALL の Plan の検証": {
+      "ok": true
+    },
+    "ファイルを渡す（閉域網）": {
+      "ok": true
+    },
+    "取得する URL（全国）": [
+      {
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_GML.zip",
+        "entry": "N03-20260101.shp"
+      }
+    ],
+    "取得する URL（都道府県）": [
+      {
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_13_GML.zip",
+        "entry": "N03-20260101_13.shp"
+      },
+      {
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_01_GML.zip",
+        "entry": "N03-20260101_01.shp"
+      }
+    ],
+    "許可するホスト": {
+      "国土数値情報": true,
+      "http": false,
+      "ポート": false,
+      "userinfo": false,
+      "別のホスト": false,
+      "メタデータのアドレス": false
+    },
+    "検証：scenario の無い自動取得": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source"
+          ],
+          "reason": "scenario_required"
+        }
+      ]
+    },
+    "検証：scenario の無い入れ替え（フェーズ 11 から普通のテーブルも入れ替えられる）": {
+      "ok": true
+    },
+    "検証：dissolve は native だけ": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "dissolve"
+          ],
+          "reason": "not_applicable"
+        }
+      ]
+    },
+    "検証：dissolve の by に無い列": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "columns",
+            0,
+            "source"
+          ],
+          "reason": "not_in_dissolve"
+        },
+        {
+          "path": [
+            "columns",
+            1,
+            "source"
+          ],
+          "reason": "not_in_dissolve"
+        },
+        {
+          "path": [
+            "columns",
+            2,
+            "source"
+          ],
+          "reason": "not_in_dissolve"
+        },
+        {
+          "path": [
+            "columns",
+            3,
+            "source"
+          ],
+          "reason": "not_in_dissolve"
+        },
+        {
+          "path": [
+            "columns",
+            4,
+            "source"
+          ],
+          "reason": "not_in_dissolve"
+        }
+      ]
+    },
+    "検証：知らない都道府県コード": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source",
+            "scopes",
+            "pref",
+            0
+          ],
+          "reason": "invalid_scope_value"
+        }
+      ]
+    }
+  },
+  "03 参照データの取り込み": {
+    "取り込む前の targets": {
+      "jp.municipality": {
+        "schema": "golden_c",
+        "table": "jp_municipalities",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false,
+        "master": "jp.area"
+      },
+      "jp.postal": {
+        "schema": "golden_c",
+        "table": "jp_postal_codes",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.census2020_small_area": {
+        "schema": "golden_c",
+        "table": "jp_census2020_small_areas",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_town": {
+        "schema": "golden_c",
+        "table": "jp_abr_towns",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_block": {
+        "schema": "golden_c",
+        "table": "jp_abr_blocks",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_residence": {
+        "schema": "golden_c",
+        "table": "jp_abr_residences",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_parcel": {
+        "schema": "golden_c",
+        "table": "jp_abr_parcels",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "global.country": {
+        "schema": "golden_c",
+        "table": "ne_countries",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      }
+    },
+    "N03（13・01 の 2 つの zip を UNION・コードごとに dissolve）": {
+      "status": "succeeded",
+      "row_count": 7,
+      "error": null,
+      "source_name": "jp.ksj.n03",
+      "table_uid": "<table:1>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "prefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "subprefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "county_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_name",
+            "type": "text"
+          },
+          {
+            "name": "ward_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_code",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "N03 の行": [
+      {
+        "municipality_code": "01101",
+        "prefecture_name": "北海道",
+        "subprefecture_name": "石狩振興局",
+        "municipality_name": "札幌市",
+        "ward_name": "中央区",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "municipality_code": "01110",
+        "prefecture_name": "北海道",
+        "subprefecture_name": "石狩振興局",
+        "municipality_name": "札幌市",
+        "ward_name": "手稲区",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "municipality_code": "01202",
+        "prefecture_name": "北海道",
+        "subprefecture_name": "渡島総合振興局",
+        "municipality_name": "函館市",
+        "ward_name": null,
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "municipality_code": "13000",
+        "prefecture_name": "東京都",
+        "subprefecture_name": null,
+        "municipality_name": "所属未定地",
+        "ward_name": null,
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "municipality_code": "13101",
+        "prefecture_name": "東京都",
+        "subprefecture_name": null,
+        "municipality_name": "千代田区",
+        "ward_name": null,
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "municipality_code": "13102",
+        "prefecture_name": "東京都",
+        "subprefecture_name": null,
+        "municipality_name": "中央区",
+        "ward_name": null,
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "municipality_code": "13103",
+        "prefecture_name": "東京都",
+        "subprefecture_name": null,
+        "municipality_name": "港区",
+        "ward_name": null,
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      }
+    ],
+    "N03 の tables_info（出典）": {
+      "uid": "<table:1>",
+      "type": "kazamap",
+      "status": "ready",
+      "source": {
+        "scenario": "jp.ksj.n03",
+        "version": "2026-01-01",
+        "title": "国土数値情報（国土交通省） › 行政区域（N03）",
+        "publisher": "国土交通省",
+        "license_class": "open",
+        "license": "オープンデータ（CC BY 4.0）",
+        "attribution": "「国土数値情報（行政区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html）を加工して作成",
+        "homepage": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
+        "imported_at": true
+      }
+    },
+    "KEN_ALL（同じホストへのリダイレクトをたどる・zip の中の CSV）": {
+      "status": "succeeded",
+      "row_count": 6,
+      "error": null,
+      "source_name": "jp.japanpost.ken_all",
+      "table_uid": "<table:2>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "municipality_code",
+            "type": "text"
+          },
+          {
+            "name": "old_postal_code",
+            "type": "text"
+          },
+          {
+            "name": "postal_code",
+            "type": "text"
+          },
+          {
+            "name": "prefecture_kana",
+            "type": "text"
+          },
+          {
+            "name": "municipality_kana",
+            "type": "text"
+          },
+          {
+            "name": "town_kana",
+            "type": "text"
+          },
+          {
+            "name": "prefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_name",
+            "type": "text"
+          },
+          {
+            "name": "town_name",
+            "type": "text"
+          },
+          {
+            "name": "town_has_multiple_postal_codes",
+            "type": "integer"
+          },
+          {
+            "name": "koaza_numbered",
+            "type": "integer"
+          },
+          {
+            "name": "has_chome",
+            "type": "integer"
+          },
+          {
+            "name": "postal_code_has_multiple_towns",
+            "type": "integer"
+          },
+          {
+            "name": "update_status",
+            "type": "integer"
+          },
+          {
+            "name": "change_reason",
+            "type": "integer"
+          }
+        ],
+        "geometry": null,
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "KEN_ALL の行": [
+      {
+        "municipality_code": "01110",
+        "postal_code": "0060001",
+        "municipality_name": "札幌市手稲区",
+        "town_name": "手稲本町",
+        "has_chome": 0
+      },
+      {
+        "municipality_code": "01101",
+        "postal_code": "0600000",
+        "municipality_name": "札幌市中央区",
+        "town_name": "以下に掲載がない場合",
+        "has_chome": 0
+      },
+      {
+        "municipality_code": "01101",
+        "postal_code": "0640941",
+        "municipality_name": "札幌市中央区",
+        "town_name": "旭ケ丘",
+        "has_chome": 0
+      },
+      {
+        "municipality_code": "13101",
+        "postal_code": "1000001",
+        "municipality_name": "千代田区",
+        "town_name": "千代田",
+        "has_chome": 0
+      },
+      {
+        "municipality_code": "13101",
+        "postal_code": "1009999",
+        "municipality_name": "千代田区",
+        "town_name": "（見本）",
+        "has_chome": 0
+      },
+      {
+        "municipality_code": "13102",
+        "postal_code": "1009999",
+        "municipality_name": "中央区",
+        "town_name": "（見本）",
+        "has_chome": 0
+      }
+    ],
+    "取りに行った URL": [
+      "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_13_GML.zip",
+      "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_01_GML.zip",
+      "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/utf_ken_all.zip",
+      "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/moved.zip"
+    ],
+    "取り込んだ後の targets": {
+      "jp.municipality": {
+        "schema": "golden_c",
+        "table": "jp_municipalities",
+        "exists": true,
+        "table_uid": "<table:1>",
+        "version": "2026-01-01",
+        "readable": true
+      },
+      "jp.postal": {
+        "schema": "golden_c",
+        "table": "jp_postal_codes",
+        "exists": true,
+        "table_uid": "<table:2>",
+        "version": "2026-09-30",
+        "readable": true
+      },
+      "jp.census2020_small_area": {
+        "schema": "golden_c",
+        "table": "jp_census2020_small_areas",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_town": {
+        "schema": "golden_c",
+        "table": "jp_abr_towns",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_block": {
+        "schema": "golden_c",
+        "table": "jp_abr_blocks",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_residence": {
+        "schema": "golden_c",
+        "table": "jp_abr_residences",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "jp.abr_parcel": {
+        "schema": "golden_c",
+        "table": "jp_abr_parcels",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      },
+      "global.country": {
+        "schema": "golden_c",
+        "table": "ne_countries",
+        "exists": false,
+        "table_uid": null,
+        "version": null,
+        "readable": false
+      }
+    },
+    "全国（許可していないホストへのリダイレクト → url_not_allowed）": {
+      "status": "failed",
+      "row_count": null,
+      "error": {
+        "reason": "url_not_allowed",
+        "message": "not allowed: evil.example.com"
+      },
+      "source_name": "jp.ksj.n03",
+      "table_uid": null,
+      "summary": null
+    },
+    "取りに行った URL（全国）": [
+      "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_GML.zip"
+    ],
+    "大きすぎる（Content-Length が上限を超える → fetch_failed）": {
+      "status": "failed",
+      "row_count": null,
+      "error": {
+        "reason": "fetch_failed",
+        "message": "too large: 4194305 bytes > 4194304 bytes"
+      },
+      "source_name": "jp.ksj.n03",
+      "table_uid": null,
+      "summary": null
+    },
+    "テーブルを残さない": 0
+  },
+  "04 code_join：自治体コード": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 13,
+      "error": null,
+      "source_name": "data.csv",
+      "table_uid": "<table:3>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "code",
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 4,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "code_join": {
+          "unmatched_keys": [
+            {
+              "key": "13999",
+              "rows": 1
+            }
+          ],
+          "invalid_rows": 2
+        }
+      }
+    },
+    "行": [
+      {
+        "code": "13101",
+        "name": "01 千代田区（5 桁）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "code": "131016",
+        "name": "02 千代田区（検査数字あり）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "code": "131017",
+        "name": "03 検査数字が合わない",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "1101",
+        "name": "04 先頭の 0 が落ちた札幌市中央区",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "01100",
+        "name": "05 札幌市（中央区＋手稲区）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 2
+      },
+      {
+        "code": "13100",
+        "name": "06 東京都特別区部（131xx すべて）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 4
+      },
+      {
+        "code": "13000",
+        "name": "07 東京都",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 3,
+        "area": 5
+      },
+      {
+        "code": "01000",
+        "name": "08 北海道",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 3
+      },
+      {
+        "code": "13999",
+        "name": "09 境界の無いコード",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "99999",
+        "name": "10 都道府県でない",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": null,
+        "name": "11 空",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "１３１０３",
+        "name": "12 全角",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "13101",
+        "name": "13 同じコードの 2 行目",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      }
+    ],
+    "空間インデックス": [
+      "CREATE INDEX muni_<idx> ON golden_c.muni_join USING gist (geom)",
+      "CREATE UNIQUE INDEX muni_join_pkey ON golden_c.muni_join USING btree (kz_uid)"
+    ],
+    "一時テーブルを残さない（ユーザのスキーマに kz_ のテーブルが無い）": 0
+  },
+  "04b code_join の入れ替え": {
+    "取り込み": {
+      "status": "succeeded",
+      "error": null,
+      "method": "swap",
+      "kept_columns": null
+    },
+    "行": [
+      {
+        "code": "01100",
+        "name": "札幌市",
+        "type": "ST_Polygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 2
+      }
+    ]
+  },
+  "05 code_join：郵便番号": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 6,
+      "error": null,
+      "source_name": "data.csv",
+      "table_uid": "<table:5>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "zip",
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 2,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "code_join": {
+          "unmatched_keys": [
+            {
+              "key": "9999999",
+              "rows": 1
+            }
+          ],
+          "invalid_rows": 1
+        }
+      }
+    },
+    "行": [
+      {
+        "zip": "060-0000",
+        "name": "01 札幌市中央区",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "zip": "640941",
+        "name": "02 先頭の 0 が落ちた（数値として読まれた）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "zip": "〒006-0001",
+        "name": "03 手稲区",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "zip": "100-9999",
+        "name": "04 2 つの区にまたがる（ST_Union）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 3
+      },
+      {
+        "zip": "999-9999",
+        "name": "05 KEN_ALL に無い",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "zip": "12345",
+        "name": "06 郵便番号でない",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      }
+    ]
+  },
+  "05b 変換・単数の型": {
+    "xy 9 系 → 4326": {
+      "import": {
+        "column": "geom",
+        "geom_type": "Point",
+        "srid": 4326
+      },
+      "type": "geometry(Point,4326)",
+      "wkt": [
+        "POINT(139.7671 35.6812)",
+        null
+      ]
+    },
+    "xy 9 系（変換しない）": {
+      "import": {
+        "column": "geom",
+        "geom_type": "Point",
+        "srid": 6677
+      }
+    },
+    "WKT の MULTIPOLYGON がすべて 1 パート → Polygon": {
+      "column": "geom",
+      "geom_type": "Polygon",
+      "srid": 4326
+    },
+    "WKT の MULTIPOLYGON に 2 パートのものがある → MultiPolygon のまま": {
+      "column": "geom",
+      "geom_type": "MultiPolygon",
+      "srid": 4326
+    },
+    "code_join：すべて 1 パート → Polygon・4326 に変換": {
+      "column": "geom",
+      "geom_type": "Polygon",
+      "srid": 4326
+    },
+    "code_join：飛び地がある → MultiPolygon": {
+      "column": "geom",
+      "geom_type": "MultiPolygon",
+      "srid": 6668
+    },
+    "code_join：世界メッシュで分ける（PG の中で）": {
+      "summary": {
+        "status": "succeeded",
+        "error": null,
+        "columns": [
+          {
+            "name": "code",
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "name": "world_mesh",
+            "type": "text"
+          },
+          {
+            "name": "src_no",
+            "type": "bigint"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Polygon",
+          "srid": 4326
+        },
+        "null_geometry_rows": 1
+      },
+      "rows": [
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393526",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.833
+        },
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393527",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.417
+        },
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393528",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.417
+        },
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393536",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.167
+        },
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393537",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.083
+        },
+        {
+          "code": "13101",
+          "name": "a",
+          "world_mesh": "2053393538",
+          "src_no": "1",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.083
+        },
+        {
+          "code": "13102",
+          "name": "b",
+          "world_mesh": "2053393526",
+          "src_no": "2",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.208
+        },
+        {
+          "code": "13102",
+          "name": "b",
+          "world_mesh": "2053393527",
+          "src_no": "2",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.625
+        },
+        {
+          "code": "13102",
+          "name": "b",
+          "world_mesh": "2053393536",
+          "src_no": "2",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.042
+        },
+        {
+          "code": "13102",
+          "name": "b",
+          "world_mesh": "2053393537",
+          "src_no": "2",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "area": 0.125
+        },
+        {
+          "code": "99999",
+          "name": "c",
+          "world_mesh": null,
+          "src_no": "3",
+          "type": null,
+          "srid": null,
+          "area": null
+        }
+      ]
+    },
+    "SRID を決める（native）では変換できない": false
+  },
+  "06 参照データを読めないロール": {
+    "取り込み": {
+      "status": "failed",
+      "row_count": null,
+      "error": {
+        "reason": "permission_denied",
+        "message": "permission denied for table jp_municipalities",
+        "sqlstate": "42501"
+      },
+      "source_name": "data.csv",
+      "table_uid": null,
+      "summary": null
+    },
+    "テーブルを残さない": 0,
+    "targets（読めない）": {
+      "schema": "golden_c",
+      "table": "jp_municipalities",
+      "exists": true,
+      "table_uid": "<table:1>",
+      "version": "2026-01-01",
+      "readable": false
+    },
+    "match（読めない → permission_denied）": {
+      "status": 403,
+      "reason": "permission_denied"
+    }
+  },
+  "07 入れ替え": {
+    "同名のテーブルがある（入れ替えなし → table_exists）": {
+      "accepted": {
+        "status": 409,
+        "reason": "table_exists"
+      }
+    },
+    "入れ替え（13 だけの新しい版）": {
+      "status": "succeeded",
+      "row_count": 4,
+      "error": null,
+      "source_name": "jp.ksj.n03",
+      "table_uid": "<table:1>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "prefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "subprefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "county_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_name",
+            "type": "text"
+          },
+          {
+            "name": "ward_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_code",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "sync": {
+          "if_exists": "replace",
+          "method": "truncate",
+          "inserted": 4,
+          "updated": null,
+          "deleted": null,
+          "unchanged": null
+        }
+      }
+    },
+    "OID が変わらない": true,
+    "tables_info の uid が変わらない": true,
+    "tables_info（版が変わる）": {
+      "uid": "<table:1>",
+      "type": "kazamap",
+      "status": "ready",
+      "source": {
+        "title": "国土数値情報（国土交通省） › 行政区域（N03）",
+        "license": "オープンデータ（CC BY 4.0）",
+        "version": "2027-01-01",
+        "homepage": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
+        "scenario": "jp.ksj.n03",
+        "publisher": "国土交通省",
+        "attribution": "「国土数値情報（行政区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html）を加工して作成",
+        "imported_at": true,
+        "license_class": "open"
+      }
+    },
+    "行": [
+      {
+        "municipality_code": "13000",
+        "parts": 1
+      },
+      {
+        "municipality_code": "13101",
+        "parts": 2
+      },
+      {
+        "municipality_code": "13102",
+        "parts": 1
+      },
+      {
+        "municipality_code": "13103",
+        "parts": 1
+      }
+    ],
+    "依存する VIEW がそのまま読める": [
+      {
+        "n": 4
+      }
+    ],
+    "シナリオで取り込んでいないテーブル（→ not_replaceable）": {
+      "accepted": {
+        "status": 409,
+        "reason": "not_replaceable"
+      }
+    },
+    "列がそろっていない（→ not_replaceable。何も変えない）": {
+      "取り込み": {
+        "status": "failed",
+        "row_count": null,
+        "error": {
+          "reason": "not_replaceable",
+          "message": "columns differ: prefecture_name text, subprefecture_name text, county_name text, municipality_name text, ward_name text, municipality_code text, geom geometry(MultiPolygon,6668), note text"
+        },
+        "source_name": "jp.ksj.n03",
+        "table_uid": null,
+        "summary": null
+      },
+      "行の数": 4
+    }
+  },
+  "08 後からジオメトリを追加": {
+    "応答": {
+      "status": 200,
+      "table_uid": "<table:13>",
+      "live_uid": null,
+      "column": "geom",
+      "geom_type": "MultiPolygon",
+      "srid": 6668,
+      "row_count": 3,
+      "null_geometry_rows": 1
+    },
+    "行": [
+      {
+        "code": "13101",
+        "name": "a",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "code": "01100",
+        "name": "b",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 2
+      },
+      {
+        "code": "999",
+        "name": "c",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      }
+    ],
+    "無い列": {
+      "status": 400,
+      "reason": "column_not_found"
+    }
+  },
+  "09 結合の見込み・SRID の採点": {
+    "match（自治体コード）": {
+      "values": 8,
+      "invalid": 1,
+      "matched": 5,
+      "unmatched_keys": [
+        {
+          "key": "13999",
+          "count": 2,
+          "status": "unknown"
+        }
+      ]
+    },
+    "match（郵便番号）": {
+      "values": 3,
+      "invalid": 0,
+      "matched": 2,
+      "unmatched_keys": [
+        {
+          "key": "9999999",
+          "count": 1
+        }
+      ]
+    },
+    "match（参照データにその地域が無い）": {
+      "values": 2,
+      "invalid": 0,
+      "matched": 1,
+      "unmatched_keys": [
+        {
+          "key": "47201",
+          "count": 1,
+          "status": "reference_missing",
+          "name": {
+            "en_US": "Naha-shi",
+            "ja_JP": "那覇市"
+          }
+        }
+      ]
+    },
+    "match（kind が違う）": {
+      "status": 400,
+      "reason": "invalid_request"
+    },
+    "locate": [
+      {
+        "code": "13101",
+        "prefecture_name": "東京都",
+        "municipality_name": "千代田区",
+        "ward_name": null
+      },
+      {
+        "code": "13101",
+        "prefecture_name": "東京都",
+        "municipality_name": "千代田区",
+        "ward_name": null
+      },
+      {
+        "code": "01110",
+        "prefecture_name": "北海道",
+        "municipality_name": "札幌市",
+        "ward_name": "手稲区"
+      },
+      null
+    ],
+    "locate（形が違う）": {
+      "status": 400,
+      "reason": "invalid_request"
+    }
+  },
+  "10 国勢調査の小地域": {
+    "コードの鍵": [
+      {
+        "value": "312010010",
+        "js": "312010010",
+        "pg": "312010010",
+        "same": true
+      },
+      {
+        "value": "31201002001",
+        "js": "31201002001",
+        "pg": "31201002001",
+        "same": true
+      },
+      {
+        "value": "31201",
+        "js": "31201",
+        "pg": "31201",
+        "same": true
+      },
+      {
+        "value": "11010010",
+        "js": "011010010",
+        "pg": "011010010",
+        "same": true
+      },
+      {
+        "value": 1101002001,
+        "js": "01101002001",
+        "pg": "01101002001",
+        "same": true
+      },
+      {
+        "value": "1101",
+        "js": "01101",
+        "pg": "01101",
+        "same": true
+      },
+      {
+        "value": "011010010",
+        "js": "011010010",
+        "pg": "011010010",
+        "same": true
+      },
+      {
+        "value": "481010010",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "3120100",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "３１２０１００１０",
+        "js": "312010010",
+        "pg": "312010010",
+        "same": true
+      },
+      {
+        "value": "312010010.0",
+        "js": "312010010",
+        "pg": "312010010",
+        "same": true
+      },
+      {
+        "value": " 31201-0010 ",
+        "js": "312010010",
+        "pg": "312010010",
+        "same": true
+      },
+      {
+        "value": "abc",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": "",
+        "js": null,
+        "pg": null,
+        "same": true
+      },
+      {
+        "value": null,
+        "js": null,
+        "pg": null,
+        "same": true
+      }
+    ],
+    "列の推定": {
+      "KEY_CODE（5・9・11 桁が混ざる）": true,
+      "KEY_CODE（5 桁だけ）": false,
+      "列名なし": false
+    },
+    "ジオメトリの推定（同じ KEY_CODE の名前のメッシュ統計と見分ける）": {
+      "小地域（鳥取県）": {
+        "type": "code_join",
+        "source": "KEY_CODE",
+        "code": "jp.census2020_small_area"
+      },
+      "小地域（沖縄県。先頭 2 桁がメッシュの範囲と重なる）": {
+        "type": "code_join",
+        "source": "KEY_CODE",
+        "code": "jp.census2020_small_area"
+      },
+      "小地域（11 桁だけ。先頭 2 桁がメッシュの範囲と重なる）": {
+        "type": "code_join",
+        "source": "KEY_CODE",
+        "code": "jp.census2020_small_area"
+      },
+      "メッシュ統計（3 次メッシュ）": {
+        "type": "grid",
+        "source": "KEY_CODE",
+        "grid": "jp.mesh"
+      },
+      "メッシュ統計（沖縄県の 1/2 メッシュ。先頭 2 桁が都道府県の範囲と重なる）": {
+        "type": "grid",
+        "source": "KEY_CODE",
+        "grid": "jp.mesh"
+      }
+    },
+    "境界の取り込み（都道府県ごとの zip を UNION。dissolve しない）": {
+      "status": "succeeded",
+      "row_count": 6,
+      "error": null,
+      "source_name": "jp.estat.census2020_small_area",
+      "table_uid": "<table:14>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "key_code",
+            "type": "text"
+          },
+          {
+            "name": "prefecture_code",
+            "type": "text"
+          },
+          {
+            "name": "city_code",
+            "type": "text"
+          },
+          {
+            "name": "s_area",
+            "type": "text"
+          },
+          {
+            "name": "prefecture_name",
+            "type": "text"
+          },
+          {
+            "name": "municipality_name",
+            "type": "text"
+          },
+          {
+            "name": "town_name",
+            "type": "text"
+          },
+          {
+            "name": "kigo_e",
+            "type": "text"
+          },
+          {
+            "name": "hcode",
+            "type": "integer"
+          },
+          {
+            "name": "area",
+            "type": "double precision"
+          },
+          {
+            "name": "perimeter",
+            "type": "double precision"
+          },
+          {
+            "name": "kihon1",
+            "type": "text"
+          },
+          {
+            "name": "kihon2",
+            "type": "text"
+          },
+          {
+            "name": "keycode1",
+            "type": "text"
+          },
+          {
+            "name": "keycode2",
+            "type": "text"
+          },
+          {
+            "name": "area_max_f",
+            "type": "text"
+          },
+          {
+            "name": "kigo_d",
+            "type": "text"
+          },
+          {
+            "name": "n_ken",
+            "type": "text"
+          },
+          {
+            "name": "n_city",
+            "type": "text"
+          },
+          {
+            "name": "kigo_i",
+            "type": "text"
+          },
+          {
+            "name": "kbsum",
+            "type": "integer"
+          },
+          {
+            "name": "population",
+            "type": "integer"
+          },
+          {
+            "name": "households",
+            "type": "integer"
+          },
+          {
+            "name": "x_code",
+            "type": "double precision"
+          },
+          {
+            "name": "y_code",
+            "type": "double precision"
+          },
+          {
+            "name": "kcode1",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Polygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "境界の行": [
+      {
+        "key_code": "011010010",
+        "town_name": "Asahigaoka",
+        "kigo_e": "E1",
+        "population": 40,
+        "srid": 6668
+      },
+      {
+        "key_code": "01101002001",
+        "town_name": "Odori 1",
+        "kigo_e": "E1",
+        "population": 30,
+        "srid": 6668
+      },
+      {
+        "key_code": "312010010",
+        "town_name": "Higashi",
+        "kigo_e": "E1",
+        "population": 120,
+        "srid": 6668
+      },
+      {
+        "key_code": "312010010",
+        "town_name": "Higashi",
+        "kigo_e": "E2",
+        "population": 0,
+        "srid": 6668
+      },
+      {
+        "key_code": "31201002001",
+        "town_name": "Nishi 1",
+        "kigo_e": "E1",
+        "population": 80,
+        "srid": 6668
+      },
+      {
+        "key_code": "31201002002",
+        "town_name": "Nishi 2",
+        "kigo_e": "E1",
+        "population": 60,
+        "srid": 6668
+      }
+    ],
+    "境界の索引": [
+      "CREATE INDEX jp_<idx> ON golden_c.jp_census2020_small_areas USING gist (geom)",
+      "CREATE INDEX jp_<idx> ON golden_c.jp_census2020_small_areas USING btree (key_code)",
+      "CREATE UNIQUE INDEX jp_census2020_small_areas_pkey ON golden_c.jp_census2020_small_areas USING btree (kz_uid)"
+    ],
+    "targets": {
+      "schema": "golden_c",
+      "table": "jp_census2020_small_areas",
+      "exists": true,
+      "table_uid": "<table:14>",
+      "version": "2020-10-01",
+      "readable": true
+    },
+    "code_join": {
+      "status": "succeeded",
+      "row_count": 12,
+      "error": null,
+      "source_name": "data.csv",
+      "table_uid": "<table:15>",
+      "summary": {
+        "live_uid": null,
+        "columns": [
+          {
+            "name": "code",
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "null_geometry_rows": 5,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "code_join": {
+          "unmatched_keys": [
+            {
+              "key": "31201009001",
+              "rows": 1
+            },
+            {
+              "key": "31999",
+              "rows": 1
+            }
+          ],
+          "invalid_rows": 2
+        }
+      }
+    },
+    "行": [
+      {
+        "code": "312010010",
+        "name": "01 9 桁（飛び地 → 2 パート）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "code": "31201002001",
+        "name": "02 11 桁",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "31201",
+        "name": "03 市区町村の合計の行（その市区町村の小地域の和）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 3,
+        "area": 4
+      },
+      {
+        "code": "312010020",
+        "name": "04 字丁目の合計の行（丁目の和）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 2,
+        "area": 2
+      },
+      {
+        "code": "11010010",
+        "name": "05 先頭の 0 が落ちた 9 桁",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "1101002001",
+        "name": "06 先頭の 0 が落ちた 11 桁",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "481010010",
+        "name": "07 都道府県でない",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "3120100",
+        "name": "08 桁が合わない",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": null,
+        "name": "09 空",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "31201002002",
+        "name": "10 11 桁（丁目）",
+        "type": "ST_MultiPolygon",
+        "srid": 6668,
+        "parts": 1,
+        "area": 1
+      },
+      {
+        "code": "31201009001",
+        "name": "11 境界に無い 11 桁",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      },
+      {
+        "code": "31999",
+        "name": "12 境界に無い市区町村",
+        "type": null,
+        "srid": null,
+        "parts": null,
+        "area": null
+      }
+    ],
+    "match（一致・その鍵で始まる行がある・無い）": {
+      "values": 7,
+      "invalid": 1,
+      "matched": 4,
+      "unmatched_keys": [
+        {
+          "key": "31201009001",
+          "count": 1
+        },
+        {
+          "key": "31999",
+          "count": 1
+        }
+      ]
+    },
+    "match（都道府県のコード 31000・47000 は結べない）": {
+      "values": 3,
+      "invalid": 0,
+      "matched": 1,
+      "unmatched_keys": [
+        {
+          "key": "31000",
+          "count": 1
+        },
+        {
+          "key": "47000",
+          "count": 1
+        }
+      ]
+    },
+    "統計の表のシナリオ": {
+      "要る参照データ": [
+        "jp.census2020_small_area"
+      ],
+      "参照データなしの Plan のジオメトリ": {
+        "type": "none"
+      },
+      "参照データありの Plan のジオメトリ": {
+        "type": "code_join",
+        "source": "KEY_CODE",
+        "code": "jp.census2020_small_area",
+        "column": "geom"
+      },
+      "API の Plan のジオメトリ（参照データを読めるロール）": {
+        "status": 200,
+        "geometry": {
+          "type": "code_join",
+          "source": "KEY_CODE",
+          "code": "jp.census2020_small_area",
+          "column": "geom"
+        }
+      },
+      "API の Plan のジオメトリ（参照データを読めないロール）": {
+        "status": 200,
+        "geometry": {
+          "type": "none"
+        }
+      },
+      "参照データなしで取り込み": {
+        "status": "succeeded",
+        "error": null,
+        "row_count": 5,
+        "geometry": null
+      },
+      "参照データありで取り込み": {
+        "status": "succeeded",
+        "error": null,
+        "row_count": 5,
+        "geometry": {
+          "column": "geom",
+          "geom_type": "MultiPolygon",
+          "srid": 6668
+        },
+        "code_join": {
+          "unmatched_keys": [],
+          "invalid_rows": 0
+        }
+      },
+      "行": [
+        {
+          "key_code": "31201",
+          "hyosyo": 1,
+          "municipality_name": "鳥取市",
+          "town_name": null,
+          "population": 260,
+          "male": 130,
+          "female": 130,
+          "households": 100,
+          "parts": 3,
+          "area": 4
+        },
+        {
+          "key_code": "312010010",
+          "hyosyo": 2,
+          "municipality_name": "鳥取市",
+          "town_name": "東町",
+          "population": 120,
+          "male": 60,
+          "female": 60,
+          "households": 50,
+          "parts": 2,
+          "area": 2
+        },
+        {
+          "key_code": "312010020",
+          "hyosyo": 3,
+          "municipality_name": "鳥取市",
+          "town_name": "西町",
+          "population": 140,
+          "male": 70,
+          "female": 70,
+          "households": 50,
+          "parts": 2,
+          "area": 2
+        },
+        {
+          "key_code": "31201002001",
+          "hyosyo": 4,
+          "municipality_name": "鳥取市",
+          "town_name": "西町一丁目",
+          "population": 80,
+          "male": 40,
+          "female": 40,
+          "households": 30,
+          "parts": 1,
+          "area": 1
+        },
+        {
+          "key_code": "31201002002",
+          "hyosyo": 4,
+          "municipality_name": "鳥取市",
+          "town_name": "西町二丁目",
+          "population": 60,
+          "male": null,
+          "female": null,
+          "households": 20,
+          "parts": 1,
+          "area": 1
+        }
+      ]
+    }
+  },
+  "11 e-Stat の市区町村の候補（地域のマスター）": {
+    "status": 200,
+    "件数（市区町村と政令市の区）": 1916,
+    "鳥取市": {
+      "value": "31201",
+      "label": "鳥取県鳥取市",
+      "labels": {
+        "en_US": "Tottori-shi, Tottori-ken",
+        "ja_JP": "鳥取県鳥取市"
+      },
+      "parents": [
+        "31"
+      ],
+      "bbox": [
+        [
+          133.94603,
+          35.27168,
+          134.44077,
+          35.57314
+        ]
+      ]
+    },
+    "浜松市（政令市そのもの）": {
+      "value": "22130",
+      "label": "静岡県浜松市",
+      "labels": {
+        "en_US": "Hamamatsu-shi, Shizuoka-ken",
+        "ja_JP": "静岡県浜松市"
+      },
+      "parents": [
+        "22"
+      ]
+    },
+    "浜松市の旧区（中区。2024 年に廃止）": {
+      "value": "22131",
+      "label": "静岡県浜松市中区",
+      "labels": {
+        "en_US": "Naka-ku, Hamamatsu-shi, Shizuoka-ken",
+        "ja_JP": "静岡県浜松市中区"
+      },
+      "parents": [
+        "22130",
+        "22"
+      ],
+      "bbox": [
+        [
+          137.68046,
+          34.6804,
+          137.7615,
+          34.78344
+        ]
+      ]
+    },
+    "浜松市の新しい区（中央区。2024 年から）は出ない": null,
+    "鳥取県で絞った件数（祖先に 31）": 19,
+    "静岡県で絞ると浜松市の旧区も入る": true,
+    "値の順": true,
+    "北方領土の 6 村は出ない（exclude）": 0,
+    "ABR の地番の候補（6 桁の lg_code・現存）": {
+      "status": 200,
+      "count": 1918,
+      "米子市": {
+        "value": "312029",
+        "label": "鳥取県米子市",
+        "labels": {
+          "en_US": "Yonago-shi, Tottori-ken",
+          "ja_JP": "鳥取県米子市"
+        },
+        "parents": [
+          "31"
+        ],
+        "bbox": [
+          [
+            133.22685,
+            35.37407,
+            133.48055,
+            35.50098
+          ]
+        ]
+      },
+      "浜松市中央区": {
+        "value": "221384",
+        "label": "静岡県浜松市中央区",
+        "labels": {
+          "en_US": "Chuo-ku, Hamamatsu-shi, Shizuoka-ken",
+          "ja_JP": "静岡県浜松市中央区"
+        },
+        "parents": [
+          "22130",
+          "22"
+        ],
+        "bbox": [
+          [
+            137.56591,
+            34.64634,
+            137.82248,
+            34.80627
+          ]
+        ]
+      }
+    },
+    "都道府県の範囲の bbox（PREF_SCOPE の bbox）": {
+      "status": 200,
+      "count": 47,
+      "bbox のある件数": 0,
+      "静岡県": {
+        "value": "22",
+        "label": "静岡県",
+        "labels": {
+          "ja_JP": "静岡県"
+        },
+        "bbox": [
+          [
+            137.47411,
+            34.57214,
+            139.17656,
+            35.64596
+          ]
+        ]
+      }
+    },
+    "中身の無い zip は取得の失敗": {
+      "status": "failed",
+      "error": {
+        "reason": "fetch_failed",
+        "message": "empty zip: https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=31999&coordSys=1&format=shape&downloadType=5&datum=2011"
+      }
+    }
+  },
+  "12 境界の参照データが無いときは地域のマスターで結ぶ": {
+    "取り込み": {
+      "status": "succeeded",
+      "error": null,
+      "geometry": {
+        "column": "geom",
+        "geom_type": "MultiPolygon",
+        "srid": 4326
+      },
+      "null_geometry_rows": 2,
+      "code_join": {
+        "unmatched_keys": [
+          {
+            "key": "13999",
+            "rows": 1
+          }
+        ],
+        "invalid_rows": 1,
+        "master": {
+          "master": "jp.area",
+          "pack": "jp",
+          "pack_version": true,
+          "sha256": true,
+          "as_of": "2026-01-01",
+          "license": "CC BY 4.0",
+          "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+        }
+      }
+    },
+    "行": [
+      {
+        "value": "13101",
+        "name": "01 千代田区",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "infinity",
+        "same_as_master": true
+      },
+      {
+        "value": "131016",
+        "name": "02 千代田区（検査数字あり）",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "infinity",
+        "same_as_master": true
+      },
+      {
+        "value": "01100",
+        "name": "03 札幌市（政令市そのものの形）",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "infinity",
+        "same_as_master": true
+      },
+      {
+        "value": "13000",
+        "name": "04 東京都（都道府県の形）",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "infinity",
+        "same_as_master": true
+      },
+      {
+        "value": "22131",
+        "name": "05 浜松市の旧中区（2024 年に廃止。2023 年の N03 の形）",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "2024-01-01",
+        "same_as_master": true
+      },
+      {
+        "value": "22138",
+        "name": "06 浜松市の中央区（2024 年から）",
+        "type": "ST_MultiPolygon",
+        "srid": 4326,
+        "master_valid_to": "infinity",
+        "same_as_master": true
+      },
+      {
+        "value": "13999",
+        "name": "07 マスターに無いコード",
+        "type": null,
+        "srid": null,
+        "master_valid_to": null,
+        "same_as_master": null
+      },
+      {
+        "value": "99999",
+        "name": "08 都道府県でない",
+        "type": null,
+        "srid": null,
+        "master_valid_to": null,
+        "same_as_master": null
+      }
+    ],
+    "properties.code_join_master": {
+      "master": "jp.area",
+      "pack": "jp",
+      "pack_version": true,
+      "sha256": true,
+      "as_of": "2026-01-01",
+      "license": "CC BY 4.0",
+      "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+    },
+    "時点 as_of 2020-10-01": {
+      "status": "succeeded",
+      "error": null,
+      "master": {
+        "master": "jp.area",
+        "pack": "jp",
+        "pack_version": true,
+        "sha256": true,
+        "as_of": "2020-10-01",
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+      },
+      "行": [
+        {
+          "value": "22130",
+          "name": "01 浜松市",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": "infinity",
+          "same_as_master": true
+        },
+        {
+          "value": "22131",
+          "name": "02 中区",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": "2024-01-01",
+          "same_as_master": true
+        },
+        {
+          "value": "22138",
+          "name": "03 中央区",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": "infinity",
+          "same_as_master": true
+        },
+        {
+          "value": "13101",
+          "name": "04 千代田区",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": "infinity",
+          "same_as_master": true
+        }
+      ],
+      "浜松市は形の無い版なので今の版と同じ形": true,
+      "検証：日付でない as_of": {
+        "ok": false,
+        "issues": [
+          {
+            "path": [
+              "geometry",
+              "as_of"
+            ],
+            "reason": "custom"
+          }
+        ]
+      }
+    },
+    "郵便番号（KEN_ALL の自治体コードの形の和）": {
+      "status": "succeeded",
+      "error": null,
+      "master": {
+        "master": "jp.area",
+        "pack": "jp",
+        "pack_version": true,
+        "sha256": true,
+        "as_of": "2026-01-01",
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+      },
+      "unmatched_keys": [
+        {
+          "key": "9999999",
+          "rows": 1
+        }
+      ],
+      "行": [
+        {
+          "value": "060-0000",
+          "name": "01 札幌市中央区",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": "infinity",
+          "same_as_master": true
+        },
+        {
+          "value": "100-9999",
+          "name": "02 2 つの区にまたがる",
+          "type": "ST_Polygon",
+          "srid": 4326,
+          "master_valid_to": null,
+          "same_as_master": true
+        },
+        {
+          "value": "999-9999",
+          "name": "03 KEN_ALL に無い",
+          "type": null,
+          "srid": null,
+          "master_valid_to": null,
+          "same_as_master": null
+        }
+      ]
+    },
+    "後からジオメトリを追加": {
+      "status": 200,
+      "geom_type": "Polygon",
+      "srid": 4326,
+      "null_geometry_rows": 1,
+      "code_join_master": {
+        "master": "jp.area",
+        "pack": "jp",
+        "pack_version": true,
+        "sha256": true,
+        "as_of": "2026-01-01",
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+      },
+      "properties.code_join_master（判断 4-G）": {
+        "pack": "jp",
+        "as_of": "2026-01-01",
+        "master": "jp.area",
+        "sha256": true,
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成",
+        "pack_version": true
+      }
+    },
+    "match（自治体コード）": {
+      "values": 5,
+      "invalid": 1,
+      "matched": 3,
+      "unmatched_keys": [
+        {
+          "key": "13999",
+          "count": 1,
+          "status": "unknown"
+        }
+      ],
+      "abolished_keys": [
+        {
+          "key": "22131",
+          "count": 1,
+          "status": "abolished",
+          "valid_to": "2024-01-01",
+          "name": {
+            "en_US": "Naka-ku",
+            "ja_JP": "中区"
+          }
+        }
+      ],
+      "master": {
+        "master": "jp.area",
+        "pack": "jp",
+        "pack_version": true,
+        "sha256": true,
+        "as_of": "2026-01-01",
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+      }
+    },
+    "match（郵便番号）": {
+      "values": 3,
+      "invalid": 0,
+      "matched": 2,
+      "unmatched_keys": [
+        {
+          "key": "9999999",
+          "count": 1
+        }
+      ],
+      "master": {
+        "master": "jp.area",
+        "pack": "jp",
+        "pack_version": true,
+        "sha256": true,
+        "as_of": "2026-01-01",
+        "license": "CC BY 4.0",
+        "attribution": "「統計LOD」（総務省統計局）、「国土数値情報（行政区域データ）」（国土交通省）を加工して作成"
+      }
+    },
+    "targets（N03 が無い → master）": {
+      "schema": "golden_c",
+      "table": "jp_municipalities",
+      "exists": false,
+      "table_uid": null,
+      "version": null,
+      "readable": false,
+      "master": "jp.area"
+    },
+    "locate（マスターの現存の形）": [
+      {
+        "code": "13109",
+        "prefecture_name": "東京都",
+        "municipality_name": "品川区",
+        "ward_name": null
+      },
+      {
+        "code": "13109",
+        "prefecture_name": "東京都",
+        "municipality_name": "品川区",
+        "ward_name": null
+      },
+      {
+        "code": "01106",
+        "prefecture_name": "北海道",
+        "municipality_name": "札幌市",
+        "ward_name": "南区"
+      },
+      {
+        "code": "22222",
+        "prefecture_name": "静岡県",
+        "municipality_name": "伊豆市",
+        "ward_name": null
+      },
+      {
+        "code": "22138",
+        "prefecture_name": "静岡県",
+        "municipality_name": "浜松市",
+        "ward_name": "中央区"
+      }
+    ],
+    "一時テーブルを残さない": 0,
+    "match（N03 があるとき・結べない鍵の状態）": {
+      "values": 3,
+      "invalid": 0,
+      "matched": 1,
+      "unmatched_keys": [
+        {
+          "key": "13999",
+          "count": 1,
+          "status": "unknown"
+        },
+        {
+          "key": "22131",
+          "count": 1,
+          "status": "abolished",
+          "valid_to": "2024-01-01",
+          "name": {
+            "en_US": "Naka-ku",
+            "ja_JP": "中区"
+          }
+        }
+      ]
+    },
+    "N03 を戻して入れ替え（code_join_master が外れる）": {
+      "status": "succeeded",
+      "method": "swap",
+      "master": null,
+      "properties.code_join_master": null
+    }
+  }
+}

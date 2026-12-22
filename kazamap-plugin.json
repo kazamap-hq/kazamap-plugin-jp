@@ -1,0 +1,10 @@
+{
+    "id": "all_jp",
+    "apiVersion": 1,
+    "version": "0.1.0",
+    "kind": "bundle",
+    "name": { "ja_JP": "日本用パック", "en_US": "Japan (all packs)" },
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }],
+    "packs": [{ "path": "jp" }, { "path": "ja_jp" }, { "path": "jp_crs" }]
+}

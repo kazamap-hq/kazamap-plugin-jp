@@ -1,0 +1,851 @@
+{
+  "server": {
+    "inputs": [
+      {
+        "input": "shops_2024_01.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "shops_2024_02.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "shops_2025_01.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "other.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "data/table.tsv",
+        "kind": "data",
+        "format": "tsv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "sjis/tokyo_points.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "kana.csv",
+        "kind": "data",
+        "format": "csv",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "2024/s.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "2025/s.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "other/s.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "noprj/tokyo.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "broken/bad.shp",
+        "kind": "data",
+        "format": "shapefile",
+        "status": "failed",
+        "error": "(error)"
+      },
+      {
+        "input": "geo/p6677.geojson",
+        "kind": "data",
+        "format": "geojson",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "geo/p4326.geojson",
+        "kind": "data",
+        "format": "geojson",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "places.kmz",
+        "kind": "data",
+        "format": "kmz",
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "readme.txt",
+        "kind": "not_gis",
+        "format": null,
+        "status": "done",
+        "error": null
+      },
+      {
+        "input": "book.xlsx",
+        "kind": "unsupported",
+        "format": null,
+        "status": "done",
+        "error": null
+      }
+    ],
+    "files": [
+      {
+        "path": "shops_2024_01.csv",
+        "format": "csv",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "id",
+            "name",
+            "lon",
+            "lat"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "shops_2024_02.csv",
+        "format": "csv",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "id",
+            "name",
+            "lon",
+            "lat"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "shops_2025_01.csv",
+        "format": "csv",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "id",
+            "name",
+            "lon",
+            "lat",
+            "phone"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "other.csv",
+        "format": "csv",
+        "content": {
+          "shape": null,
+          "columns": [
+            "code",
+            "value"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "data/table.tsv",
+        "format": "tsv",
+        "content": {
+          "shape": null,
+          "columns": [
+            "k",
+            "v"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "sjis/tokyo_points.csv",
+        "format": "csv",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "名称",
+            "住所",
+            "X",
+            "Y"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "kana.csv",
+        "format": "csv",
+        "content": {
+          "shape": null,
+          "columns": [
+            "name",
+            "code"
+          ],
+          "srid": null
+        },
+        "doubtful": true
+      },
+      {
+        "path": "2024/s.shp",
+        "format": "shapefile",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "OGC_FID",
+            "id",
+            "name",
+            "geom"
+          ],
+          "srid": 6677
+        }
+      },
+      {
+        "path": "2025/s.shp",
+        "format": "shapefile",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "OGC_FID",
+            "id",
+            "name",
+            "geom"
+          ],
+          "srid": 6677
+        }
+      },
+      {
+        "path": "other/s.shp",
+        "format": "shapefile",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "OGC_FID",
+            "id",
+            "name",
+            "tel",
+            "geom"
+          ],
+          "srid": 6677
+        }
+      },
+      {
+        "path": "noprj/tokyo.shp",
+        "format": "shapefile",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "OGC_FID",
+            "名称",
+            "住所",
+            "geom"
+          ],
+          "srid": null
+        }
+      },
+      {
+        "path": "broken/bad.shp",
+        "format": "shapefile",
+        "content": null
+      },
+      {
+        "path": "geo/p6677.geojson",
+        "format": "geojson",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "name",
+            "n"
+          ],
+          "srid": 6677
+        }
+      },
+      {
+        "path": "geo/p4326.geojson",
+        "format": "geojson",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "name",
+            "n"
+          ],
+          "srid": 4326
+        }
+      },
+      {
+        "path": "places.kmz",
+        "format": "kmz",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "Name",
+            "Description",
+            "kind"
+          ],
+          "srid": 4326
+        }
+      }
+    ],
+    "progress": [
+      "0/16",
+      "1/16",
+      "2/16",
+      "3/16",
+      "4/16",
+      "5/16",
+      "6/16",
+      "7/16",
+      "8/16",
+      "9/16",
+      "10/16",
+      "11/16",
+      "12/16",
+      "13/16",
+      "14/16",
+      "15/16",
+      "16/16"
+    ],
+    "left_in_work_dir": []
+  },
+  "webui_inputs": [
+    {
+      "input": "shops_2024_01.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "shops_2024_02.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "shops_2025_01.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "other.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "data/table.tsv",
+      "kind": "data",
+      "format": "tsv",
+      "status": "done"
+    },
+    {
+      "input": "sjis/tokyo_points.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "kana.csv",
+      "kind": "data",
+      "format": "csv",
+      "status": "done"
+    },
+    {
+      "input": "2024/s.shp",
+      "kind": "data",
+      "format": "shapefile",
+      "status": "done"
+    },
+    {
+      "input": "2025/s.shp",
+      "kind": "data",
+      "format": "shapefile",
+      "status": "done"
+    },
+    {
+      "input": "other/s.shp",
+      "kind": "data",
+      "format": "shapefile",
+      "status": "done"
+    },
+    {
+      "input": "noprj/tokyo.shp",
+      "kind": "data",
+      "format": "shapefile",
+      "status": "done"
+    },
+    {
+      "input": "broken/bad.shp",
+      "kind": "data",
+      "format": "shapefile",
+      "status": "failed"
+    },
+    {
+      "input": "geo/p6677.geojson",
+      "kind": "data",
+      "format": "geojson",
+      "status": "done"
+    },
+    {
+      "input": "geo/p4326.geojson",
+      "kind": "data",
+      "format": "geojson",
+      "status": "done"
+    },
+    {
+      "input": "places.kmz",
+      "kind": "data",
+      "format": "kmz",
+      "status": "done"
+    },
+    {
+      "input": "readme.txt",
+      "kind": "not_gis",
+      "format": null,
+      "status": "done"
+    },
+    {
+      "input": "book.xlsx",
+      "kind": "unsupported",
+      "format": null,
+      "status": "done"
+    }
+  ],
+  "same_files": true,
+  "grouping": {
+    "auto": [
+      {
+        "series": "csv\u0000shops_#_#",
+        "name": "shops_2024",
+        "files": [
+          "shops_2024_01.csv",
+          "shops_2024_02.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000shops_#_#",
+        "name": "shops_2025_01",
+        "files": [
+          "shops_2025_01.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000other",
+        "name": "other",
+        "files": [
+          "other.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "tsv\u0000table",
+        "name": "table",
+        "files": [
+          "data/table.tsv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000tokyo_points",
+        "name": "tokyo_points",
+        "files": [
+          "sjis/tokyo_points.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000kana",
+        "name": "kana",
+        "files": [
+          "kana.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s",
+        "files": [
+          "2024/s.shp",
+          "2025/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s_2",
+        "files": [
+          "other/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000tokyo",
+        "name": "tokyo",
+        "files": [
+          "noprj/tokyo.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000bad",
+        "name": "bad",
+        "files": [
+          "broken/bad.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "geojson\u0000p#",
+        "name": "p6677",
+        "files": [
+          "geo/p6677.geojson"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "geojson\u0000p#",
+        "name": "p4326",
+        "files": [
+          "geo/p4326.geojson"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "kmz\u0000places",
+        "name": "places",
+        "files": [
+          "places.kmz"
+        ],
+        "rule": null,
+        "uniform": true
+      }
+    ],
+    "rules": [
+      {
+        "series": "rule\u0000shops",
+        "name": "shops",
+        "files": [
+          "shops_2024_01.csv",
+          "shops_2024_02.csv",
+          "shops_2025_01.csv"
+        ],
+        "rule": 0,
+        "uniform": false
+      },
+      {
+        "series": "single\u0000other.csv",
+        "name": "other",
+        "files": [
+          "other.csv"
+        ],
+        "rule": 1,
+        "uniform": true
+      },
+      {
+        "series": "tsv\u0000table",
+        "name": "table",
+        "files": [
+          "data/table.tsv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000tokyo_points",
+        "name": "tokyo_points",
+        "files": [
+          "sjis/tokyo_points.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000kana",
+        "name": "kana",
+        "files": [
+          "kana.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s",
+        "files": [
+          "2024/s.shp",
+          "2025/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s_2",
+        "files": [
+          "other/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000tokyo",
+        "name": "tokyo",
+        "files": [
+          "noprj/tokyo.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000bad",
+        "name": "bad",
+        "files": [
+          "broken/bad.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "geojson\u0000p#",
+        "name": "p6677",
+        "files": [
+          "geo/p6677.geojson"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "geojson\u0000p#",
+        "name": "p4326",
+        "files": [
+          "geo/p4326.geojson"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "kmz\u0000places",
+        "name": "places",
+        "files": [
+          "places.kmz"
+        ],
+        "rule": null,
+        "uniform": true
+      }
+    ],
+    "merge_srid": [
+      {
+        "series": "csv\u0000shops_#_#",
+        "name": "shops_2024",
+        "files": [
+          "shops_2024_01.csv",
+          "shops_2024_02.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000shops_#_#",
+        "name": "shops_2025_01",
+        "files": [
+          "shops_2025_01.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000other",
+        "name": "other",
+        "files": [
+          "other.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "tsv\u0000table",
+        "name": "table",
+        "files": [
+          "data/table.tsv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000tokyo_points",
+        "name": "tokyo_points",
+        "files": [
+          "sjis/tokyo_points.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "csv\u0000kana",
+        "name": "kana",
+        "files": [
+          "kana.csv"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s",
+        "files": [
+          "2024/s.shp",
+          "2025/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000s",
+        "name": "s_2",
+        "files": [
+          "other/s.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000tokyo",
+        "name": "tokyo",
+        "files": [
+          "noprj/tokyo.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "shapefile\u0000bad",
+        "name": "bad",
+        "files": [
+          "broken/bad.shp"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "geojson\u0000p#",
+        "name": "p",
+        "files": [
+          "geo/p6677.geojson",
+          "geo/p4326.geojson"
+        ],
+        "rule": null,
+        "uniform": true
+      },
+      {
+        "series": "kmz\u0000places",
+        "name": "places",
+        "files": [
+          "places.kmz"
+        ],
+        "rule": null,
+        "uniform": true
+      }
+    ]
+  },
+  "same_grouping": true,
+  "kmz_bomb": "archive_too_large",
+  "kmz_bomb_large_limit": [
+    {
+      "path": "big.kmz",
+      "format": "kmz",
+      "content": {
+        "shape": null,
+        "columns": [
+          "Name",
+          "Description"
+        ],
+        "srid": 4326
+      }
+    }
+  ],
+  "single_csv": {
+    "inputs": [
+      {
+        "input": "tokyo.csv",
+        "status": "done",
+        "encoding": "shift_jis"
+      }
+    ],
+    "files": [
+      {
+        "path": "tokyo.csv",
+        "format": "csv",
+        "content": {
+          "shape": "point",
+          "columns": [
+            "名称",
+            "住所",
+            "X",
+            "Y"
+          ],
+          "srid": null
+        }
+      }
+    ]
+  },
+  "single_without_format": "invalid_request",
+  "broken_zip": "read_failed",
+  "lying_size_server": [
+    {
+      "input": "a.csv",
+      "status": "failed",
+      "error": "runs past the end"
+    },
+    {
+      "input": "b.csv",
+      "status": "done",
+      "error": null
+    }
+  ],
+  "lying_size_stream": "PrereadTruncatedError: zip entry runs past the end of the file",
+  "duckdb_open_failed": "read_failed: DuckDB could not be opened"
+}

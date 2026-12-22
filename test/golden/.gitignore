@@ -1,0 +1,2 @@
+# Actual results when the comparison differs (written by compareGolden in the core common.ts)
+*.golden.actual.json

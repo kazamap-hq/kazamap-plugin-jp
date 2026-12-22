@@ -1,0 +1,1324 @@
+{
+  "names": {
+    "FG-GML-533945-BldA-20230401-0001.xml": "BldA",
+    "PackDLMap/FG-GML-533945-RdEdg-20230401-0001.zip": "RdEdg",
+    "FG-GML-5339-45-DEM5A-20161001.xml": "DEM5A",
+    "FG-GML-5339-45-dem10b-20161001.xml": "DEM10B",
+    "readme.txt": null,
+    "BldA.xml": null,
+    "FG-GML-533975-11-20251001.zip": null,
+    "FG-GML-533975-ALL-20251001.zip": null
+  },
+  "packs": {
+    "FG-GML-533975-11-20251001.zip": "11",
+    "FG-GML-533975-ALL-20251001.zip": "ALL",
+    "FG-GML-533975-BldA-20251001-0001.xml": null,
+    "FG-GML-533925-DEM5A-20250822.zip": null,
+    "FG-GML-533975-11-20251001-0001.xml": null
+  },
+  "archive": {
+    "sniff": "jp.fgd",
+    "sniff_shapefile": "shapefile",
+    "sniff_bulk": "jp.fgd",
+    "sniff_geojson": "geojson",
+    "sniff_geojson_with_meta": [
+      "geojson",
+      [
+        "data/a.geojson"
+      ]
+    ],
+    "sniff_csv_with_json": [
+      "csv",
+      []
+    ],
+    "sniff_meta_only": null,
+    "sniff_mac_junk": [
+      "a.json"
+    ],
+    "vector_classes": [
+      "AdmPt",
+      "BldA",
+      "RdEdg"
+    ],
+    "dem_classes": [
+      "DEM5A"
+    ],
+    "is_xml": [
+      true,
+      false
+    ]
+  },
+  "scan": {
+    "blda": {
+      "BldA": {
+        "properties": [
+          "fid",
+          "lfSpanFr|timePosition",
+          "devDate|timePosition",
+          "orgGILvl",
+          "vis",
+          "type"
+        ],
+        "geometry": {
+          "name": "area",
+          "type": "Polygon"
+        },
+        "srsName": "fguuid:jgd2011.bl"
+      }
+    },
+    "admpt": {
+      "AdmPt": {
+        "properties": [
+          "fid",
+          "lfSpanFr|timePosition",
+          "devDate|timePosition",
+          "orgGILvl",
+          "vis",
+          "lfSpanTo",
+          "type",
+          "name",
+          "admCode"
+        ],
+        "geometry": {
+          "name": "pos",
+          "type": "Point"
+        },
+        "srsName": "fguuid:jgd2011.bl"
+      }
+    },
+    "dem": {
+      "DEM": {
+        "properties": [
+          "fid",
+          "type",
+          "mesh"
+        ],
+        "geometry": null,
+        "srsName": null
+      }
+    }
+  },
+  "gfs": [
+    "<GMLFeatureClassList>",
+    "  <GMLFeatureClass>",
+    "    <Name>AdmPt</Name>",
+    "    <ElementPath>AdmPt</ElementPath>",
+    "    <GeomPropertyDefn><Name>pos</Name><ElementPath>pos</ElementPath><Type>Point</Type></GeomPropertyDefn>",
+    "    <SRSName>EPSG:6668</SRSName>",
+    "    <PropertyDefn><Name>fid</Name><ElementPath>fid</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>lfSpanFr</Name><ElementPath>lfSpanFr|timePosition</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>devDate</Name><ElementPath>devDate|timePosition</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>orgGILvl</Name><ElementPath>orgGILvl</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>vis</Name><ElementPath>vis</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>lfSpanTo</Name><ElementPath>lfSpanTo</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>type</Name><ElementPath>type</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>name</Name><ElementPath>name</ElementPath><Type>String</Type></PropertyDefn>",
+    "    <PropertyDefn><Name>admCode</Name><ElementPath>admCode</ElementPath><Type>String</Type></PropertyDefn>",
+    "  </GMLFeatureClass>",
+    "</GMLFeatureClassList>",
+    ""
+  ],
+  "dem": {
+    "cols": 4,
+    "rows": 3,
+    "west": 139,
+    "south": 35,
+    "east": 139.004,
+    "north": 35.003,
+    "srid": 6668,
+    "values": [
+      -9999,
+      10.5,
+      11.25,
+      -9999,
+      12,
+      13.5,
+      14,
+      -9999,
+      15.75,
+      16,
+      17.25,
+      -9999
+    ]
+  },
+  "dem_errors": {
+    "no_envelope": "gml:Envelope not found",
+    "other_order": "unsupported sequence rule: +y+x"
+  },
+  "read": {
+    "blda": {
+      "files": [
+        "unzipped/mesh/00000.xml",
+        "unzipped/mesh/00001.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 6668
+      },
+      "rows": 3,
+      "values": [
+        [
+          "fgoid:10-00100-11-6131-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.76 35.68, 139.76 35.6805, 139.76049999999998 35.6805, 139.76049999999998 35.68, 139.76 35.68))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-2",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "堅ろう建物",
+          "POLYGON ((139.761 35.681, 139.761 35.6815, 139.76149999999998 35.6815, 139.76149999999998 35.681, 139.761 35.681))"
+        ]
+      ]
+    },
+    "rdedg_columns": {
+      "files": [
+        "unzipped/mesh/00000.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "road_type",
+          "type": "text"
+        },
+        {
+          "name": "valid_from",
+          "type": "date"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "LineString",
+        "srid": 6668
+      },
+      "rows": 1,
+      "values": [
+        [
+          "fgoid:10-00100-21-1",
+          "真幅道路",
+          "2023-04-01",
+          "LINESTRING (139.76 35.68, 139.762 35.681)"
+        ]
+      ]
+    },
+    "admpt": {
+      "files": [
+        "unzipped/mesh/00000.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanTo",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "admCode",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Point",
+        "srid": 6668
+      },
+      "rows": 2,
+      "values": [
+        [
+          "fgoid:10-00100-31-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          null,
+          "市区町村",
+          "千代田区",
+          "13101",
+          "POINT (139.7535 35.694)"
+        ],
+        [
+          "fgoid:10-00100-31-2",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          null,
+          "市区町村",
+          "札幌市中央区",
+          "01101",
+          "POINT (141.3409 43.0554)"
+        ]
+      ]
+    },
+    "layers_blda_rdedg": {
+      "files": [
+        "unzipped/mesh/00000.xml",
+        "unzipped/mesh/00001.xml",
+        "unzipped_1/mesh/00000.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "type": "text"
+        },
+        {
+          "name": "lvOrder",
+          "type": "text"
+        },
+        {
+          "name": "kz_source",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Geometry",
+        "srid": 6668
+      },
+      "rows": 4,
+      "values": [
+        [
+          "fgoid:10-00100-11-6131-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.76 35.68, 139.76 35.6805, 139.76049999999998 35.6805, 139.76049999999998 35.68, 139.76 35.68))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-2",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "堅ろう建物",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.761 35.681, 139.761 35.6815, 139.76149999999998 35.6815, 139.76149999999998 35.681, 139.761 35.681))"
+        ],
+        [
+          "fgoid:10-00100-21-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "真幅道路",
+          "通常部",
+          "0",
+          "RdEdg",
+          "LINESTRING (139.76 35.68, 139.762 35.681)"
+        ]
+      ]
+    },
+    "layers_input_transform": {
+      "files": [
+        "unzipped/mesh/00000.xml",
+        "unzipped/mesh/00001.xml",
+        "unzipped_1/mesh/00000.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "input_rows",
+          "type": "bigint"
+        },
+        {
+          "name": "state",
+          "type": "text"
+        },
+        {
+          "name": "lvOrder",
+          "type": "text"
+        },
+        {
+          "name": "kz_source",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Geometry",
+        "srid": 6668
+      },
+      "rows": 4,
+      "values": [
+        [
+          "fgoid:10-00100-11-6131-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "3",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "3",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.76 35.68, 139.76 35.6805, 139.76049999999998 35.6805, 139.76049999999998 35.68, 139.76 35.68))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-2",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "堅ろう建物",
+          "3",
+          null,
+          null,
+          "BldA",
+          "POLYGON ((139.761 35.681, 139.761 35.6815, 139.76149999999998 35.6815, 139.76149999999998 35.681, 139.761 35.681))"
+        ],
+        [
+          "fgoid:10-00100-21-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "真幅道路",
+          null,
+          "通常部",
+          "0",
+          "RdEdg",
+          "LINESTRING (139.76 35.68, 139.762 35.681)"
+        ]
+      ]
+    },
+    "no_layer": {
+      "error": "layer_not_found",
+      "message": "行政区画代表点（AdmPt）, 建築物（BldA）, 道路縁（RdEdg）"
+    },
+    "unknown_layer": {
+      "error": "layer_not_found",
+      "message": "行政区画代表点（AdmPt）, 建築物（BldA）, 道路縁（RdEdg）"
+    },
+    "dem_as_table": {
+      "error": "layer_not_found",
+      "message": "行政区画代表点（AdmPt）, 建築物（BldA）, 道路縁（RdEdg）"
+    },
+    "bulk_blda": {
+      "files": [
+        "unzipped/mesh/00000.xml",
+        "unzipped/mesh/00001.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 6668
+      },
+      "rows": 3,
+      "values": [
+        [
+          "fgoid:10-00100-11-6130-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.76 35.68, 139.76 35.6805, 139.76049999999998 35.6805, 139.76049999999998 35.68, 139.76 35.68))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-2",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "堅ろう建物",
+          "POLYGON ((139.761 35.681, 139.761 35.6815, 139.76149999999998 35.6815, 139.76149999999998 35.681, 139.761 35.681))"
+        ],
+        [
+          "fgoid:10-00100-11-6131-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ]
+      ]
+    },
+    "bulk_rdedg": {
+      "files": [
+        "unzipped/mesh/00000.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "type": "text"
+        },
+        {
+          "name": "lvOrder",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "LineString",
+        "srid": 6668
+      },
+      "rows": 1,
+      "values": [
+        [
+          "fgoid:10-00100-21-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "真幅道路",
+          "通常部",
+          "0",
+          "LINESTRING (139.76 35.68, 139.762 35.681)"
+        ]
+      ]
+    },
+    "bulk_no_layer": {
+      "error": "layer_not_found",
+      "message": "行政区画代表点（AdmPt）, 建築物（BldA）, 道路縁（RdEdg）"
+    },
+    "single_xml": {
+      "files": [
+        "unzipped/source.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "type": "text"
+        },
+        {
+          "name": "lvOrder",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "LineString",
+        "srid": 6668
+      },
+      "rows": 1,
+      "values": [
+        [
+          "fgoid:10-00100-21-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "真幅道路",
+          "通常部",
+          "0",
+          "LINESTRING (139.76 35.68, 139.762 35.681)"
+        ]
+      ]
+    },
+    "jgd2000": {
+      "files": [
+        "unzipped/source.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 4612
+      },
+      "rows": 1,
+      "values": [
+        [
+          "fgoid:10-00100-11-6132-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ]
+      ]
+    },
+    "jgd2024": {
+      "files": [
+        "unzipped/source.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "lfSpanFr",
+          "type": "text"
+        },
+        {
+          "name": "devDate",
+          "type": "text"
+        },
+        {
+          "name": "orgGILvl",
+          "type": "text"
+        },
+        {
+          "name": "vis",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 6668
+      },
+      "rows": 1,
+      "values": [
+        [
+          "fgoid:10-00100-11-6133-1",
+          "2023-04-01",
+          "2023-03-31",
+          "2500",
+          "表示",
+          "普通建物",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ]
+      ]
+    },
+    "transform": {
+      "files": [
+        "unzipped/mesh/00000.xml",
+        "unzipped/mesh/00001.xml"
+      ],
+      "columns": [
+        {
+          "name": "fid",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "has_area",
+          "type": "boolean"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geomType": "Polygon",
+        "srid": 6668
+      },
+      "rows": 2,
+      "values": [
+        [
+          "fgoid:10-00100-11-6131-1",
+          "普通建物",
+          "true",
+          "POLYGON ((139.77 35.69, 139.77 35.6905, 139.7705 35.6905, 139.7705 35.69, 139.77 35.69))"
+        ],
+        [
+          "fgoid:10-00100-11-6130-1",
+          "普通建物",
+          "true",
+          "POLYGON ((139.76 35.68, 139.76 35.6805, 139.76049999999998 35.6805, 139.76049999999998 35.68, 139.76 35.68))"
+        ]
+      ]
+    }
+  },
+  "dem_grid": {
+    "two_meshes": {
+      "west": 139,
+      "north": 35.003,
+      "dx": 0.0009999999999976694,
+      "dy": 0.001000000000000038,
+      "cols": 8,
+      "rows": 3,
+      "srid": 6668
+    },
+    "mixed": "mixed resolution",
+    "default_class": [
+      "DEM5A",
+      "DEM10B",
+      "DEMX",
+      null
+    ]
+  },
+  "dem_raster": {
+    "default": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 3",
+        "NCOLS 8",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.0005",
+        "ULYMAP 35.0025",
+        "XDIM 0.0009999999999976694",
+        "YDIM 0.001000000000000038",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        12,
+        12,
+        13.5,
+        14,
+        -9999,
+        13.5,
+        14,
+        -9999,
+        15.75,
+        15.75,
+        16,
+        17.25,
+        -9999,
+        16,
+        17.25,
+        -9999,
+        -9999
+      ]
+    },
+    "dem10b": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 2",
+        "NCOLS 2",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.001",
+        "ULYMAP 35.002250000000004",
+        "XDIM 0.001999999999995339",
+        "YDIM 0.0015000000000000568",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999
+      ]
+    },
+    "unknown": {
+      "error": "entry_not_found",
+      "message": "DEM10B, DEM5A"
+    },
+    "lowercase_highly_compressed": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 3",
+        "NCOLS 4",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.0005",
+        "ULYMAP 35.0025",
+        "XDIM 0.0009999999999976694",
+        "YDIM 0.001000000000000038",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        12,
+        13.5,
+        14,
+        -9999,
+        15.75,
+        16,
+        17.25,
+        -9999
+      ]
+    },
+    "lowercase_entry": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 3",
+        "NCOLS 4",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.0005",
+        "ULYMAP 35.0025",
+        "XDIM 0.0009999999999976694",
+        "YDIM 0.001000000000000038",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        12,
+        13.5,
+        14,
+        -9999,
+        15.75,
+        16,
+        17.25,
+        -9999
+      ]
+    },
+    "single": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 3",
+        "NCOLS 4",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.0005",
+        "ULYMAP 35.0025",
+        "XDIM 0.0009999999999976694",
+        "YDIM 0.001000000000000038",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        12,
+        13.5,
+        14,
+        -9999,
+        15.75,
+        16,
+        17.25,
+        -9999
+      ]
+    },
+    "jgd2024": {
+      "path": "dem/dem.bil",
+      "drivers": [
+        "EHdr"
+      ],
+      "srid": 6668,
+      "hdr": [
+        "BYTEORDER I",
+        "LAYOUT BIL",
+        "NROWS 3",
+        "NCOLS 4",
+        "NBANDS 1",
+        "NBITS 32",
+        "PIXELTYPE FLOAT",
+        "ULXMAP 139.0005",
+        "ULYMAP 35.0025",
+        "XDIM 0.0009999999999976694",
+        "YDIM 0.001000000000000038",
+        "NODATA -9999"
+      ],
+      "values": [
+        -9999,
+        10.5,
+        11.25,
+        -9999,
+        12,
+        13.5,
+        14,
+        -9999,
+        15.75,
+        16,
+        17.25,
+        -9999
+      ]
+    }
+  },
+  "server_preview": {
+    "inspect": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "AdmPt",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          },
+          {
+            "name": "BldA",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 3
+          },
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": null
+    },
+    "rows_default": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "AdmPt",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          },
+          {
+            "name": "BldA",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 3
+          },
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": 2,
+      "types": [
+        "OGC_FID:BIGINT",
+        "fid:VARCHAR",
+        "lfSpanFr:VARCHAR",
+        "devDate:VARCHAR",
+        "orgGILvl:VARCHAR",
+        "vis:VARCHAR",
+        "lfSpanTo:VARCHAR",
+        "type:VARCHAR",
+        "name:VARCHAR",
+        "admCode:VARCHAR",
+        "pos:GEOMETRY('EPSG:6668')"
+      ]
+    },
+    "rows_blda": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "AdmPt",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          },
+          {
+            "name": "BldA",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 3
+          },
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": 2,
+      "types": [
+        "OGC_FID:BIGINT",
+        "fid:VARCHAR",
+        "lfSpanFr:VARCHAR",
+        "devDate:VARCHAR",
+        "orgGILvl:VARCHAR",
+        "vis:VARCHAR",
+        "type:VARCHAR",
+        "area:GEOMETRY('EPSG:6668')"
+      ]
+    },
+    "rows_unknown": {
+      "error": "layer_not_found",
+      "message": "行政区画代表点（AdmPt）, 建築物（BldA）, 道路縁（RdEdg）"
+    },
+    "bulk_inspect": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "AdmPt",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          },
+          {
+            "name": "BldA",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 2
+          },
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": null
+    },
+    "bulk_rows_blda": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "AdmPt",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          },
+          {
+            "name": "BldA",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 2
+          },
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": 2,
+      "types": [
+        "OGC_FID:BIGINT",
+        "fid:VARCHAR",
+        "lfSpanFr:VARCHAR",
+        "devDate:VARCHAR",
+        "orgGILvl:VARCHAR",
+        "vis:VARCHAR",
+        "type:VARCHAR",
+        "area:GEOMETRY('EPSG:6668')"
+      ]
+    },
+    "xml_inspect": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": null
+    },
+    "xml_rows": {
+      "inspection": {
+        "entries": [],
+        "entry": "",
+        "layers": [
+          {
+            "name": "RdEdg",
+            "srid": null,
+            "feature_count": null,
+            "file_count": 1
+          }
+        ]
+      },
+      "rows": 1,
+      "types": [
+        "OGC_FID:BIGINT",
+        "fid:VARCHAR",
+        "lfSpanFr:VARCHAR",
+        "devDate:VARCHAR",
+        "orgGILvl:VARCHAR",
+        "vis:VARCHAR",
+        "type:VARCHAR",
+        "state:VARCHAR",
+        "lvOrder:VARCHAR",
+        "loc:GEOMETRY('EPSG:6668')"
+      ]
+    }
+  }
+}

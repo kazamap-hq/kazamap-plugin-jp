@@ -1,0 +1,54 @@
+{
+  "取り込み": {
+    "基盤地図情報の DEM（東西の 2 メッシュ・中の zip。JGD2011 の緯度経度 → 3857 の COG）": {
+      "status": "succeeded",
+      "target_schema": null,
+      "table_uid": null,
+      "summary": null,
+      "file_exists": true,
+      "raster": {
+        "uid": "<raster:1>",
+        "name": "DEM5A",
+        "source_name": "PackDLMap.zip",
+        "source_srid": 6668,
+        "bounds": [
+          [
+            139,
+            35,
+            139.008,
+            35.003
+          ]
+        ],
+        "width": 256,
+        "height": 256,
+        "bands": [
+          {
+            "type": "Float32",
+            "nodata": -9999,
+            "min": 10.7,
+            "max": 17.2,
+            "color_interp": "Gray"
+          }
+        ],
+        "alpha": false,
+        "resampling": "bilinear",
+        "file_size": true,
+        "min_zoom": 10,
+        "max_zoom": 10,
+        "cog_url": "/cogs/<raster:1>/<generation:1>.tif",
+        "import_uid": true,
+        "created_user_uid": "GOLD-TEST-USER-0001",
+        "created_at": true,
+        "updated_at": true,
+        "can_edit": true,
+        "properties": null
+      }
+    },
+    "失敗：基盤地図情報の DEM の種類が無い": {
+      "status": "failed",
+      "reason": "entry_not_found",
+      "message": "DEM5A"
+    },
+    "台帳に載るのは成功したものだけ": 1
+  }
+}

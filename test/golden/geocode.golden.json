@@ -1,0 +1,1865 @@
+{
+  "01 比べるための形": {
+    "AddressKey": {
+      "東京都 千代田区　丸の内１－９－１": "東京都千代田区丸ノ内1-9-1",
+      "面影一丁目二番三号": "面影1丁目2番3号",
+      "龍ヶ崎市": "竜ケ崎市",
+      "自由が丘": "自由ケ丘",
+      "三の宮": "三ノ宮",
+      "髙島屋": "高島屋",
+      "1ー2ー3": "1-2-3",
+      "一番町": "1番町",
+      "二十三番地": "23番地",
+      "十日町": "十日町",
+      "百五号": "105号"
+    },
+    "KanjiToNumber": {
+      "一": 1,
+      "十": 10,
+      "二十三": 23,
+      "百五": 105,
+      "千二百": 1200,
+      "二〇": 20,
+      "三十一": 31,
+      "abc": null
+    }
+  },
+  "02 シナリオ": {
+    "町字の Plan": {
+      "version": 1,
+      "kind": "table",
+      "source": {
+        "type": "scenario",
+        "scopes": {
+          "pref": [
+            "31"
+          ]
+        }
+      },
+      "scenario": {
+        "id": "jp.abr.town",
+        "version": "2026-10-06"
+      },
+      "target": {
+        "schema": "golden_g",
+        "table": "jp_abr_towns",
+        "create_schema": false,
+        "if_exists": "error"
+      },
+      "table_mode": "plain",
+      "format": "csv",
+      "encoding": "utf-8",
+      "header_rows": 1,
+      "columns": [
+        {
+          "source": "lg_code",
+          "name": "lg_code",
+          "type": "text"
+        },
+        {
+          "source": "machiaza_id",
+          "name": "machiaza_id",
+          "type": "text"
+        },
+        {
+          "source": "machiaza_type",
+          "name": "machiaza_type",
+          "type": "text"
+        },
+        {
+          "source": "pref",
+          "name": "pref",
+          "type": "text"
+        },
+        {
+          "source": "county",
+          "name": "county",
+          "type": "text"
+        },
+        {
+          "source": "city",
+          "name": "city",
+          "type": "text"
+        },
+        {
+          "source": "ward",
+          "name": "ward",
+          "type": "text"
+        },
+        {
+          "source": "oaza_cho",
+          "name": "oaza_cho",
+          "type": "text"
+        },
+        {
+          "source": "chome",
+          "name": "chome",
+          "type": "text"
+        },
+        {
+          "source": "koaza",
+          "name": "koaza",
+          "type": "text"
+        },
+        {
+          "source": "rsdt_addr_flg",
+          "name": "rsdt_addr_flg",
+          "type": "text"
+        },
+        {
+          "source": "pref_kana",
+          "name": "pref_kana",
+          "type": "text"
+        },
+        {
+          "source": "city_kana",
+          "name": "city_kana",
+          "type": "text"
+        },
+        {
+          "source": "ward_kana",
+          "name": "ward_kana",
+          "type": "text"
+        },
+        {
+          "source": "oaza_cho_kana",
+          "name": "oaza_cho_kana",
+          "type": "text"
+        },
+        {
+          "source": "chome_kana",
+          "name": "chome_kana",
+          "type": "text"
+        },
+        {
+          "source": "koaza_kana",
+          "name": "koaza_kana",
+          "type": "text"
+        },
+        {
+          "source": "efct_date",
+          "name": "efct_date",
+          "type": "date"
+        },
+        {
+          "source": "ablt_date",
+          "name": "ablt_date",
+          "type": "date"
+        }
+      ],
+      "geometry": {
+        "type": "xy",
+        "x": "rep_lon",
+        "y": "rep_lat",
+        "srid": 6668,
+        "column": "geom"
+      }
+    },
+    "町字の Plan の検証": {
+      "ok": true
+    },
+    "取得する URL（町字・鳥取県）": [
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_town/pref/mt_town_pref31.csv.zip",
+        "entry": "mt_town_pref31.csv"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_city/mt_city_all.csv.zip",
+        "entry": "mt_city_all.csv"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_pref/mt_pref_all.csv.zip",
+        "entry": "mt_pref_all.csv"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_town_pos/pref/mt_town_pos_pref31.csv.zip",
+        "entry": "mt_town_pos_pref31.csv",
+        "part": "pos"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_city_pos/mt_city_pos_all.csv.zip",
+        "entry": "mt_city_pos_all.csv",
+        "part": "pos"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_pref_pos/mt_pref_pos_all.csv.zip",
+        "entry": "mt_pref_pos_all.csv",
+        "part": "pos"
+      }
+    ],
+    "取得する URL の数（町字・全国）": 52,
+    "取得する URL（住居・鳥取県）": [
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_rsdtdsp_rsdt/pref/mt_rsdtdsp_rsdt_pref31.csv.zip",
+        "entry": "mt_rsdtdsp_rsdt_pref31.csv"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_rsdtdsp_rsdt_pos/pref/mt_rsdtdsp_rsdt_pos_pref31.csv.zip",
+        "entry": "mt_rsdtdsp_rsdt_pos_pref31.csv",
+        "part": "pos"
+      }
+    ],
+    "許可するホスト": true,
+    "地番：取得する URL（米子市）": [
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_parcel/city/mt_parcel_city312029.csv.zip",
+        "entry": "mt_parcel_city312029.csv"
+      },
+      {
+        "url": "https://data.address-br.digital.go.jp/mt_parcel_pos/city/mt_parcel_pos_city312029.csv.zip",
+        "entry": "mt_parcel_pos_city312029.csv",
+        "part": "pos"
+      }
+    ],
+    "地番：Plan の検証（市区町村あり）": {
+      "ok": true
+    },
+    "地番：市区町村を選んでいない（scope_required）": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source",
+            "scopes",
+            "city"
+          ],
+          "reason": "scope_required"
+        }
+      ]
+    },
+    "地番：検査数字が合わない": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source",
+            "scopes",
+            "city",
+            0
+          ],
+          "reason": "invalid_scope_value"
+        }
+      ]
+    },
+    "町字に市区町村は選べない": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source",
+            "scopes",
+            "city"
+          ],
+          "reason": "not_applicable"
+        }
+      ]
+    },
+    "ファイルを渡す経路は無い": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "source"
+          ],
+          "reason": "not_applicable"
+        }
+      ]
+    },
+    "geocode の Plan（既定の列名）": {
+      "ok": true,
+      "plan": {
+        "version": 1,
+        "source": {
+          "type": "upload",
+          "filename": "a.csv"
+        },
+        "target": {
+          "schema": "s",
+          "create_schema": false,
+          "table": "t",
+          "if_exists": "error"
+        },
+        "kind": "table",
+        "format": "csv",
+        "geometry": {
+          "type": "geocode",
+          "geocoder": "jp.abr",
+          "sources": [
+            "addr"
+          ],
+          "column": "geom",
+          "level_column": "geocode_level",
+          "address_column": "geocode_address",
+          "transform_srid": null
+        },
+        "table_mode": "plain"
+      }
+    },
+    "検証：精度の列がほかの列と重なる": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "geometry",
+            "level_column"
+          ],
+          "reason": "duplicate_column"
+        }
+      ]
+    },
+    "検証：kz_ の列名": {
+      "ok": false,
+      "issues": [
+        {
+          "path": [
+            "geometry",
+            "address_column"
+          ],
+          "reason": "reserved_column"
+        }
+      ]
+    }
+  },
+  "03 参照データが無い（市区町村まで）": {
+    "status": "succeeded",
+    "row_count": 21,
+    "error": null,
+    "summary": {
+      "columns": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "pref",
+          "type": "text"
+        },
+        {
+          "name": "addr",
+          "type": "text"
+        },
+        {
+          "name": "geocode_level",
+          "type": "text"
+        },
+        {
+          "name": "geocode_address",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geom_type": "Point",
+        "srid": 4326
+      },
+      "null_geometry_rows": 3,
+      "transcoded_from": null,
+      "truncated_values": 0,
+      "geocode": {
+        "levels": {
+          "jp.pref": 1,
+          "jp.city": 17,
+          "unknown": 2
+        },
+        "empty_rows": 1,
+        "unmatched_report": {
+          "addresses": 20
+        }
+      }
+    }
+  },
+  "04 ABR の取り込み": {
+    "町字": {
+      "status": "succeeded",
+      "row_count": 17,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "lg_code",
+            "type": "text"
+          },
+          {
+            "name": "machiaza_id",
+            "type": "text"
+          },
+          {
+            "name": "machiaza_type",
+            "type": "text"
+          },
+          {
+            "name": "pref",
+            "type": "text"
+          },
+          {
+            "name": "county",
+            "type": "text"
+          },
+          {
+            "name": "city",
+            "type": "text"
+          },
+          {
+            "name": "ward",
+            "type": "text"
+          },
+          {
+            "name": "oaza_cho",
+            "type": "text"
+          },
+          {
+            "name": "chome",
+            "type": "text"
+          },
+          {
+            "name": "koaza",
+            "type": "text"
+          },
+          {
+            "name": "rsdt_addr_flg",
+            "type": "text"
+          },
+          {
+            "name": "pref_kana",
+            "type": "text"
+          },
+          {
+            "name": "city_kana",
+            "type": "text"
+          },
+          {
+            "name": "ward_kana",
+            "type": "text"
+          },
+          {
+            "name": "oaza_cho_kana",
+            "type": "text"
+          },
+          {
+            "name": "chome_kana",
+            "type": "text"
+          },
+          {
+            "name": "koaza_kana",
+            "type": "text"
+          },
+          {
+            "name": "efct_date",
+            "type": "date"
+          },
+          {
+            "name": "ablt_date",
+            "type": "date"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 2,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "町字の行": [
+      {
+        "lg_code": "130001",
+        "machiaza_id": null,
+        "pref": "東京都",
+        "city": null,
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(139.6917 35.6895)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "132063",
+        "machiaza_id": null,
+        "pref": "東京都",
+        "city": "府中市",
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(139.4775 35.6689)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "310000",
+        "machiaza_id": null,
+        "pref": "鳥取県",
+        "city": null,
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(134.2381 35.5036)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": null,
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(134.2353 35.5011)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0055001",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "面影",
+        "chome": "一丁目",
+        "koaza": null,
+        "rsdt_addr_flg": "1",
+        "ablt_date": null,
+        "geom": "POINT(134.2 35.5)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0055002",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "面影",
+        "chome": "二丁目",
+        "koaza": null,
+        "rsdt_addr_flg": "1",
+        "ablt_date": null,
+        "geom": "POINT(134.21 35.51)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0077000",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "髙島",
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": "POINT(134.1 35.4)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0099000",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "旧町",
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": "2000-01-01",
+        "geom": "POINT(134.9 35.9)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0099001",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "旧町",
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": "POINT(134.3 35.3)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0313001",
+        "pref": "鳥取県",
+        "city": "鳥取市",
+        "oaza_cho": "東町",
+        "chome": "一丁目",
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": null,
+        "srid": null
+      },
+      {
+        "lg_code": "312029",
+        "machiaza_id": null,
+        "pref": "鳥取県",
+        "city": "米子市",
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(133.3311 35.4281)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312029",
+        "machiaza_id": "0001000",
+        "pref": "鳥取県",
+        "city": "米子市",
+        "oaza_cho": "青木",
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": "POINT(133.3 35.4)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312029",
+        "machiaza_id": "0003000",
+        "pref": "鳥取県",
+        "city": "米子市",
+        "oaza_cho": "彦名町",
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": "POINT(133.2 35.45)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312029",
+        "machiaza_id": "0003001",
+        "pref": "鳥取県",
+        "city": "米子市",
+        "oaza_cho": "彦名町",
+        "chome": null,
+        "koaza": "中組",
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": "POINT(133.21 35.46)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "312029",
+        "machiaza_id": "0003002",
+        "pref": "鳥取県",
+        "city": "米子市",
+        "oaza_cho": "彦名町",
+        "chome": null,
+        "koaza": "上組",
+        "rsdt_addr_flg": "0",
+        "ablt_date": null,
+        "geom": null,
+        "srid": null
+      },
+      {
+        "lg_code": "340006",
+        "machiaza_id": null,
+        "pref": "広島県",
+        "city": null,
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(132.4594 34.3965)",
+        "srid": 6668
+      },
+      {
+        "lg_code": "342084",
+        "machiaza_id": null,
+        "pref": "広島県",
+        "city": "府中市",
+        "oaza_cho": null,
+        "chome": null,
+        "koaza": null,
+        "rsdt_addr_flg": null,
+        "ablt_date": null,
+        "geom": "POINT(133.2363 34.5683)",
+        "srid": 6668
+      }
+    ],
+    "取りに行った URL": [
+      "/mt_town/pref/mt_town_pref31.csv.zip",
+      "/mt_city/mt_city_all.csv.zip",
+      "/mt_pref/mt_pref_all.csv.zip",
+      "/mt_town_pos/pref/mt_town_pos_pref31.csv.zip",
+      "/mt_city_pos/mt_city_pos_all.csv.zip",
+      "/mt_pref_pos/mt_pref_pos_all.csv.zip"
+    ],
+    "出典": "「アドレス・ベース・レジストリ」（デジタル庁）（https://www.digital.go.jp/policies/base_registry_address）を加工して作成"
+  },
+  "05 geocode（町字だけ）": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 21,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "name": "pref",
+            "type": "text"
+          },
+          {
+            "name": "addr",
+            "type": "text"
+          },
+          {
+            "name": "geocode_level",
+            "type": "text"
+          },
+          {
+            "name": "geocode_address",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 3,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "geocode": {
+          "levels": {
+            "jp.pref": 1,
+            "jp.city": 2,
+            "jp.choaza": 9,
+            "jp.choaza_detail": 6,
+            "unknown": 2
+          },
+          "empty_rows": 1,
+          "unmatched_report": {
+            "addresses": 5
+          }
+        }
+      }
+    },
+    "行": [
+      {
+        "name": "01 号まで（ハイフン・都道府県は別の列）",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "02 漢数字・全角",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "03 住居の枝番",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "04 号が無い（街区まで）",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "05 街区も無い（丁目まで）",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "06 大字だけ（丁目の代表点の重心）",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市面影",
+        "geom": "POINT(134.205 35.505)"
+      },
+      {
+        "name": "07b 地番の枝番",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "07c 地番のその下",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "07d 代表点の無い地番（大字に落ちる）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "07e 無い地番の枝番（番地に落ちる）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "07 住居表示でない地区の番地（地番。町字だけなら大字）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "08b 代表点の無い小字（大字の代表点に落ちる）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市彦名町",
+        "geom": "POINT(133.2 35.45)"
+      },
+      {
+        "name": "08 小字",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県米子市彦名町中組",
+        "geom": "POINT(133.21 35.46)"
+      },
+      {
+        "name": "09 座標の無い町字（市区町村に落ちる）",
+        "level": "jp.city",
+        "address": "鳥取県鳥取市",
+        "geom": "POINT(134.11727 35.42217)"
+      },
+      {
+        "name": "10 廃止された町字と同じ名前",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市旧町",
+        "geom": "POINT(134.3 35.3)"
+      },
+      {
+        "name": "11 異体字",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市髙島",
+        "geom": "POINT(134.1 35.4)"
+      },
+      {
+        "name": "12 都道府県だけ",
+        "level": "jp.pref",
+        "address": "鳥取県",
+        "geom": "POINT(134.2591 35.33605)"
+      },
+      {
+        "name": "13 市が 2 つ（都道府県なし）",
+        "level": "unknown",
+        "address": null,
+        "geom": null
+      },
+      {
+        "name": "14 都道府県で決まる",
+        "level": "jp.city",
+        "address": "東京都府中市",
+        "geom": "POINT(139.48869 35.67294)"
+      },
+      {
+        "name": "15 空",
+        "level": null,
+        "address": null,
+        "geom": null
+      },
+      {
+        "name": "16 当たらない",
+        "level": "unknown",
+        "address": null,
+        "geom": null
+      }
+    ]
+  },
+  "05b geocode・世界メッシュで分ける": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 21,
+      "columns": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "pref",
+          "type": "text"
+        },
+        {
+          "name": "addr",
+          "type": "text"
+        },
+        {
+          "name": "world_mesh",
+          "type": "text"
+        },
+        {
+          "name": "src_no",
+          "type": "bigint"
+        },
+        {
+          "name": "geocode_level",
+          "type": "text"
+        },
+        {
+          "name": "geocode_address",
+          "type": "text"
+        }
+      ],
+      "geometry": {
+        "column": "geom",
+        "geom_type": "Point",
+        "srid": 4326
+      },
+      "null_geometry_rows": 3
+    },
+    "分けない取り込みと行の数が同じ": true,
+    "コードは JS と同じ": true,
+    "行": [
+      {
+        "name": "01 号まで（ハイフン・都道府県は別の列）",
+        "world_mesh": "2053342106111",
+        "src_no": "1",
+        "srid": 4326
+      },
+      {
+        "name": "02 漢数字・全角",
+        "world_mesh": "2053342106111",
+        "src_no": "2",
+        "srid": 4326
+      },
+      {
+        "name": "03 住居の枝番",
+        "world_mesh": "2053342106111",
+        "src_no": "3",
+        "srid": 4326
+      },
+      {
+        "name": "04 号が無い（街区まで）",
+        "world_mesh": "2053342106111",
+        "src_no": "4",
+        "srid": 4326
+      },
+      {
+        "name": "05 街区も無い（丁目まで）",
+        "world_mesh": "2053342106111",
+        "src_no": "5",
+        "srid": 4326
+      },
+      {
+        "name": "06 大字だけ（丁目の代表点の重心）",
+        "world_mesh": "2053342106322",
+        "src_no": "6",
+        "srid": 4326
+      },
+      {
+        "name": "07 住居表示でない地区の番地（地番。町字だけなら大字）",
+        "world_mesh": "2053330284111",
+        "src_no": "7",
+        "srid": 4326
+      },
+      {
+        "name": "07b 地番の枝番",
+        "world_mesh": "2053330284111",
+        "src_no": "8",
+        "srid": 4326
+      },
+      {
+        "name": "07c 地番のその下",
+        "world_mesh": "2053330284111",
+        "src_no": "9",
+        "srid": 4326
+      },
+      {
+        "name": "07d 代表点の無い地番（大字に落ちる）",
+        "world_mesh": "2053330284111",
+        "src_no": "10",
+        "srid": 4326
+      },
+      {
+        "name": "07e 無い地番の枝番（番地に落ちる）",
+        "world_mesh": "2053330284111",
+        "src_no": "11",
+        "srid": 4326
+      },
+      {
+        "name": "08 小字",
+        "world_mesh": "2053331156223",
+        "src_no": "12",
+        "srid": 4326
+      },
+      {
+        "name": "08b 代表点の無い小字（大字の代表点に落ちる）",
+        "world_mesh": "2053331146111",
+        "src_no": "13",
+        "srid": 4326
+      },
+      {
+        "name": "09 座標の無い町字（市区町村に落ちる）",
+        "world_mesh": "2053341009324",
+        "src_no": "14",
+        "srid": 4326
+      },
+      {
+        "name": "10 廃止された町字と同じ名前",
+        "world_mesh": "2052347264111",
+        "src_no": "15",
+        "srid": 4326
+      },
+      {
+        "name": "11 異体字",
+        "world_mesh": "2053340088111",
+        "src_no": "16",
+        "srid": 4326
+      },
+      {
+        "name": "12 都道府県だけ",
+        "world_mesh": "2053340200232",
+        "src_no": "17",
+        "srid": 4326
+      },
+      {
+        "name": "13 市が 2 つ（都道府県なし）",
+        "world_mesh": null,
+        "src_no": "18",
+        "srid": null
+      },
+      {
+        "name": "14 都道府県で決まる",
+        "world_mesh": "2053394309331",
+        "src_no": "19",
+        "srid": 4326
+      },
+      {
+        "name": "15 空",
+        "world_mesh": null,
+        "src_no": "20",
+        "srid": null
+      },
+      {
+        "name": "16 当たらない",
+        "world_mesh": null,
+        "src_no": "21",
+        "srid": null
+      }
+    ]
+  },
+  "06 街区・住居の取り込み": {
+    "街区": {
+      "status": "succeeded",
+      "row_count": 1,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "lg_code",
+            "type": "text"
+          },
+          {
+            "name": "machiaza_id",
+            "type": "text"
+          },
+          {
+            "name": "blk_id",
+            "type": "text"
+          },
+          {
+            "name": "city",
+            "type": "text"
+          },
+          {
+            "name": "ward",
+            "type": "text"
+          },
+          {
+            "name": "oaza_cho",
+            "type": "text"
+          },
+          {
+            "name": "chome",
+            "type": "text"
+          },
+          {
+            "name": "koaza",
+            "type": "text"
+          },
+          {
+            "name": "blk_num",
+            "type": "text"
+          },
+          {
+            "name": "efct_date",
+            "type": "date"
+          },
+          {
+            "name": "ablt_date",
+            "type": "date"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "住居": {
+      "status": "succeeded",
+      "row_count": 2,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "lg_code",
+            "type": "text"
+          },
+          {
+            "name": "machiaza_id",
+            "type": "text"
+          },
+          {
+            "name": "blk_id",
+            "type": "text"
+          },
+          {
+            "name": "rsdt_id",
+            "type": "text"
+          },
+          {
+            "name": "rsdt2_id",
+            "type": "text"
+          },
+          {
+            "name": "blk_num",
+            "type": "text"
+          },
+          {
+            "name": "rsdt_num",
+            "type": "text"
+          },
+          {
+            "name": "rsdt_num2",
+            "type": "text"
+          },
+          {
+            "name": "efct_date",
+            "type": "date"
+          },
+          {
+            "name": "ablt_date",
+            "type": "date"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 0,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "GET /scenarios/jp.abr.parcel/scopes/city（地域のマスターから）": {
+      "count": 1918,
+      "米子市": {
+        "value": "312029",
+        "label": "鳥取県米子市",
+        "labels": {
+          "en_US": "Yonago-shi, Tottori-ken",
+          "ja_JP": "鳥取県米子市"
+        },
+        "parents": [
+          "31"
+        ],
+        "bbox": [
+          [
+            133.22685,
+            35.37407,
+            133.48055,
+            35.50098
+          ]
+        ]
+      }
+    },
+    "地番（米子市）": {
+      "status": "succeeded",
+      "row_count": 4,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "lg_code",
+            "type": "text"
+          },
+          {
+            "name": "machiaza_id",
+            "type": "text"
+          },
+          {
+            "name": "prc_id",
+            "type": "text"
+          },
+          {
+            "name": "prc_num1",
+            "type": "text"
+          },
+          {
+            "name": "prc_num2",
+            "type": "text"
+          },
+          {
+            "name": "prc_num3",
+            "type": "text"
+          },
+          {
+            "name": "efct_date",
+            "type": "date"
+          },
+          {
+            "name": "ablt_date",
+            "type": "date"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 1,
+        "transcoded_from": null,
+        "truncated_values": 0
+      }
+    },
+    "ABR のテーブルの索引（キー）": [
+      "jp_abr_blocks: btree (lg_code, machiaza_id)",
+      "jp_abr_parcels: btree (lg_code, machiaza_id)",
+      "jp_abr_residences: btree (lg_code, machiaza_id)",
+      "jp_abr_towns: btree (lg_code, machiaza_id)"
+    ],
+    "地番の行": [
+      {
+        "prc_num1": "123",
+        "prc_num2": null,
+        "prc_num3": null,
+        "geom": "POINT(133.301 35.401)"
+      },
+      {
+        "prc_num1": "123",
+        "prc_num2": "4",
+        "prc_num3": null,
+        "geom": "POINT(133.302 35.402)"
+      },
+      {
+        "prc_num1": "123",
+        "prc_num2": "4",
+        "prc_num3": "5",
+        "geom": "POINT(133.303 35.403)"
+      },
+      {
+        "prc_num1": "999",
+        "prc_num2": null,
+        "prc_num3": null,
+        "geom": null
+      }
+    ],
+    "住居の行": [
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0055001",
+        "blk_num": "2",
+        "rsdt_num": "3",
+        "rsdt_num2": null,
+        "geom": "POINT(134.2023 35.5023)"
+      },
+      {
+        "lg_code": "312011",
+        "machiaza_id": "0055001",
+        "blk_num": "2",
+        "rsdt_num": "5",
+        "rsdt_num2": "1",
+        "geom": "POINT(134.2025 35.5025)"
+      }
+    ],
+    "取りに行った URL": [
+      "/mt_rsdtdsp_blk/pref/mt_rsdtdsp_blk_pref31.csv.zip",
+      "/mt_rsdtdsp_blk_pos/pref/mt_rsdtdsp_blk_pos_pref31.csv.zip",
+      "/mt_rsdtdsp_rsdt/pref/mt_rsdtdsp_rsdt_pref31.csv.zip",
+      "/mt_rsdtdsp_rsdt_pos/pref/mt_rsdtdsp_rsdt_pos_pref31.csv.zip",
+      "/mt_parcel/city/mt_parcel_city312029.csv.zip",
+      "/mt_parcel_pos/city/mt_parcel_pos_city312029.csv.zip"
+    ],
+    "targets の参照データ": {
+      "jp.municipality": {
+        "table": "golden_g.jp_municipalities",
+        "exists": false,
+        "readable": false,
+        "version": null
+      },
+      "jp.postal": {
+        "table": "golden_g.jp_postal_codes",
+        "exists": false,
+        "readable": false,
+        "version": null
+      },
+      "jp.census2020_small_area": {
+        "table": "golden_g.jp_census2020_small_areas",
+        "exists": false,
+        "readable": false,
+        "version": null
+      },
+      "jp.abr_town": {
+        "table": "golden_g.jp_abr_towns",
+        "exists": true,
+        "readable": true,
+        "version": "2026-10-06"
+      },
+      "jp.abr_block": {
+        "table": "golden_g.jp_abr_blocks",
+        "exists": true,
+        "readable": true,
+        "version": "2026-10-06"
+      },
+      "jp.abr_residence": {
+        "table": "golden_g.jp_abr_residences",
+        "exists": true,
+        "readable": true,
+        "version": "2026-10-06"
+      },
+      "jp.abr_parcel": {
+        "table": "golden_g.jp_abr_parcels",
+        "exists": true,
+        "readable": true,
+        "version": "2026-10-06"
+      },
+      "global.country": {
+        "table": "golden_g.ne_countries",
+        "exists": false,
+        "readable": false,
+        "version": null
+      }
+    }
+  },
+  "07 geocode（街区・住居・地番まで）": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 21,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "name": "pref",
+            "type": "text"
+          },
+          {
+            "name": "addr",
+            "type": "text"
+          },
+          {
+            "name": "geocode_level",
+            "type": "text"
+          },
+          {
+            "name": "geocode_address",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 6668
+        },
+        "null_geometry_rows": 3,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "geocode": {
+          "levels": {
+            "jp.pref": 1,
+            "jp.city": 2,
+            "jp.choaza": 5,
+            "jp.choaza_detail": 2,
+            "jp.rsdtdsp_blk": 1,
+            "jp.rsdtdsp_rsdt": 3,
+            "jp.parcel": 4,
+            "unknown": 2
+          },
+          "empty_rows": 1,
+          "unmatched_report": {
+            "addresses": 5
+          }
+        }
+      }
+    },
+    "行": [
+      {
+        "name": "01 号まで（ハイフン・都道府県は別の列）",
+        "level": "jp.rsdtdsp_rsdt",
+        "address": "鳥取県鳥取市面影一丁目2番3号",
+        "geom": "POINT(134.2023 35.5023)"
+      },
+      {
+        "name": "02 漢数字・全角",
+        "level": "jp.rsdtdsp_rsdt",
+        "address": "鳥取県鳥取市面影一丁目2番3号",
+        "geom": "POINT(134.2023 35.5023)"
+      },
+      {
+        "name": "03 住居の枝番",
+        "level": "jp.rsdtdsp_rsdt",
+        "address": "鳥取県鳥取市面影一丁目2番5号-1",
+        "geom": "POINT(134.2025 35.5025)"
+      },
+      {
+        "name": "04 号が無い（街区まで）",
+        "level": "jp.rsdtdsp_blk",
+        "address": "鳥取県鳥取市面影一丁目2番",
+        "geom": "POINT(134.202 35.502)"
+      },
+      {
+        "name": "05 街区も無い（丁目まで）",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県鳥取市面影一丁目",
+        "geom": "POINT(134.2 35.5)"
+      },
+      {
+        "name": "06 大字だけ（丁目の代表点の重心）",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市面影",
+        "geom": "POINT(134.205 35.505)"
+      },
+      {
+        "name": "07b 地番の枝番",
+        "level": "jp.parcel",
+        "address": "鳥取県米子市青木123番地4",
+        "geom": "POINT(133.302 35.402)"
+      },
+      {
+        "name": "07c 地番のその下",
+        "level": "jp.parcel",
+        "address": "鳥取県米子市青木123番地4-5",
+        "geom": "POINT(133.303 35.403)"
+      },
+      {
+        "name": "07d 代表点の無い地番（大字に落ちる）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市青木",
+        "geom": "POINT(133.3 35.4)"
+      },
+      {
+        "name": "07e 無い地番の枝番（番地に落ちる）",
+        "level": "jp.parcel",
+        "address": "鳥取県米子市青木123番地",
+        "geom": "POINT(133.301 35.401)"
+      },
+      {
+        "name": "07 住居表示でない地区の番地（地番。町字だけなら大字）",
+        "level": "jp.parcel",
+        "address": "鳥取県米子市青木123番地",
+        "geom": "POINT(133.301 35.401)"
+      },
+      {
+        "name": "08b 代表点の無い小字（大字の代表点に落ちる）",
+        "level": "jp.choaza",
+        "address": "鳥取県米子市彦名町",
+        "geom": "POINT(133.2 35.45)"
+      },
+      {
+        "name": "08 小字",
+        "level": "jp.choaza_detail",
+        "address": "鳥取県米子市彦名町中組",
+        "geom": "POINT(133.21 35.46)"
+      },
+      {
+        "name": "09 座標の無い町字（市区町村に落ちる）",
+        "level": "jp.city",
+        "address": "鳥取県鳥取市",
+        "geom": "POINT(134.11727 35.42217)"
+      },
+      {
+        "name": "10 廃止された町字と同じ名前",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市旧町",
+        "geom": "POINT(134.3 35.3)"
+      },
+      {
+        "name": "11 異体字",
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市髙島",
+        "geom": "POINT(134.1 35.4)"
+      },
+      {
+        "name": "12 都道府県だけ",
+        "level": "jp.pref",
+        "address": "鳥取県",
+        "geom": "POINT(134.2591 35.33605)"
+      },
+      {
+        "name": "13 市が 2 つ（都道府県なし）",
+        "level": "unknown",
+        "address": null,
+        "geom": null
+      },
+      {
+        "name": "14 都道府県で決まる",
+        "level": "jp.city",
+        "address": "東京都府中市",
+        "geom": "POINT(139.48869 35.67294)"
+      },
+      {
+        "name": "15 空",
+        "level": null,
+        "address": null,
+        "geom": null
+      },
+      {
+        "name": "16 当たらない",
+        "level": "unknown",
+        "address": null,
+        "geom": null
+      }
+    ],
+    "列": [
+      {
+        "attname": "kz_uid",
+        "type": "character(19)"
+      },
+      {
+        "attname": "name",
+        "type": "text"
+      },
+      {
+        "attname": "pref",
+        "type": "text"
+      },
+      {
+        "attname": "addr",
+        "type": "text"
+      },
+      {
+        "attname": "geocode_level",
+        "type": "text"
+      },
+      {
+        "attname": "geocode_address",
+        "type": "text"
+      },
+      {
+        "attname": "geom",
+        "type": "geometry(Point,6668)"
+      }
+    ],
+    "一時テーブルを残さない": 0,
+    "4326 に変換・列の名前を変える・住所の列を足さない": {
+      "summary": {
+        "columns": [
+          {
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "name": "pref",
+            "type": "text"
+          },
+          {
+            "name": "addr",
+            "type": "text"
+          },
+          {
+            "name": "precision",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "pt",
+          "geom_type": "Point",
+          "srid": 4326
+        },
+        "null_geometry_rows": 3,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "geocode": {
+          "levels": {
+            "jp.pref": 1,
+            "jp.city": 2,
+            "jp.choaza": 5,
+            "jp.choaza_detail": 2,
+            "jp.rsdtdsp_blk": 1,
+            "jp.rsdtdsp_rsdt": 3,
+            "jp.parcel": 4,
+            "unknown": 2
+          },
+          "empty_rows": 1,
+          "unmatched_report": {
+            "addresses": 5
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "01 号まで（ハイフン・都道府県は別の列）",
+          "precision": "jp.rsdtdsp_rsdt",
+          "srid": 4326,
+          "pt": "POINT(134.2023 35.5023)"
+        },
+        {
+          "name": "02 漢数字・全角",
+          "precision": "jp.rsdtdsp_rsdt",
+          "srid": 4326,
+          "pt": "POINT(134.2023 35.5023)"
+        }
+      ]
+    }
+  },
+  "07c 同じ CSV を足す": {
+    "GeocodeResultColumns": {
+      "既定": [
+        "geocode_level",
+        "geocode_address"
+      ],
+      "名前を変える・住所の列を足さない": [
+        "precision"
+      ]
+    },
+    "geocode で足す": {
+      "status": "succeeded",
+      "row_count": 21,
+      "error": null,
+      "rows": [
+        {
+          "n": 42,
+          "level": 40,
+          "address": 36
+        }
+      ]
+    },
+    "位置なしで足す": {
+      "status": "succeeded",
+      "row_count": 21,
+      "error": null,
+      "rows": [
+        {
+          "n": 63,
+          "level": 40,
+          "address": 36
+        }
+      ]
+    },
+    "精度の列の無いテーブルへ geocode で足す": {
+      "status": "failed",
+      "error": {
+        "reason": "not_replaceable",
+        "message": "columns not in the table: geocode_level, geocode_address, geom (the table has: name text, pref text, addr text)"
+      }
+    }
+  },
+  "07b 照会できなかった住所の一覧": {
+    "応答": 200,
+    "CSV": [
+      "﻿address,level,rows",
+      "どこでもない町,unknown,1",
+      "府中市宮西町,unknown,1",
+      "鳥取県,jp.pref,1",
+      "東京都府中市宮西町,jp.city,1",
+      "鳥取市東町一丁目220,jp.city,1",
+      ""
+    ],
+    "kazamap_meta に住所を置かない（imports の summary に住所が無い）": true,
+    "ほかの利用者には見えない": 404,
+    "形が違う id": 404
+  },
+  "08 見本": {
+    "値の順に": [
+      {
+        "level": "jp.rsdtdsp_rsdt",
+        "address": "鳥取県鳥取市面影一丁目2番3号",
+        "point": [
+          134.2023,
+          35.5023
+        ]
+      },
+      {
+        "level": null,
+        "address": null,
+        "point": null
+      },
+      {
+        "level": "jp.choaza",
+        "address": "鳥取県鳥取市面影",
+        "point": [
+          134.205,
+          35.505
+        ]
+      },
+      {
+        "level": "unknown",
+        "address": null,
+        "point": null
+      },
+      {
+        "level": "jp.rsdtdsp_rsdt",
+        "address": "鳥取県鳥取市面影一丁目2番3号",
+        "point": [
+          134.2023,
+          35.5023
+        ]
+      },
+      {
+        "level": "unknown",
+        "address": null,
+        "point": null
+      }
+    ],
+    "形が違う": {
+      "status": 400,
+      "reason": "invalid_request"
+    },
+    "読めないロール（市区町村まで引ける）": {
+      "status": 200
+    }
+  },
+  "08b 検索ボックス": {
+    "番地は引かない（取り込んだ ABR の住所は使わない）": [
+      {
+        "kind": "master",
+        "level": "municipality",
+        "label": "鳥取県鳥取市",
+        "lng": 134.11727,
+        "lat": 35.42217
+      }
+    ],
+    "市区町村（マスターの名前）": [
+      {
+        "kind": "master",
+        "level": "municipality",
+        "label": "鳥取県鳥取市",
+        "lng": 134.11727,
+        "lat": 35.42217
+      }
+    ],
+    "同名の市（マスターの名前）": [
+      {
+        "kind": "master",
+        "level": "municipality",
+        "label": "東京都府中市",
+        "lng": 139.48869,
+        "lat": 35.67294
+      },
+      {
+        "kind": "master",
+        "level": "municipality",
+        "label": "広島県府中市",
+        "lng": 133.17915,
+        "lat": 34.64286
+      }
+    ],
+    "緯度経度は先に読む": [
+      {
+        "kind": "coordinate",
+        "level": "point",
+        "label": "35.5, 134.2",
+        "lng": 134.2,
+        "lat": 35.5
+      }
+    ],
+    "参照データを読めないロールでも同じ": [
+      {
+        "kind": "master",
+        "level": "municipality",
+        "label": "鳥取県鳥取市",
+        "lng": 134.11727,
+        "lat": 35.42217
+      }
+    ]
+  },
+  "09 後からジオメトリを追加": {
+    "応答": {
+      "status": 200,
+      "table_uid": "<table>",
+      "live_uid": null,
+      "column": "geom",
+      "geom_type": "Point",
+      "srid": 6668,
+      "row_count": 21,
+      "null_geometry_rows": 3,
+      "geocode": {
+        "levels": {
+          "jp.pref": 1,
+          "jp.city": 2,
+          "jp.choaza": 5,
+          "jp.choaza_detail": 2,
+          "jp.rsdtdsp_blk": 1,
+          "jp.rsdtdsp_rsdt": 3,
+          "jp.parcel": 4,
+          "unknown": 2
+        },
+        "empty_rows": 1
+      }
+    },
+    "行（取り込みと同じ）": true,
+    "もう一度（精度の列が既にある → column_exists）": {
+      "status": 409,
+      "reason": "column_exists"
+    }
+  },
+  "10 参照データを読めないロール（市区町村まで）": {
+    "取り込み": {
+      "status": "succeeded",
+      "row_count": 21,
+      "error": null,
+      "summary": {
+        "columns": [
+          {
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "name": "pref",
+            "type": "text"
+          },
+          {
+            "name": "addr",
+            "type": "text"
+          },
+          {
+            "name": "geocode_level",
+            "type": "text"
+          },
+          {
+            "name": "geocode_address",
+            "type": "text"
+          }
+        ],
+        "geometry": {
+          "column": "geom",
+          "geom_type": "Point",
+          "srid": 4326
+        },
+        "null_geometry_rows": 3,
+        "transcoded_from": null,
+        "truncated_values": 0,
+        "geocode": {
+          "levels": {
+            "jp.pref": 1,
+            "jp.city": 17,
+            "unknown": 2
+          },
+          "empty_rows": 1,
+          "unmatched_report": {
+            "addresses": 20
+          }
+        }
+      }
+    },
+    "テーブルを残さない": 1
+  }
+}
