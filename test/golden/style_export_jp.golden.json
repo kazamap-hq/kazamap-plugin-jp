@@ -96,7 +96,7 @@
         "  Widget build(BuildContext context) {",
         "    return MapWidget(",
         "      onMapCreated: (mapboxMap) async {",
-        "        // 古い版：mapboxMap.style.setStyleJSON",
+        "        // 古いバージョン：mapboxMap.style.setStyleJSON",
         "        mapboxMap.setStyleJSON(await kazamapStyle);",
         "        mapboxMap.setCamera(CameraOptions(",
         "          center: Point(coordinates: Position(139.7, 35.68)),",

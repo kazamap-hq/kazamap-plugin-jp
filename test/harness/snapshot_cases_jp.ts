@@ -30,7 +30,7 @@ export const CASES: SnapshotCase[] = [
     { name: "d6 取得の URL を同じホストの別のパスに", current: [{ file: "shared/scenarios.ts", from: "${N03_BASE}/${N03_STEM}_GML.zip", to: "${N03_BASE}/x/${N03_STEM}_GML.zip" }], level: 1, expect: [{ level: 1, text: "scenarios/jp.ksj.n03" }], absent: ["New host"] },
     { name: "d7 シナリオを既存の関数の呼び出しで足す（open）", current: [{ file: "shared/estat.ts", from: "    BOUNDARY,\n", to: `    BOUNDARY,\n${NEW_SCENARIO}` }], level: 1, expect: [{ level: 1, text: "scenarios/jp.estat.census2020_population_copy" }], absent: ["changed function"] },
     { name: "d8 関数の外のデータの表", current: [{ file: "shared/jma.ts", from: `kana: text("code", "name", "namekana")`, to: `kana: text("code", "name", "namekana2")` }], level: 1, expect: [{ level: 1, text: "Data in code" }], absent: ["changed function"] },
-    { name: "d9 マニフェストの版", current: [{ file: "kazamap-plugin.json", from: `"version": "0.1.0"`, to: `"version": "0.1.1"` }], level: 1, expect: [{ level: 1, text: "manifest/version" }] },
+    { name: "d9 マニフェストのバージョン", current: [{ file: "kazamap-plugin.json", from: `"version": "0.1.0"`, to: `"version": "0.1.1"` }], level: 1, expect: [{ level: 1, text: "manifest/version" }] },
     { name: "d10 地域のマスターの行", current: [{ file: "data/masters/jp_area.jsonl", from: `"ja_JP":"北海道"`, to: `"ja_JP":"北海道（見本）"` }], level: 1, expect: [{ level: 1, text: "data/masters/jp_area.jsonl" }] },
     // L2
     { name: "d11 取得のホストを足す", current: [{ file: "shared/scenarios.ts", from: `hosts: ["nlftp.mlit.go.jp"],`, to: `hosts: ["nlftp.mlit.go.jp", "evil.example.com"],` }], level: 2, expect: [{ level: 2, text: "evil.example.com" }] },

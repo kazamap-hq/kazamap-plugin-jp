@@ -534,10 +534,10 @@ try {
     const replaced = await ingest(WRITER_USER, replacePlan)
     result["07 入れ替え"] = {
         "同名のテーブルがある（入れ替えなし → table_exists）": await ingest(WRITER_USER, n03Plan(["13"])),
-        "入れ替え（13 だけの新しい版）": replaced,
+        "入れ替え（13 だけの新しいバージョン）": replaced,
         "OID が変わらない": oidBefore === await oidOf("jp_municipalities"),
         "tables_info の uid が変わらない": infoBefore?.uid === (await infoOf("golden_c", "jp_municipalities"))?.uid,
-        "tables_info（版が変わる）": await infoOf("golden_c", "jp_municipalities"),
+        "tables_info（バージョンが変わる）": await infoOf("golden_c", "jp_municipalities"),
         "行": await rows(`SELECT municipality_code, ST_NumGeometries(geom) AS parts FROM golden_c.jp_municipalities ORDER BY 1`),
         "依存する VIEW がそのまま読める": await rows(`SELECT count(*)::int AS n FROM golden_c.muni_names`),
         "シナリオで取り込んでいないテーブル（→ not_replaceable）": await ingest(WRITER_USER, n03Plan(["13"], true, "muni_join")),
@@ -736,7 +736,7 @@ try {
         "時点 as_of 2020-10-01": {
             status: masterAsOf.status, error: masterAsOf.error, master: masterMeta(masterAsOf.summary?.code_join?.master),
             "行": await masterJoined("master_as_of", "code", "t.code", "2020-10-01"),
-            "浜松市は形の無い版なので今の版と同じ形": (await rows(`SELECT ST_Equals(a.geom, m.geom) AS same FROM golden_c.master_as_of a,
+            "浜松市は形の無いバージョンなので今のバージョンと同じ形": (await rows(`SELECT ST_Equals(a.geom, m.geom) AS same FROM golden_c.master_as_of a,
                 (SELECT geom FROM ${SYSTEM_SCHEMA}.region_masters WHERE master_id = 'jp.area' AND level = 'municipality' AND code = '22130' AND valid_to = 'infinity') m
                 WHERE a.code = '22130'`))[0]?.same ?? null,
             "検証：日付でない as_of": validate({ ...asOfPlan, geometry: { ...asOfPlan.geometry, as_of: "2020-13-01" } }),
