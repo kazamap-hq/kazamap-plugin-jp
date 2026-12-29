@@ -1872,7 +1872,7 @@
         "reason": "table_exists"
       }
     },
-    "入れ替え（13 だけの新しい版）": {
+    "入れ替え（13 だけの新しいバージョン）": {
       "status": "succeeded",
       "row_count": 4,
       "error": null,
@@ -1926,7 +1926,7 @@
     },
     "OID が変わらない": true,
     "tables_info の uid が変わらない": true,
-    "tables_info（版が変わる）": {
+    "tables_info（バージョンが変わる）": {
       "uid": "<table:1>",
       "type": "kazamap",
       "status": "ready",
@@ -2964,7 +2964,7 @@
           "same_as_master": true
         }
       ],
-      "浜松市は形の無い版なので今の版と同じ形": true,
+      "浜松市は形の無いバージョンなので今のバージョンと同じ形": true,
       "検証：日付でない as_of": {
         "ok": false,
         "issues": [
