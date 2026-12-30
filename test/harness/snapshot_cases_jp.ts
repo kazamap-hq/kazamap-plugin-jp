@@ -40,6 +40,11 @@ export const CASES: SnapshotCase[] = [
     { name: "d15 正規化の SQL", current: [{ file: "shared/normalize.ts", from: `sql: "kz_jp_estat_value({value})"`, to: `sql: "trim(kz_jp_estat_value({value}))"` }], level: 2, expect: [{ level: 2, text: "trim(kz_jp_estat_value" }] },
     { name: "d16 ライセンスの区分を変える（関数の外のデータ）", current: [{ file: "shared/guides.ts", from: `licenseClass: "commercial_ok",`, to: `licenseClass: "open",` }], level: 2, expect: [{ level: 2, text: "License class" }], absent: ["changed function"] },
     { name: "d17 メンテナ", current: [{ file: "kazamap-plugin.json", from: `"github": "tasukaz"`, to: `"github": "someone"` }], level: 2, expect: [{ level: 2, text: "Maintainers" }] },
+    {
+        name: "d17b 作成済みの白地図を指す",
+        current: [{ file: "shared/index.ts", from: `        style: "data/basemaps/jp_blank.json",`, to: `        style: "data/basemaps/jp_blank.json",\n        prebuilt: { url: "https://github.com/someone/maps/releases/download/v1/jp_blank.json", sha256: "${"0".repeat(64)}", bytes: 1 },` }],
+        level: 2, expect: [{ level: 2, text: "Ready-made basemap" }, { level: 2, text: "github.com/someone/maps" }],
+    },
     // L3
     { name: "d16b ライセンスの区分を関数の中で変える（判断 4-B で L3）", current: [{ file: "shared/estat.ts", from: `licenseClass: "open" as const`, to: `licenseClass: "share_alike" as const` }], level: 3, expect: [{ level: 3, text: "shared/estat.ts: estat" }, { level: 2, text: "License class" }] },
     { name: "d18 関数の中を変える", current: [{ file: "shared/code_keys.ts", from: `if (/^[0-9]{6}$/.test(s)) { return "0" + s }`, to: `if (/^[0-9]{6}$/.test(s)) { return "0" + s.trim() }` }], level: 3, expect: [{ level: 3, text: "shared/code_keys.ts: NormalizePostalCode" }] },
