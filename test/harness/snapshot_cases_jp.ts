@@ -42,7 +42,7 @@ export const CASES: SnapshotCase[] = [
     { name: "d17 メンテナ", current: [{ file: "kazamap-plugin.json", from: `"github": "tasukaz"`, to: `"github": "someone"` }], level: 2, expect: [{ level: 2, text: "Maintainers" }] },
     {
         name: "d17b 作成済みの白地図を指す",
-        current: [{ file: "shared/index.ts", from: `        style: "data/basemaps/jp_blank.json",`, to: `        style: "data/basemaps/jp_blank.json",\n        prebuilt: { url: "https://github.com/someone/maps/releases/download/v1/jp_blank.json", sha256: "${"0".repeat(64)}", bytes: 1 },` }],
+        current: [{ file: "shared/index.ts", from: "https://github.com/kazamap-hq/kazamap-basemaps/releases/download/2026-12-27/jp_blank.json", to: "https://github.com/someone/maps/releases/download/v1/jp_blank.json" }],
         level: 2, expect: [{ level: 2, text: "Ready-made basemap" }, { level: 2, text: "github.com/someone/maps" }],
     },
     // L3
